@@ -1,0 +1,31 @@
+{
+  "ticker": "TICKER",
+  "date": "AAAA-MM-JJ",
+  "resume": "En 2 ou 3 phrases : ce qui fait bouger le titre en ce moment et ce que le marché attend maintenant.",
+  "nouvelles": [
+    {
+      "date": "AAAA-MM-JJ",
+      "titre": "Titre de la nouvelle, en français",
+      "source": "Nom du média ou document, date",
+      "url": "https://...",
+      "explication": "Ce qui s'est passé, en mots simples, avec les chiffres.",
+      "pourquoi": "Pourquoi les investisseurs y prêtent attention (lien avec la thèse, les bénéfices, les risques).",
+      "sens": "positif",
+      "impact": "fort",
+      "horizon": "court terme"
+    }
+  ],
+  "attendus": [
+    {
+      "evenement": "Résultats annuels 2026",
+      "date": "AAAA-MM-JJ",
+      "importance": "forte",
+      "attendu": "Ce que le marché attend : consensus chiffré, points précis que les analystes regarderont.",
+      "positif_si": "Ce qui serait bien accueilli (concret et chiffré si possible).",
+      "negatif_si": "Ce qui décevrait.",
+      "source": "Où ces attentes sont décrites (média, note d'analyste, date)"
+    }
+  ],
+  "moteurs_hausse": ["Ce qui pourrait faire monter le cours dans les prochains mois (fait ou événement daté)."],
+  "risques_baisse": ["Ce qui pourrait le faire baisser."]
+}

@@ -1,0 +1,1319 @@
+{
+ "company": {
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "initials": "MS",
+  "listing": "Nasdaq : MSFT",
+  "currency": "USD",
+  "symbol": "$",
+  "as_of": "Novembre 2026",
+  "country": "États-Unis",
+  "tag": "Action américaine (hors PEA)",
+  "sector": "Logiciels et cloud (Azure, Microsoft 365)",
+  "price_basis": "Cours en dollars : clôtures mensuelles de digrin.com (« real price », non ajustées des dividendes) depuis janvier 2018 ; le dernier point est la clôture du 13 novembre 2026 (523,88 $).",
+  "shares_m": 7430,
+  "net_debt_m": 69420,
+  "verdict": "Neutre",
+  "verdict_line": "Azure accélère, mais le cash-flow libre est absorbé par les investissements dans l'IA",
+  "fund_note": "Exercices clos fin juin : « 2026 » couvre juillet 2025 à juin 2026 ; l'exercice 2021 n'est pas repris. La ligne « 12 mois » couvre octobre 2025 à septembre 2026, avec des multiples au cours du 13 novembre 2026. Le bénéfice publié inclut des gains liés à la participation dans OpenAI (+32 % au premier trimestre 2026/27, contre +18 % hors OpenAI). Les montants annuels de dividendes et de rachats ne sont pas détaillés ici."
+ },
+ "prices": [
+  {
+   "date": "2018-01-01",
+   "close": 95.01
+  },
+  {
+   "date": "2018-02-01",
+   "close": 93.77
+  },
+  {
+   "date": "2018-03-01",
+   "close": 91.27
+  },
+  {
+   "date": "2018-04-01",
+   "close": 93.52
+  },
+  {
+   "date": "2018-05-01",
+   "close": 98.84
+  },
+  {
+   "date": "2018-06-01",
+   "close": 98.61
+  },
+  {
+   "date": "2018-07-01",
+   "close": 106.08
+  },
+  {
+   "date": "2018-08-01",
+   "close": 112.33
+  },
+  {
+   "date": "2018-09-01",
+   "close": 114.37
+  },
+  {
+   "date": "2018-10-01",
+   "close": 106.81
+  },
+  {
+   "date": "2018-11-01",
+   "close": 110.89
+  },
+  {
+   "date": "2018-12-01",
+   "close": 101.57
+  },
+  {
+   "date": "2019-01-01",
+   "close": 104.43
+  },
+  {
+   "date": "2019-02-01",
+   "close": 112.03
+  },
+  {
+   "date": "2019-03-01",
+   "close": 117.94
+  },
+  {
+   "date": "2019-04-01",
+   "close": 130.6
+  },
+  {
+   "date": "2019-05-01",
+   "close": 123.68
+  },
+  {
+   "date": "2019-06-01",
+   "close": 133.96
+  },
+  {
+   "date": "2019-07-01",
+   "close": 136.27
+  },
+  {
+   "date": "2019-08-01",
+   "close": 137.86
+  },
+  {
+   "date": "2019-09-01",
+   "close": 139.03
+  },
+  {
+   "date": "2019-10-01",
+   "close": 143.37
+  },
+  {
+   "date": "2019-11-01",
+   "close": 151.38
+  },
+  {
+   "date": "2019-12-01",
+   "close": 157.7
+  },
+  {
+   "date": "2020-01-01",
+   "close": 170.23
+  },
+  {
+   "date": "2020-02-01",
+   "close": 162.01
+  },
+  {
+   "date": "2020-03-01",
+   "close": 157.71
+  },
+  {
+   "date": "2020-04-01",
+   "close": 179.21
+  },
+  {
+   "date": "2020-05-01",
+   "close": 183.25
+  },
+  {
+   "date": "2020-06-01",
+   "close": 203.51
+  },
+  {
+   "date": "2020-07-01",
+   "close": 205.01
+  },
+  {
+   "date": "2020-08-01",
+   "close": 225.53
+  },
+  {
+   "date": "2020-09-01",
+   "close": 210.33
+  },
+  {
+   "date": "2020-10-01",
+   "close": 202.47
+  },
+  {
+   "date": "2020-11-01",
+   "close": 214.07
+  },
+  {
+   "date": "2020-12-01",
+   "close": 222.42
+  },
+  {
+   "date": "2021-01-01",
+   "close": 231.96
+  },
+  {
+   "date": "2021-02-01",
+   "close": 232.38
+  },
+  {
+   "date": "2021-03-01",
+   "close": 235.77
+  },
+  {
+   "date": "2021-04-01",
+   "close": 252.18
+  },
+  {
+   "date": "2021-05-01",
+   "close": 249.68
+  },
+  {
+   "date": "2021-06-01",
+   "close": 270.9
+  },
+  {
+   "date": "2021-07-01",
+   "close": 284.91
+  },
+  {
+   "date": "2021-08-01",
+   "close": 301.88
+  },
+  {
+   "date": "2021-09-01",
+   "close": 281.92
+  },
+  {
+   "date": "2021-10-01",
+   "close": 331.62
+  },
+  {
+   "date": "2021-11-01",
+   "close": 330.59
+  },
+  {
+   "date": "2021-12-01",
+   "close": 336.32
+  },
+  {
+   "date": "2022-01-01",
+   "close": 310.98
+  },
+  {
+   "date": "2022-02-01",
+   "close": 298.79
+  },
+  {
+   "date": "2022-03-01",
+   "close": 308.31
+  },
+  {
+   "date": "2022-04-01",
+   "close": 277.52
+  },
+  {
+   "date": "2022-05-01",
+   "close": 271.87
+  },
+  {
+   "date": "2022-06-01",
+   "close": 256.83
+  },
+  {
+   "date": "2022-07-01",
+   "close": 280.74
+  },
+  {
+   "date": "2022-08-01",
+   "close": 261.47
+  },
+  {
+   "date": "2022-09-01",
+   "close": 232.9
+  },
+  {
+   "date": "2022-10-01",
+   "close": 232.13
+  },
+  {
+   "date": "2022-11-01",
+   "close": 255.14
+  },
+  {
+   "date": "2022-12-01",
+   "close": 239.82
+  },
+  {
+   "date": "2023-01-01",
+   "close": 247.81
+  },
+  {
+   "date": "2023-02-01",
+   "close": 249.42
+  },
+  {
+   "date": "2023-03-01",
+   "close": 288.3
+  },
+  {
+   "date": "2023-04-01",
+   "close": 307.26
+  },
+  {
+   "date": "2023-05-01",
+   "close": 328.39
+  },
+  {
+   "date": "2023-06-01",
+   "close": 340.54
+  },
+  {
+   "date": "2023-07-01",
+   "close": 335.92
+  },
+  {
+   "date": "2023-08-01",
+   "close": 327.76
+  },
+  {
+   "date": "2023-09-01",
+   "close": 315.75
+  },
+  {
+   "date": "2023-10-01",
+   "close": 338.11
+  },
+  {
+   "date": "2023-11-01",
+   "close": 378.91
+  },
+  {
+   "date": "2023-12-01",
+   "close": 376.04
+  },
+  {
+   "date": "2024-01-01",
+   "close": 397.58
+  },
+  {
+   "date": "2024-02-01",
+   "close": 413.64
+  },
+  {
+   "date": "2024-03-01",
+   "close": 420.72
+  },
+  {
+   "date": "2024-04-01",
+   "close": 389.33
+  },
+  {
+   "date": "2024-05-01",
+   "close": 415.13
+  },
+  {
+   "date": "2024-06-01",
+   "close": 446.95
+  },
+  {
+   "date": "2024-07-01",
+   "close": 418.35
+  },
+  {
+   "date": "2024-08-01",
+   "close": 417.14
+  },
+  {
+   "date": "2024-09-01",
+   "close": 430.3
+  },
+  {
+   "date": "2024-10-01",
+   "close": 406.35
+  },
+  {
+   "date": "2024-11-01",
+   "close": 423.46
+  },
+  {
+   "date": "2024-12-01",
+   "close": 421.5
+  },
+  {
+   "date": "2025-01-01",
+   "close": 415.06
+  },
+  {
+   "date": "2025-02-01",
+   "close": 396.99
+  },
+  {
+   "date": "2025-03-01",
+   "close": 375.39
+  },
+  {
+   "date": "2025-04-01",
+   "close": 395.26
+  },
+  {
+   "date": "2025-05-01",
+   "close": 460.36
+  },
+  {
+   "date": "2025-06-01",
+   "close": 497.41
+  },
+  {
+   "date": "2025-07-01",
+   "close": 533.5
+  },
+  {
+   "date": "2025-08-01",
+   "close": 506.69
+  },
+  {
+   "date": "2025-09-01",
+   "close": 517.95
+  },
+  {
+   "date": "2025-10-01",
+   "close": 517.81
+  },
+  {
+   "date": "2025-11-01",
+   "close": 492.01
+  },
+  {
+   "date": "2025-12-01",
+   "close": 483.62
+  },
+  {
+   "date": "2026-01-01",
+   "close": 430.29
+  },
+  {
+   "date": "2026-02-01",
+   "close": 392.74
+  },
+  {
+   "date": "2026-03-01",
+   "close": 370.17
+  },
+  {
+   "date": "2026-04-01",
+   "close": 407.78
+  },
+  {
+   "date": "2026-05-01",
+   "close": 450.24
+  },
+  {
+   "date": "2026-06-01",
+   "close": 373.02
+  },
+  {
+   "date": "2026-07-01",
+   "close": 464.72
+  },
+  {
+   "date": "2026-08-01",
+   "close": 507.29
+  },
+  {
+   "date": "2026-09-01",
+   "close": 512.9
+  },
+  {
+   "date": "2026-10-01",
+   "close": 521.91
+  },
+  {
+   "date": "2026-11-01",
+   "close": 523.88
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2022",
+   "period_end": "2022-06-30",
+   "revenue": 198270,
+   "gross_profit": 135620,
+   "operating_income": 83383,
+   "net_income": 72738,
+   "eps": 9.65,
+   "fcf": 65149,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 68.4,
+   "op_margin": 42.06,
+   "net_margin": 36.69,
+   "fcf_margin": 32.86,
+   "pe": 26.41,
+   "ps": 9.69,
+   "ev_ebitda": 19.33,
+   "fcf_yield": 3.39,
+   "div_yield": 0.96,
+   "debt_equity": 0.47,
+   "debt_ebitda": 0.78,
+   "current_ratio": 1.79,
+   "quick_ratio": 1.63,
+   "roe": 47.15,
+   "roic": 61.87,
+   "payout": 24.93,
+   "buyback_yield": 0.89
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-06-30",
+   "revenue": 211915,
+   "gross_profit": 146052,
+   "operating_income": 88523,
+   "net_income": 72361,
+   "eps": 9.68,
+   "fcf": 59475,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 68.92,
+   "op_margin": 41.77,
+   "net_margin": 34.15,
+   "fcf_margin": 28.07,
+   "pe": 34.99,
+   "ps": 11.95,
+   "ev_ebitda": 24.57,
+   "fcf_yield": 2.35,
+   "div_yield": 0.8,
+   "debt_equity": 0.39,
+   "debt_ebitda": 0.76,
+   "current_ratio": 1.77,
+   "quick_ratio": 1.62,
+   "roe": 38.82,
+   "roic": 45.6,
+   "payout": 27.36,
+   "buyback_yield": 0.9
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-06-30",
+   "revenue": 245122,
+   "gross_profit": 171008,
+   "operating_income": 109433,
+   "net_income": 88136,
+   "eps": 11.8,
+   "fcf": 74071,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 69.76,
+   "op_margin": 44.64,
+   "net_margin": 35.96,
+   "fcf_margin": 30.22,
+   "pe": 37.69,
+   "ps": 13.55,
+   "ev_ebitda": 25.87,
+   "fcf_yield": 2.23,
+   "div_yield": 0.67,
+   "debt_equity": 0.36,
+   "debt_ebitda": 0.74,
+   "current_ratio": 1.27,
+   "quick_ratio": 1.14,
+   "roe": 37.13,
+   "roic": 38.47,
+   "payout": 24.7,
+   "buyback_yield": 0.04
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-06-30",
+   "revenue": 281724,
+   "gross_profit": 193893,
+   "operating_income": 128528,
+   "net_income": 101832,
+   "eps": 13.64,
+   "fcf": 71611,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 68.82,
+   "op_margin": 45.62,
+   "net_margin": 36.15,
+   "fcf_margin": 25.42,
+   "pe": 36.31,
+   "ps": 13.12,
+   "ev_ebitda": 23.78,
+   "fcf_yield": 1.94,
+   "div_yield": 0.67,
+   "debt_equity": 0.33,
+   "debt_ebitda": 0.69,
+   "current_ratio": 1.35,
+   "quick_ratio": 1.22,
+   "roe": 33.28,
+   "roic": 32.48,
+   "payout": 23.65,
+   "buyback_yield": 0.05
+  },
+  {
+   "period": "2026",
+   "period_end": "2026-06-30",
+   "revenue": 331839,
+   "gross_profit": 225465,
+   "operating_income": 155237,
+   "net_income": 133749,
+   "eps": 17.95,
+   "fcf": 66987,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 67.94,
+   "op_margin": 46.78,
+   "net_margin": 40.31,
+   "fcf_margin": 20.19,
+   "pe": 20.72,
+   "ps": 8.35,
+   "ev_ebitda": 14.51,
+   "fcf_yield": 2.42,
+   "div_yield": 0.98,
+   "debt_equity": 0.29,
+   "debt_ebitda": 0.64,
+   "current_ratio": 1.23,
+   "quick_ratio": 1.1,
+   "roe": 34.04,
+   "roic": 29.25,
+   "payout": 19.77,
+   "buyback_yield": 0.16
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-09-30",
+   "revenue": 346445,
+   "gross_profit": 234394,
+   "operating_income": 163191,
+   "net_income": 142631,
+   "eps": 19.15,
+   "fcf": 59957,
+   "ocf": 195880,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 64510,
+   "lt_debt": "",
+   "equity": 470510,
+   "gross_margin": 67.66,
+   "op_margin": 47.1,
+   "net_margin": 41.17,
+   "fcf_margin": 17.31,
+   "pe": 27.36,
+   "ps": 11.23,
+   "ev_ebitda": 19.25,
+   "fcf_yield": 1.54,
+   "div_yield": 0.75,
+   "debt_equity": 0.28,
+   "debt_ebitda": 0.63,
+   "current_ratio": 1.22,
+   "quick_ratio": 1.07,
+   "roe": 34.22,
+   "roic": 25.35,
+   "payout": 20.47,
+   "buyback_yield": 0.21
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires",
+   "unit": "M$",
+   "q_label": "T1 2026/27",
+   "q": 92300,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T1 2025/26",
+   "yoy": 77670,
+   "good_when": "up"
+  },
+  {
+   "metric": "dont Microsoft Cloud",
+   "unit": "M$",
+   "q_label": "T1 2026/27",
+   "q": 63900,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "dont Azure",
+   "unit": "M$",
+   "q_label": "T1 2026/27",
+   "q": 33200,
+   "prev_label": "Consensus",
+   "prev": 32320,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat d'exploitation",
+   "unit": "M$",
+   "q_label": "T1 2026/27",
+   "q": 45900,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T1 2025/26",
+   "yoy": 37960,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net (comptable)",
+   "unit": "M$",
+   "q_label": "T1 2026/27",
+   "q": 36600,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T1 2025/26",
+   "yoy": 27750,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action ajusté (hors OpenAI)",
+   "unit": "$",
+   "q_label": "T1 2026/27",
+   "q": 4.89,
+   "prev_label": "Consensus",
+   "prev": 4.72,
+   "yoy_label": "T1 2025/26",
+   "yoy": 4.13,
+   "good_when": "up"
+  },
+  {
+   "metric": "Investissements (y compris locations)",
+   "unit": "M$",
+   "q_label": "T1 2026/27",
+   "q": 45200,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Cash-flow libre",
+   "unit": "M$",
+   "q_label": "T1 2026/27",
+   "q": 18600,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Objectif de chiffre d'affaires du T2 (milieu)",
+   "unit": "M$",
+   "q_label": "Objectif",
+   "q": 96550,
+   "prev_label": "Consensus",
+   "prev": 95600,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Microsoft",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 27.36,
+   "fwd_pe": 25.24,
+   "ps": 11.23,
+   "ev_sales": 11.43,
+   "ev_ebitda": 19.25,
+   "p_fcf": 64.89,
+   "fcf_yield": 1.54,
+   "div_yield": 0.75,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER recalculé au cours sur le bénéfice publié des 12 derniers mois)"
+  },
+  {
+   "company": "Alphabet",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 15.44,
+   "fwd_pe": 21.45,
+   "ps": 7.72,
+   "ev_sales": 7.47,
+   "ev_ebitda": 18.98,
+   "p_fcf": 184.14,
+   "fcf_yield": 0.54,
+   "div_yield": 0.3,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER recalculé au cours sur le bénéfice publié des 12 derniers mois)"
+  },
+  {
+   "company": "Amazon",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 21.56,
+   "fwd_pe": 26.97,
+   "ps": 3.62,
+   "ev_sales": 3.85,
+   "ev_ebitda": 16.73,
+   "p_fcf": "",
+   "fcf_yield": -1.63,
+   "div_yield": 0,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER recalculé au cours sur le bénéfice publié des 12 derniers mois)"
+  },
+  {
+   "company": "Meta",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 21.88,
+   "fwd_pe": 19.48,
+   "ps": 6.79,
+   "ev_sales": 6.92,
+   "ev_ebitda": 14.4,
+   "p_fcf": 57.26,
+   "fcf_yield": 1.74,
+   "div_yield": 0.33,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER recalculé au cours sur le bénéfice publié des 12 derniers mois)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 346445,
+   "rev_growth": 9.0,
+   "op_margin": 43.0,
+   "tax_rate": 19.0,
+   "da_pct": 14.0,
+   "capex_pct": 30.0,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 2.5,
+   "rationale": "Les dépenses d'IA rapportent moins que prévu : croissance de 9 % par an, marge de 43 % et investissements maintenus à 30 % du chiffre d'affaires."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 346445,
+   "rev_growth": 14.0,
+   "op_margin": 47.0,
+   "tax_rate": 19.0,
+   "da_pct": 15.0,
+   "capex_pct": 25.0,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 3.0,
+   "rationale": "Croissance de 14 % par an, marge stable à 47 % ; les investissements reculent de 39 % à environ 25 % du chiffre d'affaires en moyenne, à mesure que les centres de données se remplissent."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 346445,
+   "rev_growth": 18.0,
+   "op_margin": 49.0,
+   "tax_rate": 19.0,
+   "da_pct": 15.0,
+   "capex_pct": 20.0,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 8.0,
+   "terminal_g": 3.5,
+   "rationale": "Azure garde une croissance proche de 40 % plusieurs années et les investissements reviennent vers 20 % du chiffre d'affaires."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 5,
+   "peer1": "Amazon",
+   "peer1_score": 5,
+   "peer2": "Alphabet",
+   "peer2_score": 5,
+   "comment": "Windows, Office, Azure, LinkedIn, Xbox : des marques présentes dans presque toutes les entreprises."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 5,
+   "peer1": "Amazon",
+   "peer1_score": 4,
+   "peer2": "Alphabet",
+   "peer2_score": 4,
+   "comment": "Microsoft 365, Teams, Active Directory et les contrats Azure pluriannuels sont très difficiles à remplacer pour une grande entreprise."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 4,
+   "peer1": "Amazon",
+   "peer1_score": 4,
+   "peer2": "Alphabet",
+   "peer2_score": 5,
+   "comment": "Formats Office, écosystème de développeurs (GitHub) et de partenaires."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 4,
+   "peer1": "Amazon",
+   "peer1_score": 4,
+   "peer2": "Alphabet",
+   "peer2_score": 4,
+   "comment": "Hausse du revenu par utilisateur grâce aux offres premium (Copilot, E5, E7) ; la vente des offres de base est plus difficile."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 5,
+   "peer1": "Amazon",
+   "peer1_score": 4,
+   "peer2": "Alphabet",
+   "peer2_score": 4,
+   "comment": "Relation directe avec les directions informatiques du monde entier."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 4,
+   "peer1": "Amazon",
+   "peer1_score": 4,
+   "peer2": "Alphabet",
+   "peer2_score": 5,
+   "comment": "Logiciels, accès aux modèles d'OpenAI, plateforme Foundry ; Alphabet dispose de ses propres puces et modèles."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 4,
+   "peer1": "Amazon",
+   "peer1_score": 5,
+   "peer2": "Alphabet",
+   "peer2_score": 5,
+   "comment": "L'échelle des centres de données réduit le coût unitaire, mais Microsoft dépend davantage de puces achetées à NVIDIA."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Le grand gagnant du cloud d'entreprise, qui paie l'IA avec son cash",
+   "text": "Microsoft croît de 19 % avec un Azure en hausse de 48 % et une marge d'exploitation de 47 %. La contrepartie est spectaculaire : 136 Md$ d'investissements sur douze mois, qui ramènent le cash-flow libre à 60 Md$, soit 1,5 % du cours. Le titre est remonté de 349 $ fin juin à 524 $ et vaut environ 25 fois le bénéfice attendu. Le dossier repose sur la rentabilité future de ces investissements : tant que la croissance d'Azure tient, le multiple est défendable ; si elle ralentit, le cash-flow restera faible.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Azure en accélération",
+   "text": "+48 % au premier trimestre, contre +42 % le trimestre précédent, à 33,2 Md$ ; la direction vise +49 à 50 % au deuxième trimestre.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T1 2026/27 (28 oct. 2026) ; SiliconANGLE, Zacks, 24/7 Wall St., Redmond Magazine ; Börse Express"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un trimestre au-dessus des attentes",
+   "text": "Chiffre d'affaires de 92,3 Md$ (+19 %) au-dessus de l'objectif de la direction, bénéfice ajusté par action de 4,89 $ contre 4,72 $ attendus.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T1 2026/27 (28 oct. 2026) ; SiliconANGLE, Zacks, 24/7 Wall St., Redmond Magazine"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un carnet de commandes en forte hausse",
+   "text": "Les engagements commerciaux restant à exécuter progressent de 73 %, beaucoup plus vite que le chiffre d'affaires.",
+   "status": "Fait confirmé",
+   "source": "letsdatascience.com (oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "L'usage de l'IA décolle",
+   "text": "Usage quotidien de Copilot en hausse d'environ 50 % sur un trimestre ; chiffre d'affaires de Foundry plus que triplé.",
+   "status": "Annonce de la direction",
+   "source": "Conférence du T1 2026/27 (28 oct. 2026) ; Zacks, SiliconANGLE, Börse Express"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un cash-flow libre en baisse",
+   "text": "60 Md$ sur 12 mois contre 74 Md$ sur l'exercice 2024, alors que le chiffre d'affaires a progressé de 41 % : les investissements absorbent la croissance.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des investissements massifs",
+   "text": "Environ 170 à 175 Md$ attendus sur l'année civile 2026 ; 45,2 Md$ au seul premier trimestre, locations comprises.",
+   "status": "Annonce de la direction",
+   "source": "Zacks ; aiweekly.co (oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des prises de commandes en recul",
+   "text": "Les réservations commerciales baissent de 12 % sur un an, après de très gros contrats Azure l'an dernier ; la vente des offres Microsoft 365 de base est jugée plus faible.",
+   "status": "Fait confirmé",
+   "source": "Zacks (oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une dépendance à OpenAI",
+   "text": "Une partie de la demande Azure et du bénéfice publié est liée à OpenAI ; la direction publie un bénéfice ajusté hors effets de cette participation.",
+   "status": "Point de vigilance",
+   "source": "Zacks (oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Rentabilité des investissements dans l'IA",
+   "text": "Si la demande ralentit, Microsoft se retrouverait avec des capacités coûteuses et des amortissements en forte hausse.",
+   "status": "Risque significatif",
+   "source": "Conférence du T1 2026/27 (28 oct. 2026) ; Zacks, SiliconANGLE, Börse Express"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Concurrence dans le cloud",
+   "text": "AWS accélère (+39 %) et Google Cloud double son chiffre d'affaires ; la course aux prix peut peser sur les marges.",
+   "status": "Risque significatif",
+   "source": "Résultats d'Amazon et d'Alphabet (oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Approvisionnement en puces et en énergie",
+   "text": "La direction cite des retards chez certains fournisseurs tiers ; la demande dépasse les capacités disponibles.",
+   "status": "Risque modéré",
+   "source": "SiliconANGLE (28 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Régulation",
+   "text": "Enquêtes de concurrence sur le cloud et les liens avec OpenAI aux États-Unis et en Europe.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires en hausse de 67 % en quatre ans",
+   "text": "198 Md$ sur l'exercice 2022, 332 Md$ sur l'exercice 2026 et 346 Md$ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge d'exploitation en hausse",
+   "text": "42 % en 2022, 47 % sur l'exercice 2026 et sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre qui ne suit plus",
+   "text": "Marge de cash-flow libre passée de 33 % en 2022 à 17 % sur 12 mois : investissements de 136 Md$ pour 196 Md$ de cash-flow d'exploitation.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bilan solide",
+   "text": "Dette de 134 Md$ (locations comprises) pour 65 Md$ de trésorerie, soit 0,6 fois l'EBITDA.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le poids d'OpenAI dans Azure",
+   "text": "Quelle part de la croissance d'Azure et du carnet de commandes vient d'OpenAI ?",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le rythme des amortissements",
+   "text": "À quelle vitesse les amortissements des serveurs vont-ils peser sur la marge ?",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La nouvelle présentation des comptes",
+   "text": "Les deux nouveaux segments (Agents et infrastructure, Appareils et grand public) rendent les comparaisons historiques moins faciles.",
+   "status": "À creuser",
+   "source": "Zacks (oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Bénéfice publié gonflé par OpenAI",
+   "text": "Résultat net publié +32 % au premier trimestre, contre +18 % en données ajustées.",
+   "status": "Fait confirmé",
+   "source": "letsdatascience.com ; Zacks"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Reclassement de locations",
+   "text": "La direction a reclassé des locations financières en locations simples, ce qui modifie la présentation des investissements.",
+   "status": "Point de vigilance",
+   "source": "aiweekly.co (oct. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Raisonnable sur le bénéfice, chère sur le cash-flow",
+   "text": "À 523,88 $, Microsoft vaut environ 27 fois le bénéfice publié, 25 fois le bénéfice attendu et 19 fois l'EBITDA, des niveaux inférieurs à ceux de 2023 à 2025. Mais le rendement de cash-flow libre n'est que de 1,5 %. Le scénario central du modèle d'actualisation, qui suppose une baisse progressive des investissements, est sous le cours : le marché parie sur une rentabilité élevée de l'IA.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Meta (19,5 fois le bénéfice attendu) et Alphabet (21,5 fois) sont moins chers ; Amazon (27 fois) un peu plus cher.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Objectif moyen d'environ 636 $ ; ce sont des opinions, pas des prévisions fiables.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats du deuxième trimestre, fin janvier 2027",
+   "text": "Objectif de 96 à 97,1 Md$ de chiffre d'affaires et d'une croissance d'Azure de 49 à 50 %.",
+   "status": "Prochaine échéance",
+   "source": "Conférence du T1 2026/27 (28 oct. 2026) ; Zacks, SiliconANGLE, Börse Express"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Montée en puissance de Copilot",
+   "text": "Le passage de l'usage à la facturation des offres premium est le principal relais de marge.",
+   "status": "Partiellement intégré",
+   "source": "Conférence du T1 2026/27 (28 oct. 2026) ; Zacks, SiliconANGLE, Börse Express"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Un ralentissement net d'Azure, une baisse du carnet de commandes ou une dégradation de la relation avec OpenAI.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Un « démarrage solide » : Microsoft Cloud à 63,9 Md$ (+30 %), Azure publié pour la première fois en dollars.",
+   "status": "",
+   "source": "Conférence du T1 2026/27 (28 oct. 2026) ; Zacks, SiliconANGLE, Börse Express"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Chiffre d'affaires du deuxième trimestre de 96 à 97,1 Md$, Azure +49 à 50 % à change constant ; investissements d'environ 170 à 175 Md$ en 2026 ; cash-flow libre positif sur tout l'exercice.",
+   "status": "",
+   "source": "Conférence du T1 2026/27 (28 oct. 2026) ; Zacks, SiliconANGLE, Börse Express ; aiweekly.co"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Azure, Foundry, GitHub Copilot, offres Microsoft 365 premium.",
+   "status": "",
+   "source": "Conférence du T1 2026/27 (28 oct. 2026) ; Zacks, SiliconANGLE, Börse Express"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Capacités insuffisantes face à la demande, retards de fournisseurs, ventes plus faibles sur les offres de base.",
+   "status": "",
+   "source": "Conférence du T1 2026/27 (28 oct. 2026) ; Zacks, SiliconANGLE, Börse Express"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant ; lecture à partir de résumés.",
+   "status": "",
+   "source": "Conférence du T1 2026/27 (28 oct. 2026) ; Zacks, SiliconANGLE, Börse Express"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats du deuxième trimestre fin janvier 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Transactions d'initiés",
+   "text": "Les achats et ventes récents des dirigeants n'ont pas été vérifiés pour cette fiche.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Azure reste au-dessus de 40 % de croissance, Copilot devient une source de revenus majeure et les investissements se stabilisent.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 13 à 15 % par an, marge stable et investissements qui reculent progressivement en proportion des ventes.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "La demande d'IA plafonne, les amortissements pèsent sur la marge et le multiple revient vers 20 fois le bénéfice, comme en juin 2026.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Croissance d'Azure",
+   "text": "48 % au premier trimestre, 49 à 50 % visés au deuxième.",
+   "status": "",
+   "source": "Conférence du T1 2026/27 (28 oct. 2026) ; Zacks, SiliconANGLE, Börse Express"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Investissements",
+   "text": "45 Md$ par trimestre : leur évolution détermine le cash-flow libre.",
+   "status": "",
+   "source": "Conférence du T1 2026/27 (28 oct. 2026) ; Zacks, SiliconANGLE, Börse Express"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cash-flow libre",
+   "text": "60 Md$ sur 12 mois : il ne doit pas continuer à baisser.",
+   "status": "",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Carnet de commandes",
+   "text": "+73 % : un indicateur avancé de la demande.",
+   "status": "",
+   "source": "letsdatascience.com"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "le cash-flow libre remonte nettement en 2027 grâce à des investissements qui se stabilisent.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "Azure ralentit sous 30 % alors que les investissements restent au niveau actuel.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage très large dans le logiciel d'entreprise",
+   "text": "Les coûts de changement de Microsoft 365, Azure et des outils de développement sont parmi les plus élevés du secteur. Dans le cloud d'IA, l'avantage est plus disputé, face à Amazon et à Alphabet qui conçoivent leurs propres puces.",
+   "status": "Opinion de l'analyse",
+   "source": "Conférence du T1 2026/27 (28 oct. 2026) ; Zacks, SiliconANGLE, Börse Express"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Investissements normalisés",
+   "text": "Les investissements représentent 39 % du chiffre d'affaires sur 12 mois ; le modèle suppose qu'ils reculent à 20-30 % en moyenne. C'est l'hypothèse la plus déterminante du calcul.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "Environ 69 Md$ (134 Md$ de dette, locations comprises, moins 65 Md$ de trésorerie) ; la participation dans OpenAI n'est pas ajoutée à la valeur.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Lecture",
+   "text": "Le modèle donne environ 173 $, 381 $ et 676 $ par action : le cours actuel est entre les scénarios central et optimiste. Ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

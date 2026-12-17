@@ -1,0 +1,2014 @@
+{
+ "company": {
+  "ticker": "BN",
+  "name": "Danone",
+  "initials": "DA",
+  "listing": "Euronext Paris : BN",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "France",
+  "tag": "Éligible PEA",
+  "sector": "Agroalimentaire",
+  "price_basis": "Cours en euros reconstitués à partir du certificat américain DANOY (5 certificats pour 1 action) converti au taux moyen mensuel euro-dollar ; l'écart avec les clôtures de Paris peut atteindre 1 à 2 %. Le dernier point est le la clôture de Paris du 13 novembre 2026 (69,80 €, ABC Bourse).",
+  "shares_m": 643.3,
+  "net_debt_m": 8975,
+  "verdict": "Positif prudent",
+  "verdict_line": "Valorisation raisonnable, à confirmer par les volumes et le cash-flow",
+  "fund_note": "Le résultat opérationnel est présenté avant éléments non courants ; il correspond au résultat opérationnel courant publié par Danone."
+ },
+ "prices": [
+  {
+   "date": "2007-06-01",
+   "close": 60.58
+  },
+  {
+   "date": "2007-07-01",
+   "close": 52.09
+  },
+  {
+   "date": "2007-08-01",
+   "close": 55.41
+  },
+  {
+   "date": "2007-09-01",
+   "close": 56.54
+  },
+  {
+   "date": "2007-10-01",
+   "close": 60.6
+  },
+  {
+   "date": "2007-11-01",
+   "close": 60.44
+  },
+  {
+   "date": "2007-12-01",
+   "close": 61.99
+  },
+  {
+   "date": "2008-01-01",
+   "close": 55.17
+  },
+  {
+   "date": "2008-02-01",
+   "close": 52.0
+  },
+  {
+   "date": "2008-03-01",
+   "close": 57.83
+  },
+  {
+   "date": "2008-04-01",
+   "close": 55.99
+  },
+  {
+   "date": "2008-05-01",
+   "close": 56.26
+  },
+  {
+   "date": "2008-06-01",
+   "close": 44.82
+  },
+  {
+   "date": "2008-07-01",
+   "close": 47.02
+  },
+  {
+   "date": "2008-08-01",
+   "close": 46.44
+  },
+  {
+   "date": "2008-09-01",
+   "close": 49.33
+  },
+  {
+   "date": "2008-10-01",
+   "close": 42.21
+  },
+  {
+   "date": "2008-11-01",
+   "close": 44.92
+  },
+  {
+   "date": "2008-12-01",
+   "close": 44.7
+  },
+  {
+   "date": "2009-01-01",
+   "close": 38.43
+  },
+  {
+   "date": "2009-02-01",
+   "close": 37.08
+  },
+  {
+   "date": "2009-03-01",
+   "close": 37.09
+  },
+  {
+   "date": "2009-04-01",
+   "close": 35.76
+  },
+  {
+   "date": "2009-05-01",
+   "close": 36.09
+  },
+  {
+   "date": "2009-06-01",
+   "close": 34.97
+  },
+  {
+   "date": "2009-07-01",
+   "close": 37.65
+  },
+  {
+   "date": "2009-08-01",
+   "close": 37.68
+  },
+  {
+   "date": "2009-09-01",
+   "close": 41.51
+  },
+  {
+   "date": "2009-10-01",
+   "close": 40.48
+  },
+  {
+   "date": "2009-11-01",
+   "close": 40.18
+  },
+  {
+   "date": "2009-12-01",
+   "close": 41.81
+  },
+  {
+   "date": "2010-01-01",
+   "close": 39.99
+  },
+  {
+   "date": "2010-02-01",
+   "close": 42.51
+  },
+  {
+   "date": "2010-03-01",
+   "close": 44.03
+  },
+  {
+   "date": "2010-04-01",
+   "close": 43.34
+  },
+  {
+   "date": "2010-05-01",
+   "close": 40.56
+  },
+  {
+   "date": "2010-06-01",
+   "close": 43.48
+  },
+  {
+   "date": "2010-07-01",
+   "close": 43.91
+  },
+  {
+   "date": "2010-08-01",
+   "close": 41.62
+  },
+  {
+   "date": "2010-09-01",
+   "close": 45.87
+  },
+  {
+   "date": "2010-10-01",
+   "close": 45.9
+  },
+  {
+   "date": "2010-11-01",
+   "close": 43.21
+  },
+  {
+   "date": "2010-12-01",
+   "close": 47.84
+  },
+  {
+   "date": "2011-01-01",
+   "close": 44.95
+  },
+  {
+   "date": "2011-02-01",
+   "close": 45.91
+  },
+  {
+   "date": "2011-03-01",
+   "close": 46.83
+  },
+  {
+   "date": "2011-04-01",
+   "close": 50.69
+  },
+  {
+   "date": "2011-05-01",
+   "close": 51.48
+  },
+  {
+   "date": "2011-06-01",
+   "close": 51.9
+  },
+  {
+   "date": "2011-07-01",
+   "close": 50.02
+  },
+  {
+   "date": "2011-08-01",
+   "close": 48.0
+  },
+  {
+   "date": "2011-09-01",
+   "close": 45.17
+  },
+  {
+   "date": "2011-10-01",
+   "close": 50.39
+  },
+  {
+   "date": "2011-11-01",
+   "close": 48.64
+  },
+  {
+   "date": "2011-12-01",
+   "close": 48.04
+  },
+  {
+   "date": "2012-01-01",
+   "close": 48.02
+  },
+  {
+   "date": "2012-02-01",
+   "close": 51.33
+  },
+  {
+   "date": "2012-03-01",
+   "close": 52.54
+  },
+  {
+   "date": "2012-04-01",
+   "close": 53.42
+  },
+  {
+   "date": "2012-05-01",
+   "close": 49.98
+  },
+  {
+   "date": "2012-06-01",
+   "close": 49.36
+  },
+  {
+   "date": "2012-07-01",
+   "close": 49.48
+  },
+  {
+   "date": "2012-08-01",
+   "close": 49.85
+  },
+  {
+   "date": "2012-09-01",
+   "close": 47.54
+  },
+  {
+   "date": "2012-10-01",
+   "close": 47.4
+  },
+  {
+   "date": "2012-11-01",
+   "close": 49.78
+  },
+  {
+   "date": "2012-12-01",
+   "close": 51.03
+  },
+  {
+   "date": "2013-01-01",
+   "close": 52.62
+  },
+  {
+   "date": "2013-02-01",
+   "close": 51.81
+  },
+  {
+   "date": "2013-03-01",
+   "close": 54.16
+  },
+  {
+   "date": "2013-04-01",
+   "close": 57.66
+  },
+  {
+   "date": "2013-05-01",
+   "close": 57.19
+  },
+  {
+   "date": "2013-06-01",
+   "close": 56.83
+  },
+  {
+   "date": "2013-07-01",
+   "close": 60.51
+  },
+  {
+   "date": "2013-08-01",
+   "close": 56.26
+  },
+  {
+   "date": "2013-09-01",
+   "close": 56.27
+  },
+  {
+   "date": "2013-10-01",
+   "close": 54.56
+  },
+  {
+   "date": "2013-11-01",
+   "close": 54.22
+  },
+  {
+   "date": "2013-12-01",
+   "close": 52.96
+  },
+  {
+   "date": "2014-01-01",
+   "close": 48.76
+  },
+  {
+   "date": "2014-02-01",
+   "close": 51.85
+  },
+  {
+   "date": "2014-03-01",
+   "close": 51.31
+  },
+  {
+   "date": "2014-04-01",
+   "close": 53.73
+  },
+  {
+   "date": "2014-05-01",
+   "close": 54.37
+  },
+  {
+   "date": "2014-06-01",
+   "close": 54.91
+  },
+  {
+   "date": "2014-07-01",
+   "close": 53.5
+  },
+  {
+   "date": "2014-08-01",
+   "close": 52.42
+  },
+  {
+   "date": "2014-09-01",
+   "close": 51.98
+  },
+  {
+   "date": "2014-10-01",
+   "close": 53.92
+  },
+  {
+   "date": "2014-11-01",
+   "close": 56.24
+  },
+  {
+   "date": "2014-12-01",
+   "close": 52.8
+  },
+  {
+   "date": "2015-01-01",
+   "close": 57.94
+  },
+  {
+   "date": "2015-02-01",
+   "close": 61.28
+  },
+  {
+   "date": "2015-03-01",
+   "close": 62.44
+  },
+  {
+   "date": "2015-04-01",
+   "close": 67.04
+  },
+  {
+   "date": "2015-05-01",
+   "close": 61.61
+  },
+  {
+   "date": "2015-06-01",
+   "close": 57.68
+  },
+  {
+   "date": "2015-07-01",
+   "close": 61.93
+  },
+  {
+   "date": "2015-08-01",
+   "close": 55.85
+  },
+  {
+   "date": "2015-09-01",
+   "close": 56.1
+  },
+  {
+   "date": "2015-10-01",
+   "close": 61.85
+  },
+  {
+   "date": "2015-11-01",
+   "close": 65.16
+  },
+  {
+   "date": "2015-12-01",
+   "close": 62.49
+  },
+  {
+   "date": "2016-01-01",
+   "close": 63.7
+  },
+  {
+   "date": "2016-02-01",
+   "close": 62.75
+  },
+  {
+   "date": "2016-03-01",
+   "close": 63.81
+  },
+  {
+   "date": "2016-04-01",
+   "close": 62.31
+  },
+  {
+   "date": "2016-05-01",
+   "close": 62.23
+  },
+  {
+   "date": "2016-06-01",
+   "close": 63.08
+  },
+  {
+   "date": "2016-07-01",
+   "close": 69.11
+  },
+  {
+   "date": "2016-08-01",
+   "close": 67.86
+  },
+  {
+   "date": "2016-09-01",
+   "close": 66.19
+  },
+  {
+   "date": "2016-10-01",
+   "close": 63.15
+  },
+  {
+   "date": "2016-11-01",
+   "close": 57.87
+  },
+  {
+   "date": "2016-12-01",
+   "close": 59.65
+  },
+  {
+   "date": "2017-01-01",
+   "close": 59.0
+  },
+  {
+   "date": "2017-02-01",
+   "close": 61.83
+  },
+  {
+   "date": "2017-03-01",
+   "close": 64.03
+  },
+  {
+   "date": "2017-04-01",
+   "close": 65.71
+  },
+  {
+   "date": "2017-05-01",
+   "close": 67.42
+  },
+  {
+   "date": "2017-06-01",
+   "close": 66.86
+  },
+  {
+   "date": "2017-07-01",
+   "close": 64.66
+  },
+  {
+   "date": "2017-08-01",
+   "close": 66.62
+  },
+  {
+   "date": "2017-09-01",
+   "close": 66.1
+  },
+  {
+   "date": "2017-10-01",
+   "close": 69.93
+  },
+  {
+   "date": "2017-11-01",
+   "close": 72.13
+  },
+  {
+   "date": "2017-12-01",
+   "close": 70.84
+  },
+  {
+   "date": "2018-01-01",
+   "close": 70.47
+  },
+  {
+   "date": "2018-02-01",
+   "close": 64.99
+  },
+  {
+   "date": "2018-03-01",
+   "close": 65.92
+  },
+  {
+   "date": "2018-04-01",
+   "close": 66.26
+  },
+  {
+   "date": "2018-05-01",
+   "close": 64.96
+  },
+  {
+   "date": "2018-06-01",
+   "close": 62.42
+  },
+  {
+   "date": "2018-07-01",
+   "close": 66.92
+  },
+  {
+   "date": "2018-08-01",
+   "close": 68.33
+  },
+  {
+   "date": "2018-09-01",
+   "close": 66.26
+  },
+  {
+   "date": "2018-10-01",
+   "close": 61.59
+  },
+  {
+   "date": "2018-11-01",
+   "close": 65.73
+  },
+  {
+   "date": "2018-12-01",
+   "close": 61.42
+  },
+  {
+   "date": "2019-01-01",
+   "close": 63.8
+  },
+  {
+   "date": "2019-02-01",
+   "close": 66.61
+  },
+  {
+   "date": "2019-03-01",
+   "close": 68.12
+  },
+  {
+   "date": "2019-04-01",
+   "close": 72.19
+  },
+  {
+   "date": "2019-05-01",
+   "close": 71.51
+  },
+  {
+   "date": "2019-06-01",
+   "close": 74.94
+  },
+  {
+   "date": "2019-07-01",
+   "close": 76.8
+  },
+  {
+   "date": "2019-08-01",
+   "close": 80.29
+  },
+  {
+   "date": "2019-09-01",
+   "close": 79.6
+  },
+  {
+   "date": "2019-10-01",
+   "close": 74.61
+  },
+  {
+   "date": "2019-11-01",
+   "close": 74.29
+  },
+  {
+   "date": "2019-12-01",
+   "close": 74.19
+  },
+  {
+   "date": "2020-01-01",
+   "close": 71.86
+  },
+  {
+   "date": "2020-02-01",
+   "close": 64.25
+  },
+  {
+   "date": "2020-03-01",
+   "close": 57.67
+  },
+  {
+   "date": "2020-04-01",
+   "close": 63.43
+  },
+  {
+   "date": "2020-05-01",
+   "close": 62.71
+  },
+  {
+   "date": "2020-06-01",
+   "close": 61.28
+  },
+  {
+   "date": "2020-07-01",
+   "close": 58.06
+  },
+  {
+   "date": "2020-08-01",
+   "close": 55.24
+  },
+  {
+   "date": "2020-09-01",
+   "close": 54.69
+  },
+  {
+   "date": "2020-10-01",
+   "close": 47.16
+  },
+  {
+   "date": "2020-11-01",
+   "close": 54.16
+  },
+  {
+   "date": "2020-12-01",
+   "close": 53.83
+  },
+  {
+   "date": "2021-01-01",
+   "close": 54.77
+  },
+  {
+   "date": "2021-02-01",
+   "close": 56.39
+  },
+  {
+   "date": "2021-03-01",
+   "close": 57.76
+  },
+  {
+   "date": "2021-04-01",
+   "close": 59.21
+  },
+  {
+   "date": "2021-05-01",
+   "close": 58.87
+  },
+  {
+   "date": "2021-06-01",
+   "close": 58.39
+  },
+  {
+   "date": "2021-07-01",
+   "close": 62.26
+  },
+  {
+   "date": "2021-08-01",
+   "close": 61.78
+  },
+  {
+   "date": "2021-09-01",
+   "close": 57.59
+  },
+  {
+   "date": "2021-10-01",
+   "close": 56.08
+  },
+  {
+   "date": "2021-11-01",
+   "close": 51.55
+  },
+  {
+   "date": "2021-12-01",
+   "close": 54.82
+  },
+  {
+   "date": "2022-01-01",
+   "close": 55.32
+  },
+  {
+   "date": "2022-02-01",
+   "close": 53.48
+  },
+  {
+   "date": "2022-03-01",
+   "close": 50.1
+  },
+  {
+   "date": "2022-04-01",
+   "close": 55.82
+  },
+  {
+   "date": "2022-05-01",
+   "close": 55.64
+  },
+  {
+   "date": "2022-06-01",
+   "close": 52.71
+  },
+  {
+   "date": "2022-07-01",
+   "close": 54.44
+  },
+  {
+   "date": "2022-08-01",
+   "close": 51.63
+  },
+  {
+   "date": "2022-09-01",
+   "close": 47.58
+  },
+  {
+   "date": "2022-10-01",
+   "close": 50.54
+  },
+  {
+   "date": "2022-11-01",
+   "close": 51.36
+  },
+  {
+   "date": "2022-12-01",
+   "close": 49.66
+  },
+  {
+   "date": "2023-01-01",
+   "close": 51.03
+  },
+  {
+   "date": "2023-02-01",
+   "close": 52.89
+  },
+  {
+   "date": "2023-03-01",
+   "close": 58.21
+  },
+  {
+   "date": "2023-04-01",
+   "close": 60.39
+  },
+  {
+   "date": "2023-05-01",
+   "close": 54.66
+  },
+  {
+   "date": "2023-06-01",
+   "close": 56.69
+  },
+  {
+   "date": "2023-07-01",
+   "close": 55.34
+  },
+  {
+   "date": "2023-08-01",
+   "close": 53.53
+  },
+  {
+   "date": "2023-09-01",
+   "close": 51.82
+  },
+  {
+   "date": "2023-10-01",
+   "close": 56.46
+  },
+  {
+   "date": "2023-11-01",
+   "close": 59.71
+  },
+  {
+   "date": "2023-12-01",
+   "close": 59.35
+  },
+  {
+   "date": "2024-01-01",
+   "close": 60.88
+  },
+  {
+   "date": "2024-02-01",
+   "close": 59.11
+  },
+  {
+   "date": "2024-03-01",
+   "close": 59.57
+  },
+  {
+   "date": "2024-04-01",
+   "close": 58.09
+  },
+  {
+   "date": "2024-05-01",
+   "close": 59.71
+  },
+  {
+   "date": "2024-06-01",
+   "close": 56.86
+  },
+  {
+   "date": "2024-07-01",
+   "close": 60.2
+  },
+  {
+   "date": "2024-08-01",
+   "close": 62.93
+  },
+  {
+   "date": "2024-09-01",
+   "close": 65.7
+  },
+  {
+   "date": "2024-10-01",
+   "close": 65.72
+  },
+  {
+   "date": "2024-11-01",
+   "close": 64.49
+  },
+  {
+   "date": "2024-12-01",
+   "close": 63.84
+  },
+  {
+   "date": "2025-01-01",
+   "close": 67.26
+  },
+  {
+   "date": "2025-02-01",
+   "close": 68.38
+  },
+  {
+   "date": "2025-03-01",
+   "close": 70.79
+  },
+  {
+   "date": "2025-04-01",
+   "close": 76.39
+  },
+  {
+   "date": "2025-05-01",
+   "close": 75.75
+  },
+  {
+   "date": "2025-06-01",
+   "close": 70.92
+  },
+  {
+   "date": "2025-07-01",
+   "close": 70.35
+  },
+  {
+   "date": "2025-08-01",
+   "close": 71.95
+  },
+  {
+   "date": "2025-09-01",
+   "close": 74.58
+  },
+  {
+   "date": "2025-10-01",
+   "close": 75.81
+  },
+  {
+   "date": "2025-11-01",
+   "close": 77.31
+  },
+  {
+   "date": "2025-12-01",
+   "close": 76.86
+  },
+  {
+   "date": "2026-01-01",
+   "close": 66.5
+  },
+  {
+   "date": "2026-02-01",
+   "close": 72.52
+  },
+  {
+   "date": "2026-03-01",
+   "close": 68.05
+  },
+  {
+   "date": "2026-04-01",
+   "close": 66.68
+  },
+  {
+   "date": "2026-05-01",
+   "close": 60.74
+  },
+  {
+   "date": "2026-06-01",
+   "close": 70.94
+  },
+  {
+   "date": "2026-07-01",
+   "close": 68.37
+  },
+  {
+   "date": "2026-08-01",
+   "close": 64.08
+  },
+  {
+   "date": "2026-09-01",
+   "close": 57.5
+  },
+  {
+   "date": "2026-10-01",
+   "close": 65.15
+  },
+  {
+   "date": "2026-11-01",
+   "close": 69.8
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 24281,
+   "gross_profit": 11521,
+   "operating_income": 3335,
+   "net_income": 1898,
+   "eps": 2.94,
+   "fcf": 2431,
+   "ocf": 3474,
+   "dividends_paid": 1261,
+   "buybacks": 801,
+   "cash": 5856,
+   "lt_debt": 11770,
+   "equity": 17375,
+   "gross_margin": 47.45,
+   "op_margin": 13.73,
+   "net_margin": 7.82,
+   "fcf_margin": 10.01,
+   "pe": 18.72,
+   "ps": 1.46,
+   "ev_ebitda": 11.34,
+   "fcf_yield": 6.84,
+   "div_yield": 3.48,
+   "debt_equity": 0.96,
+   "debt_ebitda": 3.79,
+   "current_ratio": 1.09,
+   "quick_ratio": 0.85,
+   "roe": 11.82,
+   "roic": 9.09,
+   "payout": 65.54,
+   "buyback_yield": 0.54
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 27661,
+   "gross_profit": 12739,
+   "operating_income": 3383,
+   "net_income": 946,
+   "eps": 1.48,
+   "fcf": 2091,
+   "ocf": 2964,
+   "dividends_paid": 1238,
+   "buybacks": 0,
+   "cash": 4682,
+   "lt_debt": 10508,
+   "equity": 17992,
+   "gross_margin": 46.05,
+   "op_margin": 12.23,
+   "net_margin": 3.42,
+   "fcf_margin": 7.56,
+   "pe": 32.59,
+   "ps": 1.12,
+   "ev_ebitda": 10.0,
+   "fcf_yield": 6.78,
+   "div_yield": 4.15,
+   "debt_equity": 0.83,
+   "debt_ebitda": 3.33,
+   "current_ratio": 1.0,
+   "quick_ratio": 0.73,
+   "roe": 5.79,
+   "roic": 6.83,
+   "payout": 129.09,
+   "buyback_yield": 1.08
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 27619,
+   "gross_profit": 13084,
+   "operating_income": 3491,
+   "net_income": 873,
+   "eps": 1.36,
+   "fcf": 2595,
+   "ocf": 3442,
+   "dividends_paid": 1279,
+   "buybacks": 0,
+   "cash": 6001,
+   "lt_debt": 10053,
+   "equity": 16222,
+   "gross_margin": 47.37,
+   "op_margin": 12.64,
+   "net_margin": 3.16,
+   "fcf_margin": 9.4,
+   "pe": 43.12,
+   "ps": 1.36,
+   "ev_ebitda": 10.3,
+   "fcf_yield": 6.89,
+   "div_yield": 3.58,
+   "debt_equity": 1.0,
+   "debt_ebitda": 3.29,
+   "current_ratio": 0.92,
+   "quick_ratio": 0.7,
+   "roe": 5.57,
+   "roic": 7.07,
+   "payout": 145.18,
+   "buyback_yield": -0.35
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 27376,
+   "gross_profit": 13607,
+   "operating_income": 3560,
+   "net_income": 2017,
+   "eps": 3.13,
+   "fcf": 2908,
+   "ocf": 3831,
+   "dividends_paid": 1348,
+   "buybacks": 0,
+   "cash": 6160,
+   "lt_debt": 9520,
+   "equity": 17854,
+   "gross_margin": 49.7,
+   "op_margin": 13.0,
+   "net_margin": 7.37,
+   "fcf_margin": 10.62,
+   "pe": 20.78,
+   "ps": 1.53,
+   "ev_ebitda": 11.79,
+   "fcf_yield": 6.94,
+   "div_yield": 3.3,
+   "debt_equity": 0.83,
+   "debt_ebitda": 3.21,
+   "current_ratio": 0.93,
+   "quick_ratio": 0.73,
+   "roe": 12.32,
+   "roic": 9.32,
+   "payout": 66.7,
+   "buyback_yield": -0.42
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 27283,
+   "gross_profit": 13810,
+   "operating_income": 3668,
+   "net_income": 1817,
+   "eps": 2.82,
+   "fcf": 2724,
+   "ocf": 3779,
+   "dividends_paid": 1379,
+   "buybacks": 486,
+   "cash": 6571,
+   "lt_debt": 9343,
+   "equity": 16969,
+   "gross_margin": 50.62,
+   "op_margin": 13.44,
+   "net_margin": 6.66,
+   "fcf_margin": 9.98,
+   "pe": 27.05,
+   "ps": 1.8,
+   "ev_ebitda": 13.07,
+   "fcf_yield": 5.54,
+   "div_yield": 2.93,
+   "debt_equity": 0.89,
+   "debt_ebitda": 3.23,
+   "current_ratio": 0.91,
+   "quick_ratio": 0.71,
+   "roe": 10.84,
+   "roic": 10.13,
+   "payout": 75.56,
+   "buyback_yield": -0.11
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 27482,
+   "gross_profit": 13751,
+   "operating_income": 3711,
+   "net_income": 1945,
+   "eps": 3.02,
+   "fcf": 2422,
+   "ocf": 3518,
+   "dividends_paid": 1440,
+   "buybacks": 294,
+   "cash": 8339,
+   "lt_debt": 10234,
+   "equity": 17689,
+   "gross_margin": 50.04,
+   "op_margin": 13.5,
+   "net_margin": 7.08,
+   "fcf_margin": 8.81,
+   "pe": 23.11,
+   "ps": 1.63,
+   "ev_ebitda": 10.87,
+   "fcf_yield": 5.39,
+   "div_yield": 3.25,
+   "debt_equity": 0.99,
+   "debt_ebitda": 3.68,
+   "current_ratio": 0.97,
+   "quick_ratio": 0.71,
+   "roe": 12.19,
+   "roic": 9.96,
+   "payout": 73.47,
+   "buyback_yield": 0.07
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires du trimestre",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 7233,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 6876,
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance en données comparables",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 4.0,
+   "prev_label": "T2 2026",
+   "prev": 4.2,
+   "yoy_label": "T3 2025",
+   "yoy": 4.8,
+   "good_when": "up"
+  },
+  {
+   "metric": "Dont effet prix",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 3.6,
+   "prev_label": "T2 2026",
+   "prev": 2.3,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Dont effet volume et mix",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 0.4,
+   "prev_label": "T2 2026",
+   "prev": 1.9,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires du semestre",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 13936,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 13737,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel courant",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 1854,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 1811,
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge opérationnelle courante",
+   "unit": "%",
+   "q_label": "S1 2026",
+   "q": 13.3,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 13.2,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net part du groupe",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 1175,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 1040,
+   "good_when": "up"
+  },
+  {
+   "metric": "BNPA courant dilué",
+   "unit": "€",
+   "q_label": "S1 2026",
+   "q": 1.92,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 1.91,
+   "good_when": "up"
+  },
+  {
+   "metric": "Flux d'exploitation",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 1258,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 1519,
+   "good_when": "up"
+  },
+  {
+   "metric": "Free cash-flow",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 852,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 1172,
+   "good_when": "up"
+  },
+  {
+   "metric": "Dette nette",
+   "unit": "M€",
+   "q_label": "30 juin 2026",
+   "q": 8975,
+   "prev_label": "31 déc. 2025",
+   "prev": 8431,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Danone",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 23.11,
+   "fwd_pe": 17.15,
+   "ps": 1.63,
+   "ev_sales": 1.97,
+   "ev_ebitda": 10.97,
+   "p_fcf": 18.54,
+   "fcf_yield": 5.39,
+   "div_yield": 3.23,
+   "source": "multiples de stockanalysis.com du 23 oct. 2026 ramenés au cours du 13 nov. 2026 (69,80 €) par cette analyse"
+  },
+  {
+   "company": "Nestlé",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-10-23",
+   "pe": 28.95,
+   "fwd_pe": 17.74,
+   "ps": 2.43,
+   "ev_sales": 3.07,
+   "ev_ebitda": 15.08,
+   "p_fcf": 17.2,
+   "fcf_yield": 5.81,
+   "div_yield": 3.7,
+   "source": "stockanalysis.com"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 27482,
+   "rev_growth": 2.0,
+   "op_margin": 12.5,
+   "tax_rate": 28.0,
+   "da_pct": 3.7,
+   "capex_pct": 4.0,
+   "nwc_pct": 5.0,
+   "other_pct": -0.5,
+   "wacc": 7.5,
+   "terminal_g": 1.5,
+   "rationale": "Volumes en baisse et marge des produits laitiers qui continue de s'éroder : marge proche de celle de 2022 (12,2 %), avec des charges non courantes persistantes."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 27482,
+   "rev_growth": 3.5,
+   "op_margin": 13.5,
+   "tax_rate": 28.0,
+   "da_pct": 3.7,
+   "capex_pct": 4.0,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 6.5,
+   "terminal_g": 2.0,
+   "rationale": "Bas de la fourchette visée par Danone (3 à 5 % de croissance comparable) après effets de change, et marge au niveau des douze derniers mois."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 27482,
+   "rev_growth": 4.5,
+   "op_margin": 14.5,
+   "tax_rate": 28.0,
+   "da_pct": 3.7,
+   "capex_pct": 4.0,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 6.2,
+   "terminal_g": 2.2,
+   "rationale": "Volumes qui repartent, acquisitions relutives et marge qui gagne un point grâce à la nutrition spécialisée."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 4,
+   "peer1": "Nestlé",
+   "peer1_score": 5,
+   "peer2": "Unilever",
+   "peer2_score": 5,
+   "comment": "Des marques fortes dans la santé (evian, Activia, Aptamil, Alpro), mais un portefeuille plus étroit que celui des deux géants."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 3,
+   "peer1": "Nestlé",
+   "peer1_score": 3,
+   "peer2": "Unilever",
+   "peer2_score": 2,
+   "comment": "Réels en nutrition médicale et infantile, où l'on change rarement de produit une fois adopté ; faibles pour les yaourts et les eaux."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 1,
+   "peer1": "Nestlé",
+   "peer1_score": 1,
+   "peer2": "Unilever",
+   "peer2_score": 1,
+   "comment": "Aucun : ce sont des produits de grande consommation."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 3,
+   "peer1": "Nestlé",
+   "peer1_score": 4,
+   "peer2": "Unilever",
+   "peer2_score": 4,
+   "comment": "Les hausses passent (+3,6 % au T3 2026), mais au prix de volumes en baisse en Europe, en Amérique du Nord et en Chine."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 4,
+   "peer1": "Nestlé",
+   "peer1_score": 5,
+   "peer2": "Unilever",
+   "peer2_score": 5,
+   "comment": "Présence mondiale et accès aux hôpitaux et pharmacies pour la nutrition médicale ; taille inférieure à celle des deux concurrents."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 4,
+   "peer1": "Nestlé",
+   "peer1_score": 4,
+   "peer2": "Unilever",
+   "peer2_score": 3,
+   "comment": "Recherche en nutrition infantile et médicale, souches de ferments et formulations propres."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 3,
+   "peer1": "Nestlé",
+   "peer1_score": 4,
+   "peer2": "Unilever",
+   "peer2_score": 4,
+   "comment": "Échelle plus réduite ; la marge des produits laitiers n'était que de 7,1 % au S1 2026, contre 22,1 % en nutrition spécialisée."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Une valeur défensive redevenue abordable, dont la croissance repose trop sur les prix",
+   "text": "Danone tient ses objectifs trimestre après trimestre, améliore sa marge et se paie moins cher que sa propre moyenne et que Nestlé ; le scénario central du modèle de flux actualisés ressort au-dessus du cours. Mais la croissance du troisième trimestre vient presque entièrement des hausses de prix, le cash-flow libre du premier semestre a reculé de plus d'un quart et plusieurs acquisitions vont alourdir la dette. Le dossier devient convaincant si les volumes repartent et si le cash-flow se redresse au second semestre : ce sont les deux preuves à attendre.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des objectifs tenus",
+   "text": "Croissance comparable de 4,0 % au T3 2026, au-dessus des 3,7 % attendus ; l'objectif annuel de 3 à 5 % est confirmé, avec un résultat opérationnel courant qui doit progresser plus vite que les ventes.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires du T3 2026 (28 oct. 2026), repris par ABC Bourse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une marge en progression régulière",
+   "text": "Marge opérationnelle passée de 12,2 % en 2022 à 13,4 % en 2025, puis 13,3 % au S1 2026 (+12 points de base sur un an).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios ; Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une nutrition spécialisée très rentable",
+   "text": "Environ un tiers des ventes pour une marge opérationnelle courante de 22,1 % au S1 2026, et une croissance comparable de 4,5 % au T2.",
+   "status": "Fait confirmé",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation en retrait",
+   "text": "PER prévisionnel d'environ 17,2x au cours du 13 novembre 2026 (15,3x le 23 octobre), contre 17,7x pour Nestlé relevé fin octobre, et EV/EBITDA proche de sa moyenne des cinq derniers exercices (voir l'onglet Valorisation).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (23 oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un dividende couvert et croissant",
+   "text": "2,25 € par action au titre de 2025 contre 1,94 € pour 2021 ; les 1,4 Md€ versés en 2025 représentent la moitié du cash-flow libre.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une croissance tirée par les prix",
+   "text": "Au T3 2026, l'effet prix atteint 3,6 % et l'effet volume et mix seulement 0,4 %, avec des volumes en baisse en Europe, en Amérique du Nord et en Chine ; RBC relève des volumes inférieurs de 70 points de base aux attentes.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires du T3 2026 (28 oct. 2026), repris par ABC Bourse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un cash-flow en net recul",
+   "text": "Cash-flow libre de 852 M€ au S1 2026 contre 1 172 M€ un an plus tôt (−27,3 %), sous l'effet de stocks de sécurité et d'investissements en hausse.",
+   "status": "Fait confirmé",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des produits laitiers peu rentables",
+   "text": "Près de la moitié des ventes pour une marge opérationnelle courante de 7,1 % au S1 2026, en baisse de 68 points de base.",
+   "status": "Fait confirmé",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Les rappels de laits infantiles",
+   "text": "Leurs coûts figurent dans les éléments non courants et ont pesé sur la marge en Europe ; la direction reconnaît que la catégorie reste faible. Le coût total n'est pas chiffré.",
+   "status": "Fait confirmé, montant non publié",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026) ; Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une dette qui remonte avec les acquisitions",
+   "text": "Dette nette passée de 8,4 à 9,0 Md€ en six mois, avant l'intégration de Huel, de MADE Group et de la coentreprise laitière australienne. Le prix de Huel, autour de 1 Md€ selon la presse, n'est pas confirmé par Danone.",
+   "status": "Fait confirmé, prix non confirmé",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Volumes",
+   "text": "Si les hausses de prix continuent de faire reculer les volumes, la croissance visée ne sera plus tenable.",
+   "status": "Risque majeur",
+   "source": "Chiffre d'affaires du T3 2026 (28 oct. 2026), repris par ABC Bourse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Sécurité alimentaire et réputation",
+   "text": "Un nouveau rappel en nutrition infantile toucherait la division la plus rentable du groupe.",
+   "status": "Risque majeur",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Inflation des matières premières et de l'énergie",
+   "text": "Liée au conflit au Moyen-Orient, elle se répercute avec retard dans les prix de vente.",
+   "status": "Risque significatif",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Chine",
+   "text": "Normalisation de la nutrition infantile, faiblesse de la boisson Mizone et achats groupés dans la nutrition médicale.",
+   "status": "Risque significatif",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Acquisitions et change",
+   "text": "Intégration de plusieurs acquisitions en même temps ; les effets de change ont retiré 3,0 % aux ventes du S1 2026.",
+   "status": "Risque modéré",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires publié qui stagne autour de 27 Md€",
+   "text": "27,7 Md€ en 2022, 27,3 Md€ en 2025 : la croissance comparable (+4,5 % en 2025) est effacée en publié par les changes et les variations de périmètre.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios ; communiqué des résultats 2025"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge brute en nette hausse",
+   "text": "De 46,1 % en 2022 à 50,6 % en 2025.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un résultat net très irrégulier",
+   "text": "Moins de 1 Md€ en 2022 et en 2023, autour de 2 Md€ les autres années, alors que le résultat opérationnel est resté stable : l'écart vient d'éléments non courants.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre supérieur au résultat net chaque année",
+   "text": "Entre 1,3 et 3 fois le résultat net depuis 2021 : la génération de trésorerie est plus régulière que le bénéfice comptable.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une dette brute élevée mais stable",
+   "text": "Entre 15 et 17 Md€ depuis 2021, soit 3,2 à 3,8 fois l'EBITDA ; nette de la trésorerie, elle représentait 1,7 fois l'EBITDA fin 2025.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios ; marketscreener.com, consensus"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un nombre d'actions stable",
+   "text": "Environ 643 millions : les rachats ne font que compenser les plans d'actionnariat salarié.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La nature des charges « non courantes »",
+   "text": "Elles reviennent chaque semestre (238 M€ au S1 2025, 161 M€ au S1 2026) et expliquent les faibles résultats nets de 2022 et 2023 : il faut vérifier ce qui est réellement exceptionnel.",
+   "status": "À creuser",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les stocks de sécurité",
+   "text": "Un analyste a évoqué environ 250 M€, sans confirmation de la direction ; leur dénouement au second semestre conditionne le rebond du cash-flow.",
+   "status": "À creuser",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La baisse des amortissements",
+   "text": "Un recul d'environ 100 M€ a été relevé pendant la conférence ; la direction a répondu brièvement qu'il n'y avait pas d'effet exceptionnel.",
+   "status": "À creuser",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les échéances de dette à court terme",
+   "text": "6,3 Md€ à moins d'un an fin juin 2026 contre 4,8 Md€ six mois plus tôt, pour un ratio de liquidité générale de 0,97.",
+   "status": "À creuser",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le prix payé pour les acquisitions",
+   "text": "Les montants de Huel et de MADE Group ne sont pas publiés ; la direction dit viser un rendement des capitaux investis à deux chiffres.",
+   "status": "À creuser",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026) ; Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Baisse du cash-flow",
+   "text": "Flux d'exploitation en recul de 17,1 % et cash-flow libre de 27,3 % au S1 2026 ; sur douze mois, le cash-flow libre revient à 2,4 Md€ contre 2,7 Md€ en 2025.",
+   "status": "Fait confirmé",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026) ; stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Hausse de la dette",
+   "text": "Dette financière totale passée de 15,1 à 17,4 Md€ en six mois ; dette nette publiée en hausse de 544 M€.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios ; Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écart d'acquisition supérieur aux fonds propres",
+   "text": "17,9 Md€ d'écarts d'acquisition pour 17,7 Md€ de fonds propres fin juin 2026 : une dépréciation pèserait directement sur le résultat.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Charges non courantes récurrentes",
+   "text": "Présentes chaque année, elles flattent les indicateurs « courants » mis en avant par le groupe.",
+   "status": "Point de vigilance",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Créances clients",
+   "text": "En hausse de 11 % en six mois (3,0 à 3,4 Md€) pour des ventes en hausse de 1,4 % ; la saisonnalité entre décembre et juin peut l'expliquer en partie.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Stocks",
+   "text": "En hausse de 10 % en six mois (2,3 à 2,6 Md€), ce que la direction attribue aux stocks de sécurité.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios ; Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Marge des produits laitiers",
+   "text": "En baisse de 68 points de base au S1 2026, alors que la marge du groupe progresse.",
+   "status": "Point de vigilance",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Ventes d'initiés",
+   "text": "Non examiné : les déclarations individuelles des dirigeants à l'AMF n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dilution",
+   "text": "Aucune : le nombre d'actions est stable sur un an (−0,07 %).",
+   "status": "Pas de signal",
+   "source": "stockanalysis.com (23 oct. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Correctement valorisée, avec une légère décote",
+   "text": "Aux cours de la seconde quinzaine d'octobre (autour de 62 €), le PER et l'EV/EBITDA sont inférieurs à leur moyenne 2021–2025 et tous les multiples sont plus bas que ceux de Nestlé. Le cours a repris environ 10 % depuis, ce qui réduit cette décote. Verdict : raisonnablement valorisée, sans marge de sécurité importante.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Hypothèses de lecture",
+   "text": "La moyenne du PER est gonflée par les résultats nets très faibles de 2022 et 2023 : l'EV/EBITDA et le rendement du cash-flow libre sont plus fiables ici. Le PEG de 3,0 publié par stockanalysis.com signale un PER élevé au regard de la croissance attendue des bénéfices. Les estimations 2026 des pairs n'étaient pas accessibles.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (23 oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Rebond du cash-flow au second semestre",
+   "text": "Il dépend du dénouement des stocks de sécurité constitués au premier semestre.",
+   "status": "Partiellement intégré",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Hausses de prix dans les produits laitiers",
+   "text": "Ciblées, à partir du T3 2026, pour reconstruire la marge de la division.",
+   "status": "Partiellement intégré",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Acquisitions",
+   "text": "Huel est consolidé depuis le 1er septembre 2026 et Kate Farms entre dans la croissance comparable au T3 ; MADE Group apporterait plus de 400 M€ de ventes selon la direction.",
+   "status": "Partiellement intégré",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026) ; aide-mémoire Danone du T3 2026"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Yaourts hyperprotéinés et nutrition médicale",
+   "text": "Croissance à deux chiffres des yaourts riches en protéines dans toutes les régions, selon la direction.",
+   "status": "Largement intégré dans les attentes",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Normalisation de la nutrition infantile en Europe",
+   "text": "Après les rappels, soutenue par une campagne lancée au T3.",
+   "status": "Peu intégré",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario de croissance",
+   "text": "Plusieurs trimestres de volumes négatifs, une nouvelle alerte sanitaire ou une marge des produits laitiers qui continue de baisser malgré les hausses de prix.",
+   "status": "Invalidation",
+   "source": "Chiffre d'affaires du T3 2026 (28 oct. 2026), repris par ABC Bourse"
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Croissance comparable de 4,2 % au T2 dont 1,9 % de volume et mix, marge opérationnelle courante de 13,3 % et progression dans toutes les catégories et toutes les régions.",
+   "status": "",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Objectifs 2026 confirmés (3 à 5 % de croissance comparable, résultat opérationnel courant en hausse plus rapide). Aucun objectif chiffré pour le cash-flow libre, les investissements, l'endettement ou les rachats d'actions.",
+   "status": "",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Yaourts hyperprotéinés, skyr, kéfir et Alpro ; nutrition médicale ; nutrition infantile en Chine et en Amérique latine ; Volvic en Europe et AQUA en Indonésie.",
+   "status": "",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Rappels et approvisionnement perturbé en laits infantiles en Europe, compétitivité et capacités en Amérique du Nord, faiblesse de Mizone en Chine, inflation des matières premières et de l'énergie.",
+   "status": "",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui a été esquivé",
+   "text": "L'ampleur du ralentissement des volumes en Chine, le calendrier du redressement en Amérique du Nord, le montant des stocks de sécurité, les attentes d'inflation des coûts et toute indication de marge par division.",
+   "status": "",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Lucide sur les insuffisances : la direction dit n'être qu'au début du travail en Amérique du Nord. Beaucoup d'insistance sur le « modèle » de création de valeur, peu de chiffres précis.",
+   "status": "",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "L'équilibre entre prix et volumes au T4, la marge des produits laitiers, le cash-flow libre annuel et la clôture des acquisitions ; résultats annuels attendus en février 2027.",
+   "status": "",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026) ; Chiffre d'affaires du T3 2026 (28 oct. 2026), repris par ABC Bourse"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Rachats d'actions : simple compensation de la dilution",
+   "text": "Mandat de rachat d'environ 3,8 millions d'actions lancé en décembre 2025 pour couvrir les plans d'actionnariat salarié ; 486 M€ rachetés en 2025.",
+   "status": "Routine",
+   "source": "Danone, communiqué du 4 déc. 2025 ; stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Reclassement interne de 5,8 millions d'actions",
+   "text": "Rachetées à la filiale espagnole le 17 décembre 2025, sans effet sur l'autodétention totale : une simplification juridique.",
+   "status": "Routine",
+   "source": "Boursorama (AOF), déc. 2025"
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Trois grands actionnaires au-dessus de 5 %",
+   "text": "Artisan Partners 6,6 %, BlackRock 6,6 % et Capital Group 5,1 % ; les salariés détiennent 1,7 %. Artisan et Capital sont des gérants actifs : leurs positions reflètent un choix, celle de BlackRock surtout des fonds indiciels.",
+   "status": "Donnée indicative",
+   "source": "societe.com (30 juil. 2026)"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Dirigeants : 0,01 % du capital",
+   "text": "Les transactions individuelles déclarées à l'AMF n'ont pas été passées en revue ici.",
+   "status": "Non vérifié",
+   "source": "stockanalysis.com (23 oct. 2026)"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Pourquoi ces signaux ne suffisent pas",
+   "text": "Les dirigeants vendent pour des raisons personnelles ou fiscales et les fonds indiciels achètent mécaniquement : ni les uns ni les autres ne prédisent le cours. Ces mouvements se lisent en complément des fondamentaux, jamais seuls.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Les volumes repartent, les acquisitions tiennent leurs promesses et la marge gagne un point.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance dans le bas de la fourchette visée après effets de change, marge stable et cash-flow libre qui se normalise.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Les volumes reculent, la marge des produits laitiers continue de baisser et les charges non courantes persistent.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Effet volume et mix",
+   "text": "0,4 % au T3 2026 après 1,9 % au T2 : c'est l'indicateur central du dossier.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (28 oct. 2026), repris par ABC Bourse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Marge opérationnelle courante annuelle",
+   "text": "13,4 % en 2025 ; elle doit progresser en 2026 selon l'objectif du groupe.",
+   "status": "",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cash-flow libre annuel",
+   "text": "2,8 Md€ publiés pour 2025 ; le consensus attend 2,4 Md€ pour 2026.",
+   "status": "",
+   "source": "marketscreener.com, consensus"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Dette nette après acquisitions",
+   "text": "9,0 Md€ fin juin 2026, niveau que le consensus attend aussi pour la fin de l'année.",
+   "status": "",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026) ; marketscreener.com, consensus"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Marge des produits laitiers",
+   "text": "7,1 % au S1 2026, en baisse de 68 points de base.",
+   "status": "",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Nutrition infantile en Europe",
+   "text": "La catégorie restait faible à l'été 2026 après les rappels.",
+   "status": "",
+   "source": "Conférence de résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "les volumes repassent durablement au-dessus de 1,5 % et que le cash-flow libre annuel retrouve son niveau de 2025 : la décote face à Nestlé n'aurait plus de raison d'être.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "les volumes deviennent négatifs, si un nouveau rappel touche la nutrition infantile ou si les acquisitions font monter la dette sans améliorer la marge.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage à deux vitesses",
+   "text": "Solide en nutrition spécialisée, où la recommandation médicale, la recherche et la confiance des parents protègent des marges supérieures à 20 % ; faible dans les produits laitiers, où les marques de distributeur et la sensibilité aux prix limitent la rentabilité. La durabilité de l'ensemble dépend de la capacité du groupe à déplacer son portefeuille vers la première activité.",
+   "status": "Opinion de l'analyse",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "9,0 Md€, dette nette publiée au 30 juin 2026. Les acquisitions clôturées depuis (Huel notamment) ne sont pas incluses, faute de montants publiés.",
+   "status": "Hypothèse",
+   "source": "Communiqué des résultats du S1 2026 (29 juil. 2026)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Calage du modèle",
+   "text": "Avec la marge et les investissements des douze derniers mois, le modèle donne un flux proche du cash-flow libre publié avant frais financiers ; les « autres flux » sont donc à zéro dans les scénarios central et optimiste.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Ce que le modèle ignore",
+   "text": "Les intérêts minoritaires ne sont pas déduits et un seul taux de croissance s'applique aux cinq années. Pour une valeur défensive, le résultat est très sensible au taux d'actualisation. Les valeurs sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Limite",
+   "source": ""
+  }
+ ]
+}

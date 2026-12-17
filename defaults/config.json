@@ -1,0 +1,8 @@
+{
+ "port": 8765,
+ "ollama_url": "http://127.0.0.1:11434",
+ "ollama_model": "gpt-oss:20b",
+ "synthese_par_ia": true,
+ "agent_id": "dashboard",
+ "agent_timeout": 900
+}

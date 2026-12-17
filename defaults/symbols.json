@@ -1,0 +1,142 @@
+{
+ "TTE": {
+  "yahoo": "TTE",
+  "fiche_q_end": "2026-09-30"
+ },
+ "BN": {
+  "yahoo": "BN.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "ALO": {
+  "yahoo": "ALO.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "NVDA": {
+  "yahoo": "NVDA",
+  "fiche_q_end": "2026-10-25"
+ },
+ "SNDK": {
+  "yahoo": "SNDK",
+  "fiche_q_end": "2026-10-02"
+ },
+ "AI": {
+  "yahoo": "AI.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "SAN": {
+  "yahoo": "SAN.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "DG": {
+  "yahoo": "DG.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "BEN": {
+  "yahoo": "BEN.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "RBT": {
+  "yahoo": "RBT.PA",
+  "fiche_q_end": "2026-06-30"
+ },
+ "CS": {
+  "yahoo": "CS.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "ENGI": {
+  "yahoo": "ENGI.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "SOLB": {
+  "yahoo": "SOLB.BR",
+  "fiche_q_end": "2026-09-30"
+ },
+ "UMI": {
+  "yahoo": "UMI.BR",
+  "fiche_q_end": "2026-06-30"
+ },
+ "LBIRD": {
+  "yahoo": "LBIRD.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "DNP": {
+  "yahoo": "DNP.WA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "SGN": {
+  "yahoo": "SGN.WA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "ACP": {
+  "yahoo": "ACP.WA",
+  "fiche_q_end": "2026-06-30"
+ },
+ "V": {
+  "yahoo": "V",
+  "fiche_q_end": "2026-09-30"
+ },
+ "MA": {
+  "yahoo": "MA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "SPGI": {
+  "yahoo": "SPGI",
+  "fiche_q_end": "2026-09-30"
+ },
+ "MSCI": {
+  "yahoo": "MSCI",
+  "fiche_q_end": "2026-09-30"
+ },
+ "BLK": {
+  "yahoo": "BLK",
+  "fiche_q_end": "2026-09-30"
+ },
+ "MSFT": {
+  "yahoo": "MSFT",
+  "fiche_q_end": "2026-09-30"
+ },
+ "GOOGL": {
+  "yahoo": "GOOGL",
+  "fiche_q_end": "2026-09-30"
+ },
+ "AMZN": {
+  "yahoo": "AMZN",
+  "fiche_q_end": "2026-09-30"
+ },
+ "META": {
+  "yahoo": "META",
+  "fiche_q_end": "2026-09-30"
+ },
+ "BKNG": {
+  "yahoo": "BKNG",
+  "fiche_q_end": "2026-09-30"
+ },
+ "ASML": {
+  "yahoo": "ASML.AS",
+  "fiche_q_end": "2026-09-30"
+ },
+ "RMS": {
+  "yahoo": "RMS.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "SU": {
+  "yahoo": "SU.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "GTT": {
+  "yahoo": "GTT.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "ENX": {
+  "yahoo": "ENX.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "AMUN": {
+  "yahoo": "AMUN.PA",
+  "fiche_q_end": "2026-09-30"
+ },
+ "ABS": {
+  "yahoo": "ABS.WA",
+  "fiche_q_end": "2026-09-30"
+ }
+}

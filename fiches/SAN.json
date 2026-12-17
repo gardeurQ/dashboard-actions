@@ -1,0 +1,1669 @@
+{
+ "company": {
+  "ticker": "SAN",
+  "name": "Sanofi",
+  "initials": "SA",
+  "listing": "Euronext Paris : SAN · Nasdaq : SNY",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "France",
+  "tag": "Éligible PEA",
+  "sector": "Pharmacie et vaccins",
+  "price_basis": "Cours en euros reconstitués à partir du certificat américain SNY (2 certificats pour 1 action), non ajustés des dividendes, convertis au taux moyen mensuel euro-dollar, de septembre 2013 à octobre 2026 ; le dernier point est la clôture de Paris du 13 novembre 2026 (87,60 €, ABC Bourse).",
+  "shares_m": 1212,
+  "net_debt_m": 15513,
+  "verdict": "Positif prudent",
+  "verdict_line": "Croissance forte et valorisation basse, mais l'après-Dupixent reste à prouver",
+  "fund_note": "Exercices civils, normes IFRS. La ligne « 12 mois » couvre octobre 2025 à septembre 2026 pour le compte de résultat, juillet 2025 à juin 2026 pour les flux de trésorerie et le bilan au 30 juin 2026 ; les multiples sont recalculés au dernier cours. Le bénéfice IFRS est fortement réduit par des dépréciations et des charges de restructuration : le bénéfice « des activités » suivi par le groupe est bien plus élevé (7,83 € par action en 2025)."
+ },
+ "prices": [
+  {
+   "date": "2013-09-01",
+   "close": 75.77
+  },
+  {
+   "date": "2013-10-01",
+   "close": 78.38
+  },
+  {
+   "date": "2013-11-01",
+   "close": 78.32
+  },
+  {
+   "date": "2013-12-01",
+   "close": 78.25
+  },
+  {
+   "date": "2014-01-01",
+   "close": 71.82
+  },
+  {
+   "date": "2014-02-01",
+   "close": 75.87
+  },
+  {
+   "date": "2014-03-01",
+   "close": 75.61
+  },
+  {
+   "date": "2014-04-01",
+   "close": 77.91
+  },
+  {
+   "date": "2014-05-01",
+   "close": 77.59
+  },
+  {
+   "date": "2014-06-01",
+   "close": 78.22
+  },
+  {
+   "date": "2014-07-01",
+   "close": 77.25
+  },
+  {
+   "date": "2014-08-01",
+   "close": 82.16
+  },
+  {
+   "date": "2014-09-01",
+   "close": 87.56
+  },
+  {
+   "date": "2014-10-01",
+   "close": 72.95
+  },
+  {
+   "date": "2014-11-01",
+   "close": 77.43
+  },
+  {
+   "date": "2014-12-01",
+   "close": 73.99
+  },
+  {
+   "date": "2015-01-01",
+   "close": 79.36
+  },
+  {
+   "date": "2015-02-01",
+   "close": 86.1
+  },
+  {
+   "date": "2015-03-01",
+   "close": 91.39
+  },
+  {
+   "date": "2015-04-01",
+   "close": 93.42
+  },
+  {
+   "date": "2015-05-01",
+   "close": 88.49
+  },
+  {
+   "date": "2015-06-01",
+   "close": 88.24
+  },
+  {
+   "date": "2015-07-01",
+   "close": 98.19
+  },
+  {
+   "date": "2015-08-01",
+   "close": 87.86
+  },
+  {
+   "date": "2015-09-01",
+   "close": 84.55
+  },
+  {
+   "date": "2015-10-01",
+   "close": 89.67
+  },
+  {
+   "date": "2015-11-01",
+   "close": 82.45
+  },
+  {
+   "date": "2015-12-01",
+   "close": 78.34
+  },
+  {
+   "date": "2016-01-01",
+   "close": 76.72
+  },
+  {
+   "date": "2016-02-01",
+   "close": 71.31
+  },
+  {
+   "date": "2016-03-01",
+   "close": 72.14
+  },
+  {
+   "date": "2016-04-01",
+   "close": 72.45
+  },
+  {
+   "date": "2016-05-01",
+   "close": 72.84
+  },
+  {
+   "date": "2016-06-01",
+   "close": 74.52
+  },
+  {
+   "date": "2016-07-01",
+   "close": 77.12
+  },
+  {
+   "date": "2016-08-01",
+   "close": 68.65
+  },
+  {
+   "date": "2016-09-01",
+   "close": 68.09
+  },
+  {
+   "date": "2016-10-01",
+   "close": 70.62
+  },
+  {
+   "date": "2016-11-01",
+   "close": 74.5
+  },
+  {
+   "date": "2016-12-01",
+   "close": 76.7
+  },
+  {
+   "date": "2017-01-01",
+   "close": 76.69
+  },
+  {
+   "date": "2017-02-01",
+   "close": 81.0
+  },
+  {
+   "date": "2017-03-01",
+   "close": 84.65
+  },
+  {
+   "date": "2017-04-01",
+   "close": 88.3
+  },
+  {
+   "date": "2017-05-01",
+   "close": 89.76
+  },
+  {
+   "date": "2017-06-01",
+   "close": 85.3
+  },
+  {
+   "date": "2017-07-01",
+   "close": 82.15
+  },
+  {
+   "date": "2017-08-01",
+   "close": 82.69
+  },
+  {
+   "date": "2017-09-01",
+   "close": 83.59
+  },
+  {
+   "date": "2017-10-01",
+   "close": 80.44
+  },
+  {
+   "date": "2017-11-01",
+   "close": 77.73
+  },
+  {
+   "date": "2017-12-01",
+   "close": 72.66
+  },
+  {
+   "date": "2018-01-01",
+   "close": 72.03
+  },
+  {
+   "date": "2018-02-01",
+   "close": 63.61
+  },
+  {
+   "date": "2018-03-01",
+   "close": 64.99
+  },
+  {
+   "date": "2018-04-01",
+   "close": 64.09
+  },
+  {
+   "date": "2018-05-01",
+   "close": 64.74
+  },
+  {
+   "date": "2018-06-01",
+   "close": 68.52
+  },
+  {
+   "date": "2018-07-01",
+   "close": 74.21
+  },
+  {
+   "date": "2018-08-01",
+   "close": 74.22
+  },
+  {
+   "date": "2018-09-01",
+   "close": 76.57
+  },
+  {
+   "date": "2018-10-01",
+   "close": 77.86
+  },
+  {
+   "date": "2018-11-01",
+   "close": 79.81
+  },
+  {
+   "date": "2018-12-01",
+   "close": 76.29
+  },
+  {
+   "date": "2019-01-01",
+   "close": 76.11
+  },
+  {
+   "date": "2019-02-01",
+   "close": 73.31
+  },
+  {
+   "date": "2019-03-01",
+   "close": 78.4
+  },
+  {
+   "date": "2019-04-01",
+   "close": 77.85
+  },
+  {
+   "date": "2019-05-01",
+   "close": 72.28
+  },
+  {
+   "date": "2019-06-01",
+   "close": 76.62
+  },
+  {
+   "date": "2019-07-01",
+   "close": 74.39
+  },
+  {
+   "date": "2019-08-01",
+   "close": 77.19
+  },
+  {
+   "date": "2019-09-01",
+   "close": 84.15
+  },
+  {
+   "date": "2019-10-01",
+   "close": 83.34
+  },
+  {
+   "date": "2019-11-01",
+   "close": 84.48
+  },
+  {
+   "date": "2019-12-01",
+   "close": 90.34
+  },
+  {
+   "date": "2020-01-01",
+   "close": 86.99
+  },
+  {
+   "date": "2020-02-01",
+   "close": 84.78
+  },
+  {
+   "date": "2020-03-01",
+   "close": 79.16
+  },
+  {
+   "date": "2020-04-01",
+   "close": 86.16
+  },
+  {
+   "date": "2020-05-01",
+   "close": 90.05
+  },
+  {
+   "date": "2020-06-01",
+   "close": 90.68
+  },
+  {
+   "date": "2020-07-01",
+   "close": 91.31
+  },
+  {
+   "date": "2020-08-01",
+   "close": 85.5
+  },
+  {
+   "date": "2020-09-01",
+   "close": 85.14
+  },
+  {
+   "date": "2020-10-01",
+   "close": 76.99
+  },
+  {
+   "date": "2020-11-01",
+   "close": 84.9
+  },
+  {
+   "date": "2020-12-01",
+   "close": 79.87
+  },
+  {
+   "date": "2021-01-01",
+   "close": 77.53
+  },
+  {
+   "date": "2021-02-01",
+   "close": 75.89
+  },
+  {
+   "date": "2021-03-01",
+   "close": 83.11
+  },
+  {
+   "date": "2021-04-01",
+   "close": 87.54
+  },
+  {
+   "date": "2021-05-01",
+   "close": 87.98
+  },
+  {
+   "date": "2021-06-01",
+   "close": 87.42
+  },
+  {
+   "date": "2021-07-01",
+   "close": 87.23
+  },
+  {
+   "date": "2021-08-01",
+   "close": 88.01
+  },
+  {
+   "date": "2021-09-01",
+   "close": 81.95
+  },
+  {
+   "date": "2021-10-01",
+   "close": 86.95
+  },
+  {
+   "date": "2021-11-01",
+   "close": 83.34
+  },
+  {
+   "date": "2021-12-01",
+   "close": 88.66
+  },
+  {
+   "date": "2022-01-01",
+   "close": 91.9
+  },
+  {
+   "date": "2022-02-01",
+   "close": 92.43
+  },
+  {
+   "date": "2022-03-01",
+   "close": 93.18
+  },
+  {
+   "date": "2022-04-01",
+   "close": 96.73
+  },
+  {
+   "date": "2022-05-01",
+   "close": 100.79
+  },
+  {
+   "date": "2022-06-01",
+   "close": 94.69
+  },
+  {
+   "date": "2022-07-01",
+   "close": 97.76
+  },
+  {
+   "date": "2022-08-01",
+   "close": 81.01
+  },
+  {
+   "date": "2022-09-01",
+   "close": 76.82
+  },
+  {
+   "date": "2022-10-01",
+   "close": 87.75
+  },
+  {
+   "date": "2022-11-01",
+   "close": 88.99
+  },
+  {
+   "date": "2022-12-01",
+   "close": 91.46
+  },
+  {
+   "date": "2023-01-01",
+   "close": 91.19
+  },
+  {
+   "date": "2023-02-01",
+   "close": 87.55
+  },
+  {
+   "date": "2023-03-01",
+   "close": 101.62
+  },
+  {
+   "date": "2023-04-01",
+   "close": 97.88
+  },
+  {
+   "date": "2023-05-01",
+   "close": 93.9
+  },
+  {
+   "date": "2023-06-01",
+   "close": 99.45
+  },
+  {
+   "date": "2023-07-01",
+   "close": 96.45
+  },
+  {
+   "date": "2023-08-01",
+   "close": 97.49
+  },
+  {
+   "date": "2023-09-01",
+   "close": 100.52
+  },
+  {
+   "date": "2023-10-01",
+   "close": 85.66
+  },
+  {
+   "date": "2023-11-01",
+   "close": 86.42
+  },
+  {
+   "date": "2023-12-01",
+   "close": 91.17
+  },
+  {
+   "date": "2024-01-01",
+   "close": 91.57
+  },
+  {
+   "date": "2024-02-01",
+   "close": 88.67
+  },
+  {
+   "date": "2024-03-01",
+   "close": 89.42
+  },
+  {
+   "date": "2024-04-01",
+   "close": 91.81
+  },
+  {
+   "date": "2024-05-01",
+   "close": 90.71
+  },
+  {
+   "date": "2024-06-01",
+   "close": 90.16
+  },
+  {
+   "date": "2024-07-01",
+   "close": 95.53
+  },
+  {
+   "date": "2024-08-01",
+   "close": 102.11
+  },
+  {
+   "date": "2024-09-01",
+   "close": 103.8
+  },
+  {
+   "date": "2024-10-01",
+   "close": 97.07
+  },
+  {
+   "date": "2024-11-01",
+   "close": 91.31
+  },
+  {
+   "date": "2024-12-01",
+   "close": 92.11
+  },
+  {
+   "date": "2025-01-01",
+   "close": 104.94
+  },
+  {
+   "date": "2025-02-01",
+   "close": 104.62
+  },
+  {
+   "date": "2025-03-01",
+   "close": 102.58
+  },
+  {
+   "date": "2025-04-01",
+   "close": 97.85
+  },
+  {
+   "date": "2025-05-01",
+   "close": 87.58
+  },
+  {
+   "date": "2025-06-01",
+   "close": 83.77
+  },
+  {
+   "date": "2025-07-01",
+   "close": 78.21
+  },
+  {
+   "date": "2025-08-01",
+   "close": 84.97
+  },
+  {
+   "date": "2025-09-01",
+   "close": 80.42
+  },
+  {
+   "date": "2025-10-01",
+   "close": 86.9
+  },
+  {
+   "date": "2025-11-01",
+   "close": 86.31
+  },
+  {
+   "date": "2025-12-01",
+   "close": 82.77
+  },
+  {
+   "date": "2026-01-01",
+   "close": 80.11
+  },
+  {
+   "date": "2026-02-01",
+   "close": 82.31
+  },
+  {
+   "date": "2026-03-01",
+   "close": 83.38
+  },
+  {
+   "date": "2026-04-01",
+   "close": 79.64
+  },
+  {
+   "date": "2026-05-01",
+   "close": 74.77
+  },
+  {
+   "date": "2026-06-01",
+   "close": 74.09
+  },
+  {
+   "date": "2026-07-01",
+   "close": 75.43
+  },
+  {
+   "date": "2026-08-01",
+   "close": 76.52
+  },
+  {
+   "date": "2026-09-01",
+   "close": 71.67
+  },
+  {
+   "date": "2026-10-01",
+   "close": 79.19
+  },
+  {
+   "date": "2026-11-01",
+   "close": 87.6
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 39175,
+   "gross_profit": 26924,
+   "operating_income": 8565,
+   "net_income": 6223,
+   "eps": 4.95,
+   "fcf": 9044,
+   "ocf": 10522,
+   "dividends_paid": 4008,
+   "buybacks": 382,
+   "cash": 10109,
+   "lt_debt": 17123,
+   "equity": 69031,
+   "gross_margin": 68.73,
+   "op_margin": 21.86,
+   "net_margin": 15.88,
+   "fcf_margin": 23.09,
+   "pe": 17.87,
+   "ps": 2.84,
+   "ev_ebitda": 10.95,
+   "fcf_yield": 8.13,
+   "div_yield": 4.66,
+   "debt_equity": 0.33,
+   "debt_ebitda": 1.94,
+   "current_ratio": 1.44,
+   "quick_ratio": 0.93,
+   "roe": 9.49,
+   "roic": 8.89,
+   "payout": 64.41,
+   "buyback_yield": 0.18
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 40304,
+   "gross_profit": 28435,
+   "operating_income": 10381,
+   "net_income": 8371,
+   "eps": 6.67,
+   "fcf": 8997,
+   "ocf": 10526,
+   "dividends_paid": 4168,
+   "buybacks": 497,
+   "cash": 12882,
+   "lt_debt": 14857,
+   "equity": 75152,
+   "gross_margin": 70.55,
+   "op_margin": 25.76,
+   "net_margin": 20.77,
+   "fcf_margin": 22.32,
+   "pe": 13.46,
+   "ps": 2.8,
+   "ev_ebitda": 9.73,
+   "fcf_yield": 7.99,
+   "div_yield": 4.72,
+   "debt_equity": 0.28,
+   "debt_ebitda": 1.58,
+   "current_ratio": 1.42,
+   "quick_ratio": 0.99,
+   "roe": 11.21,
+   "roic": 10.19,
+   "payout": 49.79,
+   "buyback_yield": 0.08
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 41109,
+   "gross_profit": 28490,
+   "operating_income": 8121,
+   "net_income": 5400,
+   "eps": 4.31,
+   "fcf": 8639,
+   "ocf": 10258,
+   "dividends_paid": 4454,
+   "buybacks": 593,
+   "cash": 8822,
+   "lt_debt": 14347,
+   "equity": 74353,
+   "gross_margin": 69.3,
+   "op_margin": 19.75,
+   "net_margin": 13.14,
+   "fcf_margin": 21.01,
+   "pe": 20.84,
+   "ps": 2.74,
+   "ev_ebitda": 11.37,
+   "fcf_yield": 7.68,
+   "div_yield": 4.81,
+   "debt_equity": 0.25,
+   "debt_ebitda": 1.62,
+   "current_ratio": 1.27,
+   "quick_ratio": 0.82,
+   "roe": 6.82,
+   "roic": 8.09,
+   "payout": 82.48,
+   "buyback_yield": 0.04
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 44286,
+   "gross_profit": 31091,
+   "operating_income": 8869,
+   "net_income": 5560,
+   "eps": 4.44,
+   "fcf": 7348,
+   "ocf": 9081,
+   "dividends_paid": 4704,
+   "buybacks": 302,
+   "cash": 7556,
+   "lt_debt": 11791,
+   "equity": 77857,
+   "gross_margin": 70.2,
+   "op_margin": 20.03,
+   "net_margin": 12.55,
+   "fcf_margin": 16.59,
+   "pe": 21.04,
+   "ps": 2.64,
+   "ev_ebitda": 11.51,
+   "fcf_yield": 6.28,
+   "div_yield": 4.61,
+   "debt_equity": 0.23,
+   "debt_ebitda": 1.5,
+   "current_ratio": 1.46,
+   "quick_ratio": 0.62,
+   "roe": 7.3,
+   "roic": 8.47,
+   "payout": 84.6,
+   "buyback_yield": 0.02
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 46716,
+   "gross_profit": 33793,
+   "operating_income": 9650,
+   "net_income": 7813,
+   "eps": 6.37,
+   "fcf": 8988,
+   "ocf": 10750,
+   "dividends_paid": 4772,
+   "buybacks": 5030,
+   "cash": 7674,
+   "lt_debt": 14329,
+   "equity": 71710,
+   "gross_margin": 72.34,
+   "op_margin": 20.66,
+   "net_margin": 16.72,
+   "fcf_margin": 19.24,
+   "pe": 12.88,
+   "ps": 2.15,
+   "ev_ebitda": 9.0,
+   "fcf_yield": 8.93,
+   "div_yield": 5.26,
+   "debt_equity": 0.28,
+   "debt_ebitda": 1.58,
+   "current_ratio": 1.09,
+   "quick_ratio": 0.66,
+   "roe": 6.65,
+   "roic": 9.24,
+   "payout": 61.08,
+   "buyback_yield": 2.43
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-09-30",
+   "revenue": 50982,
+   "gross_profit": 37565,
+   "operating_income": 11050,
+   "net_income": 4178,
+   "eps": 3.46,
+   "fcf": 9973,
+   "ocf": 11838,
+   "dividends_paid": 4923,
+   "buybacks": 2036,
+   "cash": 6350,
+   "lt_debt": 14646,
+   "equity": 69567,
+   "gross_margin": 73.68,
+   "op_margin": 21.67,
+   "net_margin": 8.2,
+   "fcf_margin": 19.56,
+   "pe": 25.32,
+   "ps": 2.08,
+   "ev_ebitda": 8.41,
+   "fcf_yield": 9.39,
+   "div_yield": 4.7,
+   "debt_equity": 0.34,
+   "debt_ebitda": 1.63,
+   "current_ratio": 0.99,
+   "quick_ratio": 0.49,
+   "roe": 5.71,
+   "roic": 9.12,
+   "payout": 124.38,
+   "buyback_yield": 2.54
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires du trimestre",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 14444,
+   "prev_label": "T2 2026",
+   "prev": 11597,
+   "yoy_label": "T3 2025",
+   "yoy": 12434,
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance à changes constants",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 14.3,
+   "prev_label": "T2 2026",
+   "prev": 17.8,
+   "yoy_label": "T1 2026",
+   "yoy": 13.6,
+   "good_when": "up"
+  },
+  {
+   "metric": "Ventes de Dupixent",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 5687,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance de Dupixent",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 34.8,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Ventes des nouveaux lancements",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 1400,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Ventes de vaccins, variation",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": -6.6,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel des activités",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 5430,
+   "prev_label": "T2 2026",
+   "prev": 3290,
+   "yoy_label": "T3 2025",
+   "yoy": 4445,
+   "good_when": "up"
+  },
+  {
+   "metric": "BPA des activités",
+   "unit": "€",
+   "q_label": "T3 2026",
+   "q": 3.55,
+   "prev_label": "T2 2026",
+   "prev": 2.09,
+   "yoy_label": "T3 2025",
+   "yoy": 2.91,
+   "good_when": "up"
+  },
+  {
+   "metric": "BPA IFRS",
+   "unit": "€",
+   "q_label": "T3 2026",
+   "q": 2.52,
+   "prev_label": "T2 2026",
+   "prev": 0.29,
+   "yoy_label": "T3 2025",
+   "yoy": 2.3,
+   "good_when": "up"
+  },
+  {
+   "metric": "Cash-flow libre",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 3269,
+   "prev_label": "T2 2026",
+   "prev": 2670,
+   "yoy_label": "T3 2025",
+   "yoy": 2994,
+   "good_when": "up"
+  },
+  {
+   "metric": "Dette nette",
+   "unit": "M€",
+   "q_label": "30 juin 2026",
+   "q": 15513,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Sanofi",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 25.32,
+   "fwd_pe": 9.73,
+   "ps": 2.08,
+   "ev_sales": 2.39,
+   "ev_ebitda": 8.41,
+   "p_fcf": 10.65,
+   "fcf_yield": 9.39,
+   "div_yield": 4.7,
+   "source": "calcul de cette analyse (cours du 13 nov. 2026, comptes stockanalysis.com, dette nette au 30 juin) ; PER prévisionnel sur un BPA des activités 2026 estimé à environ 9 € (7,83 € en 2025 et croissance « mid-teens » visée)"
+  },
+  {
+   "company": "Novartis",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-02-15",
+   "pe": 21.76,
+   "fwd_pe": 18.25,
+   "ps": 5.37,
+   "ev_sales": 5.8,
+   "ev_ebitda": 13.85,
+   "p_fcf": 17.3,
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "stockanalysis.com (cotation suisse, début 2026)"
+  },
+  {
+   "company": "GSK",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-09-11",
+   "pe": 15.16,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": "",
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "ycharts.com (référentiel du PER de Novartis, sept. 2026)"
+  },
+  {
+   "company": "Roche",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-09-11",
+   "pe": 21.82,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": "",
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "ycharts.com (référentiel du PER de Novartis, sept. 2026)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 50982,
+   "rev_growth": 0.0,
+   "op_margin": 18.0,
+   "tax_rate": 21.0,
+   "da_pct": 6.8,
+   "capex_pct": 3.8,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 8.0,
+   "terminal_g": -3.0,
+   "rationale": "Croissance nulle sur 5 ans (vaccins en recul, nouveaux produits décevants) et marge opérationnelle IFRS de 18 % ; croissance terminale de −3 % pour refléter la perte d'exclusivité de Dupixent au début des années 2030 sans relais suffisant."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 50982,
+   "rev_growth": 3.0,
+   "op_margin": 22.0,
+   "tax_rate": 20.0,
+   "da_pct": 6.8,
+   "capex_pct": 3.6,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 7.5,
+   "terminal_g": -2.0,
+   "rationale": "Croissance de 3 % par an en moyenne (forte en 2026-2027, puis ralentie à l'approche de la perte d'exclusivité de Dupixent) et marge opérationnelle IFRS de 22 %, proche des 12 derniers mois ; la croissance terminale négative traduit l'érosion attendue des ventes de Dupixent."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 50982,
+   "rev_growth": 5.0,
+   "op_margin": 25.0,
+   "tax_rate": 19.0,
+   "da_pct": 6.8,
+   "capex_pct": 3.5,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 7.0,
+   "terminal_g": 0.0,
+   "rationale": "Les nouveaux médicaments et les acquisitions compensent Dupixent : croissance de 5 % par an, marge IFRS de 25 % et croissance terminale nulle."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 3,
+   "peer1": "Novartis",
+   "peer1_score": 3,
+   "peer2": "GSK",
+   "peer2_score": 3,
+   "comment": "Utile auprès des médecins et dans les vaccins, mais ce sont les brevets et l'efficacité clinique qui décident des prescriptions, pas la marque du laboratoire."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 3,
+   "peer1": "Novartis",
+   "peer1_score": 3,
+   "peer2": "GSK",
+   "peer2_score": 3,
+   "comment": "Un patient stabilisé change rarement de traitement biologique ; mais à l'expiration d'un brevet, les biosimilaires et génériques captent vite les volumes."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 1,
+   "peer1": "Novartis",
+   "peer1_score": 1,
+   "peer2": "GSK",
+   "peer2_score": 1,
+   "comment": "Pas d'effet de réseau dans la pharmacie."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 3,
+   "peer1": "Novartis",
+   "peer1_score": 3,
+   "peer2": "GSK",
+   "peer2_score": 3,
+   "comment": "Fort tant que le brevet protège le produit (Dupixent), mais pression croissante des payeurs, notamment aux États-Unis, et prix des vaccins grippaux en baisse."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 4,
+   "peer1": "Novartis",
+   "peer1_score": 4,
+   "peer2": "GSK",
+   "peer2_score": 4,
+   "comment": "Présence commerciale mondiale et capacités industrielles dans les vaccins difficiles à reproduire ; partenariat de longue date avec Regeneron sur Dupixent."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 3,
+   "peer1": "Novartis",
+   "peer1_score": 4,
+   "peer2": "GSK",
+   "peer2_score": 3,
+   "comment": "Brevets de Dupixent jusqu'au début des années 2030 ; plusieurs échecs de R&D en 2025-2026 (amlitelimab, itepekimab, tolebrutinib) affaiblissent la relève."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 4,
+   "peer1": "Novartis",
+   "peer1_score": 4,
+   "peer2": "GSK",
+   "peer2_score": 3,
+   "comment": "Échelle de production et d'achats ; marge des activités d'environ 38 % au T3 2026 selon le calcul de cette analyse."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Une machine à cash bon marché, avec une échéance connue",
+   "text": "Sanofi croît à deux chiffres en 2026 (+14,3 % au T3 à changes constants), relève deux fois ses objectifs et se paie environ 9 à 10 fois le bénéfice des activités attendu, avec près de 10 % de rendement de cash-flow libre et 4,8 % de dividende. Ce prix bas reflète une seule question : Dupixent (39 % des ventes) perdra son exclusivité au début des années 2030 et les relèves ont déçu. Le titre est un pari sur la capacité de la nouvelle directrice générale, Belén Garijo, à reconstruire le portefeuille.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Dupixent continue d'accélérer",
+   "text": "5,7 Md€ de ventes au T3 2026 (+34,8 %), au-dessus de 5 Md€ par trimestre pour la deuxième fois ; le produit porte la croissance du groupe.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des objectifs relevés deux fois en 2026",
+   "text": "Croissance des ventes désormais « low-teens » et du BPA des activités « mid-teens » à changes constants, contre « high single digit » en début d'année ; T3 supérieur d'environ 1,2 Md€ aux attentes.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un levier opérationnel visible",
+   "text": "Résultat opérationnel des activités +19,7 % au T3 et BPA des activités +19,6 % à changes constants, avec des frais commerciaux stables (−0,9 %) et une R&D stable à 1,8 Md€.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Beaucoup de cash pour l'actionnaire",
+   "text": "Cash-flow libre de 7,0 Md€ sur neuf mois (+28 %), dividende de 4,12 € par action et programme de rachat de 5 Md€ à finaliser d'ici fin 2026.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne ; ABC Bourse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation déjà basse",
+   "text": "Environ 9 à 10 fois le bénéfice des activités attendu pour 2026 selon le consensus relevé par Idéal Investisseur, contre 18 fois pour Novartis : le marché intègre déjà une forte décote sur la R&D.",
+   "status": "Donnée à relativiser",
+   "source": "Zonebourse et Idéal Investisseur (2 et 9 nov. 2026) ; stockanalysis.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "La dépendance à Dupixent",
+   "text": "39 % des ventes du T3 2026 ; Berenberg situe l'expiration des brevets à partir de 2032. Sans relève, le chiffre d'affaires baissera fortement à cet horizon.",
+   "status": "Fait confirmé",
+   "source": "Zonebourse ; Berenberg via BFM Bourse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une série de revers en R&D",
+   "text": "Tolebrutinib a échoué dans la SEP progressive primaire et reçu un refus de la FDA en 2025 ; en juillet 2026, Sanofi a renoncé à soumettre amlitelimab et arrêté itepekimab et balinatunfib.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T2 2026 (30 juil. 2026) ; communiqué Sanofi, Quartr, Labiotech"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un bénéfice IFRS divisé par deux",
+   "text": "Bénéfice net IFRS de 4,98 Md€ sur neuf mois 2026 (−42 %), plombé par des dépréciations et des restructurations ; le PER IFRS des 12 derniers mois est d'environ 25.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Les vaccins reculent",
+   "text": "−6,6 % au T3 2026, à 3,2 Md€, après une baisse des ventes de vaccins grippaux en 2025 (concurrence sur les prix, couverture vaccinale en baisse).",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Perte d'exclusivité de Dupixent",
+   "text": "Le principal risque à moyen terme : l'arrivée de biosimilaires au début des années 2030 pourrait effacer une large part des profits.",
+   "status": "Risque significatif",
+   "source": "Berenberg via BFM Bourse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Acquisitions trop chères",
+   "text": "La direction juge les acquisitions « essentielles » à la transformation ; les analystes en attendent d'« audacieuses », avec le risque de surpayer.",
+   "status": "Risque modéré",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne ; Zonebourse et Idéal Investisseur (2 et 9 nov. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Prix des médicaments aux États-Unis",
+   "text": "Les États-Unis sont le premier marché de Dupixent ; une réforme ou des négociations de prix plus dures réduiraient les marges.",
+   "status": "Risque modéré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Exécution de la nouvelle direction",
+   "text": "Belén Garijo, arrivée le 1er mai 2026 après le non-renouvellement de Paul Hudson, prépare une « feuille de route de transformation accélérée » : réorganisations et charges supplémentaires probables.",
+   "status": "Risque modéré",
+   "source": "Communiqués Sanofi des 12 fév. et 30 avr. 2026 ; Reuters via BFM Bourse ; DCAT"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Change",
+   "text": "Une forte part des ventes est en dollars ; la direction estime l'effet de change à environ −1 % sur les ventes et le BPA 2026.",
+   "status": "Risque modéré",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires en croissance régulière",
+   "text": "39,2 Md€ en 2021, 46,7 Md€ en 2025 et 51,0 Md€ sur 12 mois à fin septembre 2026 selon stockanalysis.com.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge brute en hausse",
+   "text": "68,7 % en 2021, 72,3 % en 2025 et 73,7 % sur 12 mois, portée par le poids croissant de Dupixent et des nouveaux produits.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bénéfice IFRS très volatil",
+   "text": "Entre 5,4 et 8,4 Md€ par an de 2021 à 2025, puis 4,2 Md€ sur 12 mois : dépréciations, restructurations et cessions brouillent la lecture.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre stable et élevé",
+   "text": "Entre 7,3 et 9,0 Md€ par an de 2021 à 2025, environ 10 Md€ sur 12 mois, soit près de 20 % du chiffre d'affaires.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Plus de dette pour financer les achats",
+   "text": "Dette nette passée de 8,3 Md€ fin 2022 à 15,5 Md€ au 30 juin 2026 (acquisitions de près de 10 Md€ sur 12 mois et rachats d'actions) ; elle reste modérée à environ 1,6 fois l'EBITDA.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Résultats du T2 2026 (30 juil. 2026) ; communiqué Sanofi, Quartr, Labiotech"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le calendrier exact des brevets de Dupixent",
+   "text": "Dates d'expiration par pays et par brevet, et arrivée probable des biosimilaires.",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La feuille de route de Belén Garijo",
+   "text": "Priorités de R&D, objectifs de marge et politique d'acquisitions, attendus dans les prochains mois.",
+   "status": "À creuser",
+   "source": "Résultats du T2 2026 (30 juil. 2026) ; communiqué Sanofi, Quartr, Labiotech"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le détail des dépréciations 2026",
+   "text": "Montants par programme (amlitelimab, itepekimab, autres) et risque de nouvelles dépréciations.",
+   "status": "À creuser",
+   "source": "Résultats du T2 2026 (30 juil. 2026) ; communiqué Sanofi, Quartr, Labiotech"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le transfert de produits matures à Cheplapharm",
+   "text": "Produits concernés, chiffre d'affaires cédé et prix obtenu.",
+   "status": "À creuser",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écart entre bénéfice des activités et bénéfice IFRS",
+   "text": "BPA des activités de 7,52 € contre 4,15 € en IFRS sur neuf mois 2026 : l'indicateur mis en avant exclut des charges devenues récurrentes.",
+   "status": "Point de vigilance",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dividende supérieur au bénéfice IFRS",
+   "text": "Taux de distribution de 124 % sur le bénéfice IFRS selon stockanalysis.com ; il reste couvert par le cash-flow libre (environ 50 %).",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Changement de directeur général brutal",
+   "text": "Le conseil a décidé en février 2026 de ne pas renouveler le mandat de Paul Hudson, avec départ sous une semaine.",
+   "status": "Point de vigilance",
+   "source": "Communiqués Sanofi des 12 fév. et 30 avr. 2026 ; Reuters via BFM Bourse"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Liquidité générale proche de 1",
+   "text": "Ratio de liquidité générale de 0,99 et ratio de liquidité immédiate de 0,49 au 30 juin 2026.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Ventes d'initiés",
+   "text": "Les transactions des dirigeants déclarées à l'AMF n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Peu chère sur les bénéfices, pour une bonne raison",
+   "text": "Au cours de 87,60 €, Sanofi vaut environ 9,7 fois le BPA des activités attendu pour 2026, 8,4 fois l'EBITDA et offre près de 10 % de rendement de cash-flow libre. C'est la valorisation d'un groupe dont le principal produit va décliner : le scénario central de cette analyse, qui intègre cette érosion, donne une valeur proche de 98 €.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Novartis se paie environ 18 fois ses bénéfices attendus et 14 fois l'EBITDA selon stockanalysis.com (début 2026) ; GSK environ 15 fois ses bénéfices passés (septembre 2026). Sanofi est le moins cher des grands laboratoires européens.",
+   "status": "Donnée partielle",
+   "source": "stockanalysis.com ; ycharts.com"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "PER IFRS trompeur",
+   "text": "Environ 25 fois le bénéfice IFRS des 12 derniers mois, gonflé par les dépréciations de 2026 ; le bénéfice des activités donne une image plus proche du cash généré.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Barclays a relevé son objectif à 90 €, Exane BNP Paribas à 102 € (surperformance), Baader à 109 € et Berenberg vise 105 €.",
+   "status": "Donnée à relativiser",
+   "source": "Zonebourse et Idéal Investisseur (2 et 9 nov. 2026) ; BFM Bourse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels 2026, fin janvier 2027",
+   "text": "Objectifs 2027 et première vision chiffrée de la nouvelle direction.",
+   "status": "Prochaine échéance",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Plan stratégique de Belén Garijo",
+   "text": "Priorités de R&D, restructuration et cadre d'acquisitions.",
+   "status": "Prochaine échéance",
+   "source": "Résultats du T2 2026 (30 juil. 2026) ; communiqué Sanofi, Quartr, Labiotech"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Acquisitions",
+   "text": "Une acquisition d'envergure dans l'immunologie pourrait rassurer sur l'après-Dupixent, ou inquiéter si le prix est élevé.",
+   "status": "Partiellement intégré",
+   "source": "Zonebourse et Idéal Investisseur (2 et 9 nov. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Nouvelles indications de Dupixent",
+   "text": "Chaque nouvelle indication allonge la courbe de croissance d'ici l'expiration des brevets.",
+   "status": "Partiellement intégré",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Un nouvel échec majeur en phase 3, une baisse des ventes de Dupixent ou une acquisition très coûteuse et mal reçue.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Croissance à deux chiffres portée par Dupixent et les nouveaux produits (ALTUVIIIO, Ayvakit, Rezurock : +31,4 %), discipline sur les coûts.",
+   "status": "",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "2026 : ventes en croissance « low-teens » et BPA des activités « mid-teens » à changes constants ; effet de change d'environ −1 %.",
+   "status": "",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Dupixent, lancements récents, partenariat élargi avec Regeneron dans l'immunologie.",
+   "status": "",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "La direction parle elle-même de « protéger les résultats au-delà de la perte d'exclusivité de Dupixent » et juge les acquisitions essentielles.",
+   "status": "",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Ni dette nette à fin septembre, ni objectifs au-delà de 2026, ni détail des acquisitions envisagées.",
+   "status": "Non publié",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant sur l'année, prudent sur le long terme ; lecture à partir du communiqué et de résumés de presse.",
+   "status": "",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels 2026, fin janvier 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Un actionnariat stable",
+   "text": "L'Oréal est historiquement le premier actionnaire de Sanofi ; sa participation actuelle n'a pas été vérifiée dans cette analyse.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Rachats d'actions",
+   "text": "Programme de 5 Md€ à finaliser d'ici fin 2026 ; nombre d'actions en baisse de 2,7 % sur un an selon stockanalysis.com.",
+   "status": "Routine",
+   "source": "ABC Bourse ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Dirigeants",
+   "text": "Les transactions individuelles déclarées à l'AMF n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "La gouvernance a changé en 2026 (nouvelle directrice générale, départ de Patrick Kron du conseil) : la politique du groupe peut évoluer.",
+   "status": "Hypothèse",
+   "source": "American Pharmaceutical Review"
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Les nouveaux produits et les acquisitions remplacent Dupixent ; la marge IFRS monte à 25 % et le marché cesse de décoter la R&D.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Forte croissance jusqu'en 2027, puis ralentissement et érosion de Dupixent après 2031 ; le titre reste peu cher mais ne se revalorise que lentement.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Nouveaux échecs de R&D, acquisitions décevantes et chute des ventes de Dupixent au début des années 2030.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Ventes de Dupixent",
+   "text": "5,7 Md€ au T3 2026 (+34,8 %) ; tout ralentissement marqué serait un signal.",
+   "status": "",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Résultats de R&D",
+   "text": "Lectures de phase 3 et décisions réglementaires, après les arrêts de 2026.",
+   "status": "",
+   "source": "Résultats du T2 2026 (30 juil. 2026) ; communiqué Sanofi, Quartr, Labiotech"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Acquisitions",
+   "text": "Prix payés et contribution attendue à la croissance après 2030.",
+   "status": "",
+   "source": "Zonebourse et Idéal Investisseur (2 et 9 nov. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cash-flow libre et dette nette",
+   "text": "7,0 Md€ de cash-flow libre sur neuf mois ; dette nette de 15,5 Md€ au 30 juin 2026.",
+   "status": "",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne ; Résultats du T2 2026 (30 juil. 2026) ; communiqué Sanofi, Quartr, Labiotech"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Vaccins",
+   "text": "−6,6 % au T3 2026 ; la saison grippale 2026-2027 sera déterminante.",
+   "status": "",
+   "source": "Résultats du T3 2026 (30 oct. 2026) ; communiqué Sanofi, Zonebourse, France Épargne"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "le portefeuille hors Dupixent dépasse durablement 10 % de croissance et qu'un ou deux candidats de remplacement réussissent leur phase 3.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "de nouveaux échecs de R&D s'ajoutent, une acquisition majeure se fait à un prix excessif, ou les ventes de Dupixent cessent de croître avant 2030.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage réel mais temporaire",
+   "text": "L'avantage de Sanofi repose sur des brevets (Dupixent) et sur une position industrielle forte dans les vaccins. Le premier a une date de fin ; le second protège mieux mais croît peu. L'avantage durable dépend de la capacité à renouveler le portefeuille, aujourd'hui en question.",
+   "status": "Opinion de l'analyse",
+   "source": "Résultats du T2 2026 (30 juil. 2026) ; communiqué Sanofi, Quartr, Labiotech"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "15,5 Md€ au 30 juin 2026, telle que publiée par le groupe ; les rachats et acquisitions du second semestre ne sont pas intégrés.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T2 2026 (30 juil. 2026) ; communiqué Sanofi, Quartr, Labiotech"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Une croissance terminale négative",
+   "text": "Le modèle projette 5 ans, soit jusqu'en 2031, juste avant l'expiration des brevets de Dupixent : une croissance terminale de −2 % (central) à −3 % (pessimiste) représente l'érosion qui suivra. Avec une croissance terminale positive, la valeur serait nettement plus haute, mais cela supposerait une relève qui n'est pas encore visible.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Résultat",
+   "text": "Environ 60 € (pessimiste), 98 € (central) et 161 € (optimiste) par action, contre 87,60 € de cours ; le modèle n'intègre pas de futures acquisitions, ni leur coût ni leurs revenus.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

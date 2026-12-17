@@ -1,0 +1,1884 @@
+{
+ "company": {
+  "ticker": "ENGI",
+  "name": "Engie",
+  "initials": "EN",
+  "listing": "Euronext Paris : ENGI",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "France",
+  "tag": "Éligible PEA",
+  "sector": "Énergie et réseaux",
+  "price_basis": "Cours en euros reconstitués à partir du certificat américain ENGIY (1 certificat pour 1 action), non ajustés des dividendes, convertis au taux moyen mensuel euro-dollar, de juillet 2008 (fusion GDF Suez) à octobre 2026 ; le dernier point est le dernier cours de Paris relevé mi-novembre 2026 (25,28 €, digrin.com).",
+  "shares_m": 2542,
+  "net_debt_m": 54900,
+  "verdict": "Neutre",
+  "verdict_line": "Dividende élevé et bénéfices en hausse, mais une dette alourdie par UK Power Networks",
+  "fund_note": "Exercices civils. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec les multiples recalculés au cours de 25,28 €. Le résultat opérationnel est l'EBIT de stockanalysis.com (nucléaire inclus), différent de l'EBIT hors nucléaire publié par le groupe. Les dividendes versés sont estimés (dividende par action × nombre d'actions). Le flux d'exploitation et le cash-flow libre de 2025 sont laissés vides : stockanalysis.com affiche −1,5 Md€ et −8,7 Md€, à cause d'une ligne « autres activités opérationnelles » de −14 Md€ difficile à interpréter. La dette nette retenue est la dette financière nette publiée au 30 juin 2026 (54,9 Md€), après le rachat de UK Power Networks ; les intérêts minoritaires ne sont pas déduits. Le taux de distribution est calculé sur le bénéfice net ; Engie le calcule sur son résultat net récurrent (67 % pour 2025)."
+ },
+ "prices": [
+  {
+   "date": "2008-07-01",
+   "close": 39.79
+  },
+  {
+   "date": "2008-08-01",
+   "close": 38.45
+  },
+  {
+   "date": "2008-09-01",
+   "close": 35.56
+  },
+  {
+   "date": "2008-10-01",
+   "close": 32.41
+  },
+  {
+   "date": "2008-11-01",
+   "close": 31.32
+  },
+  {
+   "date": "2008-12-01",
+   "close": 36.34
+  },
+  {
+   "date": "2009-01-01",
+   "close": 29.1
+  },
+  {
+   "date": "2009-02-01",
+   "close": 25.1
+  },
+  {
+   "date": "2009-03-01",
+   "close": 26.3
+  },
+  {
+   "date": "2009-04-01",
+   "close": 27.41
+  },
+  {
+   "date": "2009-05-01",
+   "close": 28.79
+  },
+  {
+   "date": "2009-06-01",
+   "close": 26.57
+  },
+  {
+   "date": "2009-07-01",
+   "close": 26.97
+  },
+  {
+   "date": "2009-08-01",
+   "close": 29.57
+  },
+  {
+   "date": "2009-09-01",
+   "close": 30.44
+  },
+  {
+   "date": "2009-10-01",
+   "close": 28.38
+  },
+  {
+   "date": "2009-11-01",
+   "close": 28.01
+  },
+  {
+   "date": "2009-12-01",
+   "close": 29.8
+  },
+  {
+   "date": "2010-01-01",
+   "close": 26.71
+  },
+  {
+   "date": "2010-02-01",
+   "close": 26.91
+  },
+  {
+   "date": "2010-03-01",
+   "close": 28.52
+  },
+  {
+   "date": "2010-04-01",
+   "close": 26.56
+  },
+  {
+   "date": "2010-05-01",
+   "close": 25.11
+  },
+  {
+   "date": "2010-06-01",
+   "close": 23.55
+  },
+  {
+   "date": "2010-07-01",
+   "close": 25.92
+  },
+  {
+   "date": "2010-08-01",
+   "close": 24.07
+  },
+  {
+   "date": "2010-09-01",
+   "close": 27.36
+  },
+  {
+   "date": "2010-10-01",
+   "close": 28.67
+  },
+  {
+   "date": "2010-11-01",
+   "close": 24.53
+  },
+  {
+   "date": "2010-12-01",
+   "close": 27.37
+  },
+  {
+   "date": "2011-01-01",
+   "close": 29.71
+  },
+  {
+   "date": "2011-02-01",
+   "close": 29.71
+  },
+  {
+   "date": "2011-03-01",
+   "close": 29.1
+  },
+  {
+   "date": "2011-04-01",
+   "close": 28.34
+  },
+  {
+   "date": "2011-05-01",
+   "close": 25.63
+  },
+  {
+   "date": "2011-06-01",
+   "close": 25.4
+  },
+  {
+   "date": "2011-07-01",
+   "close": 22.98
+  },
+  {
+   "date": "2011-08-01",
+   "close": 22.05
+  },
+  {
+   "date": "2011-09-01",
+   "close": 21.9
+  },
+  {
+   "date": "2011-10-01",
+   "close": 20.83
+  },
+  {
+   "date": "2011-11-01",
+   "close": 20.64
+  },
+  {
+   "date": "2011-12-01",
+   "close": 20.84
+  },
+  {
+   "date": "2012-01-01",
+   "close": 21.04
+  },
+  {
+   "date": "2012-02-01",
+   "close": 19.67
+  },
+  {
+   "date": "2012-03-01",
+   "close": 19.53
+  },
+  {
+   "date": "2012-04-01",
+   "close": 17.49
+  },
+  {
+   "date": "2012-05-01",
+   "close": 15.42
+  },
+  {
+   "date": "2012-06-01",
+   "close": 18.08
+  },
+  {
+   "date": "2012-07-01",
+   "close": 18.24
+  },
+  {
+   "date": "2012-08-01",
+   "close": 19.89
+  },
+  {
+   "date": "2012-09-01",
+   "close": 17.37
+  },
+  {
+   "date": "2012-10-01",
+   "close": 17.68
+  },
+  {
+   "date": "2012-11-01",
+   "close": 17.52
+  },
+  {
+   "date": "2012-12-01",
+   "close": 15.65
+  },
+  {
+   "date": "2013-01-01",
+   "close": 15.42
+  },
+  {
+   "date": "2013-02-01",
+   "close": 14.18
+  },
+  {
+   "date": "2013-03-01",
+   "close": 14.89
+  },
+  {
+   "date": "2013-04-01",
+   "close": 16.5
+  },
+  {
+   "date": "2013-05-01",
+   "close": 15.72
+  },
+  {
+   "date": "2013-06-01",
+   "close": 14.82
+  },
+  {
+   "date": "2013-07-01",
+   "close": 16.0
+  },
+  {
+   "date": "2013-08-01",
+   "close": 16.24
+  },
+  {
+   "date": "2013-09-01",
+   "close": 18.81
+  },
+  {
+   "date": "2013-10-01",
+   "close": 18.27
+  },
+  {
+   "date": "2013-11-01",
+   "close": 17.23
+  },
+  {
+   "date": "2013-12-01",
+   "close": 17.19
+  },
+  {
+   "date": "2014-01-01",
+   "close": 16.23
+  },
+  {
+   "date": "2014-02-01",
+   "close": 18.79
+  },
+  {
+   "date": "2014-03-01",
+   "close": 19.79
+  },
+  {
+   "date": "2014-04-01",
+   "close": 18.25
+  },
+  {
+   "date": "2014-05-01",
+   "close": 20.34
+  },
+  {
+   "date": "2014-06-01",
+   "close": 20.25
+  },
+  {
+   "date": "2014-07-01",
+   "close": 19.03
+  },
+  {
+   "date": "2014-08-01",
+   "close": 18.54
+  },
+  {
+   "date": "2014-09-01",
+   "close": 19.47
+  },
+  {
+   "date": "2014-10-01",
+   "close": 19.13
+  },
+  {
+   "date": "2014-11-01",
+   "close": 19.8
+  },
+  {
+   "date": "2014-12-01",
+   "close": 19.07
+  },
+  {
+   "date": "2015-01-01",
+   "close": 19.16
+  },
+  {
+   "date": "2015-02-01",
+   "close": 19.64
+  },
+  {
+   "date": "2015-03-01",
+   "close": 18.27
+  },
+  {
+   "date": "2015-04-01",
+   "close": 18.85
+  },
+  {
+   "date": "2015-05-01",
+   "close": 18.04
+  },
+  {
+   "date": "2015-06-01",
+   "close": 16.52
+  },
+  {
+   "date": "2015-07-01",
+   "close": 17.53
+  },
+  {
+   "date": "2015-08-01",
+   "close": 16.08
+  },
+  {
+   "date": "2015-09-01",
+   "close": 14.36
+  },
+  {
+   "date": "2015-10-01",
+   "close": 15.69
+  },
+  {
+   "date": "2015-11-01",
+   "close": 16.24
+  },
+  {
+   "date": "2015-12-01",
+   "close": 16.28
+  },
+  {
+   "date": "2016-01-01",
+   "close": 14.65
+  },
+  {
+   "date": "2016-02-01",
+   "close": 13.99
+  },
+  {
+   "date": "2016-03-01",
+   "close": 13.96
+  },
+  {
+   "date": "2016-04-01",
+   "close": 14.53
+  },
+  {
+   "date": "2016-05-01",
+   "close": 13.62
+  },
+  {
+   "date": "2016-06-01",
+   "close": 14.35
+  },
+  {
+   "date": "2016-07-01",
+   "close": 14.9
+  },
+  {
+   "date": "2016-08-01",
+   "close": 14.21
+  },
+  {
+   "date": "2016-09-01",
+   "close": 13.82
+  },
+  {
+   "date": "2016-10-01",
+   "close": 13.07
+  },
+  {
+   "date": "2016-11-01",
+   "close": 11.45
+  },
+  {
+   "date": "2016-12-01",
+   "close": 12.12
+  },
+  {
+   "date": "2017-01-01",
+   "close": 11.25
+  },
+  {
+   "date": "2017-02-01",
+   "close": 11.51
+  },
+  {
+   "date": "2017-03-01",
+   "close": 13.28
+  },
+  {
+   "date": "2017-04-01",
+   "close": 13.16
+  },
+  {
+   "date": "2017-05-01",
+   "close": 13.83
+  },
+  {
+   "date": "2017-06-01",
+   "close": 13.42
+  },
+  {
+   "date": "2017-07-01",
+   "close": 13.91
+  },
+  {
+   "date": "2017-08-01",
+   "close": 14.11
+  },
+  {
+   "date": "2017-09-01",
+   "close": 14.26
+  },
+  {
+   "date": "2017-10-01",
+   "close": 14.38
+  },
+  {
+   "date": "2017-11-01",
+   "close": 14.93
+  },
+  {
+   "date": "2017-12-01",
+   "close": 14.54
+  },
+  {
+   "date": "2018-01-01",
+   "close": 14.28
+  },
+  {
+   "date": "2018-02-01",
+   "close": 12.72
+  },
+  {
+   "date": "2018-03-01",
+   "close": 13.52
+  },
+  {
+   "date": "2018-04-01",
+   "close": 14.33
+  },
+  {
+   "date": "2018-05-01",
+   "close": 13.36
+  },
+  {
+   "date": "2018-06-01",
+   "close": 13.13
+  },
+  {
+   "date": "2018-07-01",
+   "close": 13.83
+  },
+  {
+   "date": "2018-08-01",
+   "close": 12.73
+  },
+  {
+   "date": "2018-09-01",
+   "close": 12.61
+  },
+  {
+   "date": "2018-10-01",
+   "close": 11.61
+  },
+  {
+   "date": "2018-11-01",
+   "close": 12.37
+  },
+  {
+   "date": "2018-12-01",
+   "close": 12.58
+  },
+  {
+   "date": "2019-01-01",
+   "close": 14.06
+  },
+  {
+   "date": "2019-02-01",
+   "close": 13.3
+  },
+  {
+   "date": "2019-03-01",
+   "close": 13.2
+  },
+  {
+   "date": "2019-04-01",
+   "close": 13.17
+  },
+  {
+   "date": "2019-05-01",
+   "close": 12.4
+  },
+  {
+   "date": "2019-06-01",
+   "close": 13.45
+  },
+  {
+   "date": "2019-07-01",
+   "close": 13.83
+  },
+  {
+   "date": "2019-08-01",
+   "close": 13.68
+  },
+  {
+   "date": "2019-09-01",
+   "close": 14.83
+  },
+  {
+   "date": "2019-10-01",
+   "close": 15.13
+  },
+  {
+   "date": "2019-11-01",
+   "close": 14.32
+  },
+  {
+   "date": "2019-12-01",
+   "close": 14.54
+  },
+  {
+   "date": "2020-01-01",
+   "close": 15.53
+  },
+  {
+   "date": "2020-02-01",
+   "close": 15.13
+  },
+  {
+   "date": "2020-03-01",
+   "close": 9.35
+  },
+  {
+   "date": "2020-04-01",
+   "close": 9.98
+  },
+  {
+   "date": "2020-05-01",
+   "close": 10.85
+  },
+  {
+   "date": "2020-06-01",
+   "close": 10.98
+  },
+  {
+   "date": "2020-07-01",
+   "close": 11.62
+  },
+  {
+   "date": "2020-08-01",
+   "close": 11.78
+  },
+  {
+   "date": "2020-09-01",
+   "close": 11.36
+  },
+  {
+   "date": "2020-10-01",
+   "close": 10.28
+  },
+  {
+   "date": "2020-11-01",
+   "close": 12.51
+  },
+  {
+   "date": "2020-12-01",
+   "close": 12.59
+  },
+  {
+   "date": "2021-01-01",
+   "close": 12.79
+  },
+  {
+   "date": "2021-02-01",
+   "close": 12.13
+  },
+  {
+   "date": "2021-03-01",
+   "close": 11.96
+  },
+  {
+   "date": "2021-04-01",
+   "close": 12.44
+  },
+  {
+   "date": "2021-05-01",
+   "close": 12.3
+  },
+  {
+   "date": "2021-06-01",
+   "close": 11.37
+  },
+  {
+   "date": "2021-07-01",
+   "close": 11.29
+  },
+  {
+   "date": "2021-08-01",
+   "close": 12.17
+  },
+  {
+   "date": "2021-09-01",
+   "close": 11.17
+  },
+  {
+   "date": "2021-10-01",
+   "close": 12.27
+  },
+  {
+   "date": "2021-11-01",
+   "close": 12.63
+  },
+  {
+   "date": "2021-12-01",
+   "close": 13.1
+  },
+  {
+   "date": "2022-01-01",
+   "close": 13.42
+  },
+  {
+   "date": "2022-02-01",
+   "close": 14.12
+  },
+  {
+   "date": "2022-03-01",
+   "close": 12.05
+  },
+  {
+   "date": "2022-04-01",
+   "close": 11.05
+  },
+  {
+   "date": "2022-05-01",
+   "close": 12.67
+  },
+  {
+   "date": "2022-06-01",
+   "close": 10.85
+  },
+  {
+   "date": "2022-07-01",
+   "close": 12.1
+  },
+  {
+   "date": "2022-08-01",
+   "close": 11.78
+  },
+  {
+   "date": "2022-09-01",
+   "close": 11.72
+  },
+  {
+   "date": "2022-10-01",
+   "close": 13.19
+  },
+  {
+   "date": "2022-11-01",
+   "close": 14.67
+  },
+  {
+   "date": "2022-12-01",
+   "close": 13.49
+  },
+  {
+   "date": "2023-01-01",
+   "close": 13.12
+  },
+  {
+   "date": "2023-02-01",
+   "close": 13.71
+  },
+  {
+   "date": "2023-03-01",
+   "close": 14.78
+  },
+  {
+   "date": "2023-04-01",
+   "close": 14.62
+  },
+  {
+   "date": "2023-05-01",
+   "close": 13.78
+  },
+  {
+   "date": "2023-06-01",
+   "close": 15.32
+  },
+  {
+   "date": "2023-07-01",
+   "close": 14.85
+  },
+  {
+   "date": "2023-08-01",
+   "close": 14.81
+  },
+  {
+   "date": "2023-09-01",
+   "close": 14.41
+  },
+  {
+   "date": "2023-10-01",
+   "close": 15.01
+  },
+  {
+   "date": "2023-11-01",
+   "close": 16.06
+  },
+  {
+   "date": "2023-12-01",
+   "close": 16.12
+  },
+  {
+   "date": "2024-01-01",
+   "close": 14.76
+  },
+  {
+   "date": "2024-02-01",
+   "close": 14.88
+  },
+  {
+   "date": "2024-03-01",
+   "close": 15.41
+  },
+  {
+   "date": "2024-04-01",
+   "close": 16.23
+  },
+  {
+   "date": "2024-05-01",
+   "close": 15.6
+  },
+  {
+   "date": "2024-06-01",
+   "close": 13.28
+  },
+  {
+   "date": "2024-07-01",
+   "close": 14.5
+  },
+  {
+   "date": "2024-08-01",
+   "close": 16.0
+  },
+  {
+   "date": "2024-09-01",
+   "close": 15.6
+  },
+  {
+   "date": "2024-10-01",
+   "close": 15.36
+  },
+  {
+   "date": "2024-11-01",
+   "close": 15.0
+  },
+  {
+   "date": "2024-12-01",
+   "close": 15.14
+  },
+  {
+   "date": "2025-01-01",
+   "close": 15.97
+  },
+  {
+   "date": "2025-02-01",
+   "close": 17.22
+  },
+  {
+   "date": "2025-03-01",
+   "close": 18.02
+  },
+  {
+   "date": "2025-04-01",
+   "close": 18.4
+  },
+  {
+   "date": "2025-05-01",
+   "close": 19.11
+  },
+  {
+   "date": "2025-06-01",
+   "close": 20.28
+  },
+  {
+   "date": "2025-07-01",
+   "close": 19.24
+  },
+  {
+   "date": "2025-08-01",
+   "close": 17.78
+  },
+  {
+   "date": "2025-09-01",
+   "close": 18.27
+  },
+  {
+   "date": "2025-10-01",
+   "close": 20.13
+  },
+  {
+   "date": "2025-11-01",
+   "close": 22.05
+  },
+  {
+   "date": "2025-12-01",
+   "close": 22.48
+  },
+  {
+   "date": "2026-01-01",
+   "close": 25.43
+  },
+  {
+   "date": "2026-02-01",
+   "close": 28.89
+  },
+  {
+   "date": "2026-03-01",
+   "close": 27.63
+  },
+  {
+   "date": "2026-04-01",
+   "close": 28.15
+  },
+  {
+   "date": "2026-05-01",
+   "close": 26.47
+  },
+  {
+   "date": "2026-06-01",
+   "close": 27.37
+  },
+  {
+   "date": "2026-07-01",
+   "close": 27.4
+  },
+  {
+   "date": "2026-08-01",
+   "close": 24.68
+  },
+  {
+   "date": "2026-09-01",
+   "close": 22.34
+  },
+  {
+   "date": "2026-10-01",
+   "close": 23.36
+  },
+  {
+   "date": "2026-11-01",
+   "close": 25.28
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 57866,
+   "gross_profit": "",
+   "operating_income": 6053,
+   "net_income": 3540,
+   "eps": 1.45,
+   "fcf": 1323,
+   "ocf": 7311,
+   "dividends_paid": 1280,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 10.46,
+   "net_margin": 6.12,
+   "fcf_margin": 2.29,
+   "pe": 9.03,
+   "ps": 0.54,
+   "ev_ebitda": 5.96,
+   "fcf_yield": 2.81,
+   "div_yield": 6.49,
+   "debt_equity": 0.99,
+   "debt_ebitda": 3.97,
+   "current_ratio": 1.14,
+   "quick_ratio": 0.8,
+   "roe": 9.7,
+   "roic": "",
+   "payout": 58.62,
+   "buyback_yield": -0.17
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 93865,
+   "gross_profit": "",
+   "operating_income": 4217,
+   "net_income": 139,
+   "eps": 0.06,
+   "fcf": 2207,
+   "ocf": 8586,
+   "dividends_paid": 2060,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 4.49,
+   "net_margin": 0.15,
+   "fcf_margin": 2.35,
+   "pe": "",
+   "ps": 0.35,
+   "ev_ebitda": 7.29,
+   "fcf_yield": 6.8,
+   "div_yield": 10.38,
+   "debt_equity": 1.05,
+   "debt_ebitda": 4.7,
+   "current_ratio": 1.11,
+   "quick_ratio": 0.87,
+   "roe": -4.42,
+   "roic": "",
+   "payout": "",
+   "buyback_yield": 0.45
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 82565,
+   "gross_profit": "",
+   "operating_income": 11266,
+   "net_income": 2128,
+   "eps": 0.87,
+   "fcf": 5789,
+   "ocf": 13117,
+   "dividends_paid": 3390,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 13.64,
+   "net_margin": 2.58,
+   "fcf_margin": 7.01,
+   "pe": 18.53,
+   "ps": 0.47,
+   "ev_ebitda": 4.23,
+   "fcf_yield": 15.02,
+   "div_yield": 8.87,
+   "debt_equity": 1.34,
+   "debt_ebitda": 2.96,
+   "current_ratio": 1.0,
+   "quick_ratio": 0.8,
+   "roe": 7.74,
+   "roic": "",
+   "payout": 164.37,
+   "buyback_yield": -0.54
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 73812,
+   "gross_profit": "",
+   "operating_income": 8814,
+   "net_income": 4030,
+   "eps": 1.65,
+   "fcf": 3759,
+   "ocf": 13143,
+   "dividends_paid": 3470,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 11.94,
+   "net_margin": 5.46,
+   "fcf_margin": 5.09,
+   "pe": 9.18,
+   "ps": 0.5,
+   "ev_ebitda": 5.29,
+   "fcf_yield": 10.14,
+   "div_yield": 9.78,
+   "debt_equity": 1.27,
+   "debt_ebitda": 3.77,
+   "current_ratio": 1.09,
+   "quick_ratio": 0.72,
+   "roe": 12.89,
+   "roic": "",
+   "payout": 89.7,
+   "buyback_yield": -0.12
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 71944,
+   "gross_profit": "",
+   "operating_income": 8339,
+   "net_income": 3687,
+   "eps": 1.51,
+   "fcf": "",
+   "ocf": "",
+   "dividends_paid": 3600,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 11.59,
+   "net_margin": 5.13,
+   "fcf_margin": "",
+   "pe": 14.89,
+   "ps": 0.76,
+   "ev_ebitda": 7.57,
+   "fcf_yield": "",
+   "div_yield": 6.01,
+   "debt_equity": 1.35,
+   "debt_ebitda": 4.09,
+   "current_ratio": 1.09,
+   "quick_ratio": 0.83,
+   "roe": 11.54,
+   "roic": "",
+   "payout": 89.4,
+   "buyback_yield": -0.29
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 70585,
+   "gross_profit": "",
+   "operating_income": 8959,
+   "net_income": 4065,
+   "eps": 1.64,
+   "fcf": 2152,
+   "ocf": "",
+   "dividends_paid": 3430,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 12.69,
+   "net_margin": 5.76,
+   "fcf_margin": 3.05,
+   "pe": 15.41,
+   "ps": 0.91,
+   "ev_ebitda": 8.85,
+   "fcf_yield": 3.35,
+   "div_yield": 5.34,
+   "debt_equity": 1.44,
+   "debt_ebitda": 5.03,
+   "current_ratio": 1.0,
+   "quick_ratio": 0.64,
+   "roe": 12.22,
+   "roic": "",
+   "payout": 82.32,
+   "buyback_yield": -1.49
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires sur 9 mois",
+   "unit": "Md€",
+   "q_label": "9 mois 2026",
+   "q": 54.3,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 52.8,
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA hors nucléaire",
+   "unit": "Md€",
+   "q_label": "9 mois 2026",
+   "q": 10.7,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 9.8,
+   "good_when": "up"
+  },
+  {
+   "metric": "EBIT hors nucléaire",
+   "unit": "Md€",
+   "q_label": "9 mois 2026",
+   "q": 7.0,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 6.3,
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance organique de l'EBIT hors nucléaire",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 10.9,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Contribution de UK Power Networks à l'EBIT",
+   "unit": "M€",
+   "q_label": "9 mois 2026",
+   "q": 452,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net récurrent part du groupe",
+   "unit": "Md€",
+   "q_label": "S1 2026",
+   "q": 3.0,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 3.1,
+   "good_when": "up"
+  },
+  {
+   "metric": "Dette financière nette",
+   "unit": "Md€",
+   "q_label": "30 juin 2026",
+   "q": 54.9,
+   "prev_label": "31 déc. 2025",
+   "prev": 38.9,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Dette nette économique / EBITDA",
+   "unit": "x",
+   "q_label": "30 juin 2026",
+   "q": 4.2,
+   "prev_label": "31 déc. 2025",
+   "prev": 3.1,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Engie",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 15.41,
+   "fwd_pe": 11.92,
+   "ps": 0.91,
+   "ev_sales": 1.69,
+   "ev_ebitda": 8.85,
+   "p_fcf": 29.86,
+   "fcf_yield": 3.35,
+   "div_yield": 5.34,
+   "source": "calcul de cette analyse (cours de mi-novembre 2026, comptes des 12 mois à fin juin, dette financière nette au 30 juin) ; PER prévisionnel sur le haut de la prévision de résultat net récurrent 2026 (environ 5,4 Md€, soit 2,12 € par action)"
+  },
+  {
+   "company": "Iberdrola",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 25.25,
+   "fwd_pe": "",
+   "ps": 3.03,
+   "ev_sales": "",
+   "ev_ebitda": 10.1,
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "Rendement Bourse et AlphaSpread (relevés le 13 nov. 2026)"
+  },
+  {
+   "company": "Engie",
+   "is_self": 1,
+   "basis": "Estimations 2026",
+   "as_of": "2026-11-13",
+   "pe": 11.92,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": "",
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": 5.34,
+   "source": "calcul de cette analyse (haut de la prévision du groupe)"
+  },
+  {
+   "company": "Enel",
+   "is_self": 0,
+   "basis": "Estimations 2026",
+   "as_of": "2026-11-13",
+   "pe": 13.47,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": 1.93,
+   "ev_ebitda": 6.89,
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": 5.24,
+   "source": "zonebourse.com (relevé le 13 nov. 2026)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 70585,
+   "rev_growth": 1.5,
+   "op_margin": 12.0,
+   "tax_rate": 25.0,
+   "da_pct": 6.5,
+   "capex_pct": 9.5,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 6.8,
+   "terminal_g": 1.5,
+   "rationale": "Prix de l'électricité durablement bas et sortie coûteuse du nucléaire belge : croissance de 1,5 % par an, marge d'EBIT de 12 % et taux d'actualisation de 6,8 %."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 70585,
+   "rev_growth": 3.0,
+   "op_margin": 13.0,
+   "tax_rate": 25.0,
+   "da_pct": 6.5,
+   "capex_pct": 9.5,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 6.5,
+   "terminal_g": 2.0,
+   "rationale": "UK Power Networks en année pleine et croissance des réseaux et renouvelables : revenus en hausse de 3 % par an et marge d'EBIT de 13 %, proche des 12 derniers mois ; investissements nets de 9,5 % du chiffre d'affaires."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 70585,
+   "rev_growth": 4.5,
+   "op_margin": 14.0,
+   "tax_rate": 25.0,
+   "da_pct": 6.5,
+   "capex_pct": 9.0,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 6.2,
+   "terminal_g": 2.3,
+   "rationale": "Électrification rapide et réseaux régulés en forte croissance : revenus en hausse de 4,5 % par an et marge de 14 %, proche du pic de 2023."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 3,
+   "peer1": "Iberdrola",
+   "peer1_score": 3,
+   "peer2": "Enel",
+   "peer2_score": 3,
+   "comment": "Marque connue des particuliers en France et en Belgique, mais l'électricité reste un produit standard."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 2,
+   "peer1": "Iberdrola",
+   "peer1_score": 2,
+   "peer2": "Enel",
+   "peer2_score": 2,
+   "comment": "Changer de fournisseur d'énergie est simple pour un particulier ; les contrats long terme avec les entreprises sont plus durables."
+  },
+  {
+   "dimension": "Actifs régulés",
+   "score": 4,
+   "peer1": "Iberdrola",
+   "peer1_score": 5,
+   "peer2": "Enel",
+   "peer2_score": 4,
+   "comment": "Réseaux de gaz en France et réseau électrique britannique UK Power Networks : revenus fixés par les régulateurs, donc prévisibles."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 2,
+   "peer1": "Iberdrola",
+   "peer1_score": 2,
+   "peer2": "Enel",
+   "peer2_score": 2,
+   "comment": "Les prix de gros de l'électricité s'imposent à tous ; les tarifs des réseaux sont fixés par les régulateurs."
+  },
+  {
+   "dimension": "Échelle",
+   "score": 4,
+   "peer1": "Iberdrola",
+   "peer1_score": 5,
+   "peer2": "Enel",
+   "peer2_score": 5,
+   "comment": "Un des grands acteurs mondiaux des renouvelables et du stockage par batteries (plus de 10 GW en service ou en construction)."
+  },
+  {
+   "dimension": "Savoir-faire",
+   "score": 4,
+   "peer1": "Iberdrola",
+   "peer1_score": 4,
+   "peer2": "Enel",
+   "peer2_score": 4,
+   "comment": "Expérience dans les grands projets d'infrastructures, le gaz et la gestion de la flexibilité du système électrique."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 3,
+   "peer1": "Iberdrola",
+   "peer1_score": 4,
+   "peer2": "Enel",
+   "peer2_score": 3,
+   "comment": "Coût du capital compétitif grâce à une notation solide (BBB+), mais une dette en forte hausse."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Un énergéticien devenu plus régulé, mais plus endetté",
+   "text": "Engie a racheté UK Power Networks, premier distributeur d'électricité britannique, pour plus de 12 Md€, ce qui augmente la part de revenus régulés et prévisibles. Les résultats sur 9 mois 2026 progressent et les objectifs annuels sont visés dans le haut de la fourchette. En contrepartie, la dette financière nette est passée de 38,9 à 54,9 Md€ en six mois, et le dossier du nucléaire belge n'est pas réglé. À environ 11 fois les bénéfices attendus et avec un rendement de 5,6 %, l'action est raisonnablement valorisée, sans grosse décote.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des résultats qui accélèrent",
+   "text": "EBIT hors nucléaire en hausse de 9,7 % sur 9 mois 2026 (7,0 Md€), dont +10,9 % en organique au 3e trimestre.",
+   "status": "Fait confirmé",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des objectifs relevés",
+   "text": "Résultat net récurrent 2026 attendu dans le haut d'une fourchette de 4,9 à 5,5 Md€, relevée en juillet (contre 4,6 à 5,2 Md€).",
+   "status": "Fait confirmé",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Engie, ABC Bourse, XTB ; Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Plus de revenus régulés",
+   "text": "UK Power Networks alimente 8,5 millions de clients et a déjà apporté 452 M€ d'EBIT depuis mai 2026.",
+   "status": "Fait confirmé",
+   "source": "Rachat de UK Power Networks (févr.-mai 2026) ; ABC Bourse, Zonebourse, Energy Monitor ; Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un dividende élevé et encadré",
+   "text": "1,35 € au titre de 2025, avec une politique de 65 à 75 % du résultat net récurrent et un plancher de 1,10 € par action ; rendement d'environ 5,6 %.",
+   "status": "Fait confirmé",
+   "source": "Résultats annuels 2025 (26 févr. 2026) ; Zonebourse, Fortuneo ; Finance & Co"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un plan d'économies qui porte",
+   "text": "Environ 400 M€ d'économies sur les 9 premiers mois de 2026.",
+   "status": "Fait confirmé",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une dette nettement plus lourde",
+   "text": "Dette financière nette de 54,9 Md€ au 30 juin 2026 (+16 Md€ en six mois) et ratio dette nette économique sur EBITDA de 4,2 fois, au-dessus de la cible de 4 fois.",
+   "status": "Fait confirmé",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Engie, ABC Bourse, XTB"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Dilution",
+   "text": "Augmentation de capital de 3 Md€ à 28 € par action en février 2026 (107 millions d'actions nouvelles), sans participation de l'État.",
+   "status": "Fait confirmé",
+   "source": "Rachat de UK Power Networks (févr.-mai 2026) ; ABC Bourse, Zonebourse, Energy Monitor"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Le nucléaire belge non réglé",
+   "text": "Les discussions avec l'État belge sur la reprise des centrales ont été prolongées jusqu'au 12 décembre 2026, avec des divergences sur la valorisation.",
+   "status": "Fait confirmé",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un cours en repli",
+   "text": "Le titre a perdu près de 12 % en un trimestre jusqu'à fin septembre et reste environ 20 % sous son plus haut de février (29,89 €).",
+   "status": "Fait confirmé",
+   "source": "Idéal Investisseur (21 sept. 2026) ; tradersunion.com"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Prix de l'électricité",
+   "text": "La baisse des prix de gros pèse sur la production d'électricité, notamment nucléaire et flexible.",
+   "status": "Risque significatif",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Engie, ABC Bourse, XTB"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Endettement et taux",
+   "text": "Avec 55 Md€ de dette financière nette, une hausse des taux renchérit le financement des investissements.",
+   "status": "Risque significatif",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Engie, ABC Bourse, XTB"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Nucléaire belge",
+   "text": "Un accord défavorable avec l'État belge, ou l'absence d'accord, laisserait à Engie des obligations de long terme.",
+   "status": "Risque modéré",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Régulation et politique",
+   "text": "Tarifs des réseaux fixés par les régulateurs (France, Royaume-Uni) ; l'État français détient environ 23 % du capital.",
+   "status": "Risque modéré",
+   "source": "Altaprofits (mars 2026) ; Rachat de UK Power Networks (févr.-mai 2026) ; ABC Bourse, Zonebourse, Energy Monitor"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Exécution des investissements",
+   "text": "Le groupe prévoit 34 à 38 Md€ d'investissements de croissance : retards ou surcoûts pèseraient sur le rendement.",
+   "status": "Risque modéré",
+   "source": "Engie Flash (2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des revenus en baisse, des marges en hausse",
+   "text": "Chiffre d'affaires de 93,9 Md€ en 2022 (pic des prix de l'énergie) à 71,9 Md€ en 2025, mais marge d'EBIT de 11,6 % en 2025 contre 4,5 % en 2022.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bénéfice net irrégulier",
+   "text": "Bénéfice par action de 1,45 € en 2021, 0,06 € en 2022, 0,87 € en 2023, 1,65 € en 2024 et 1,51 € en 2025, à cause d'éléments non récurrents.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des investissements élevés",
+   "text": "Investissements de 6,0 Md€ en 2021 à 9,4 Md€ en 2024 et 7,3 Md€ en 2025, avant le rachat de UK Power Networks.",
+   "status": "Fait confirmé",
+   "source": "Stockopedia ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre faible et instable",
+   "text": "Entre 1,3 et 5,8 Md€ par an de 2021 à 2024, et seulement 2,2 Md€ sur 12 mois à fin juin 2026.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une dette en hausse continue",
+   "text": "Dette sur EBITDA de 3,0 fois en 2023, 4,1 fois en 2025 et 5,0 fois sur 12 mois selon stockanalysis.com.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les termes de l'accord sur le nucléaire belge",
+   "text": "Prix de cession, transfert des provisions de démantèlement et impact sur la dette nette économique.",
+   "status": "À creuser",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le cash-flow 2025",
+   "text": "Comprendre la ligne de −14 Md€ d'autres flux opérationnels dans les données S&P et la comparer au cash-flow publié par le groupe.",
+   "status": "À creuser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La trajectoire de désendettement",
+   "text": "Calendrier pour revenir sous 4 fois la dette nette économique sur EBITDA (cessions d'actifs, partenariats).",
+   "status": "À creuser",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Engie, ABC Bourse, XTB"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La rentabilité de UK Power Networks",
+   "text": "Contribution annuelle attendue de 600 à 800 M€ d'EBIT, à comparer au prix payé et à la prochaine période de régulation britannique.",
+   "status": "À creuser",
+   "source": "XTB (août 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Ratio d'endettement au-dessus de la cible",
+   "text": "4,2 fois la dette nette économique sur EBITDA au 30 juin 2026, avec seulement deux mois de UK Power Networks consolidés.",
+   "status": "Point de vigilance",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Engie, ABC Bourse, XTB"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Taux de distribution élevé",
+   "text": "Le dividende représente environ 90 % du bénéfice net de 2025 (67 % du résultat net récurrent selon le groupe).",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Résultats annuels 2025 (26 févr. 2026) ; Zonebourse, Fortuneo"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Données de flux 2025 incohérentes",
+   "text": "Flux d'exploitation de −1,5 Md€ et cash-flow libre de −8,7 Md€ selon S&P, à rapprocher des comptes publiés.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Chiffre d'affaires en baisse sur 6 mois",
+   "text": "−3,6 % au 1er semestre 2026, à 36,7 Md€, avant le rebond du 3e trimestre.",
+   "status": "Fait confirmé",
+   "source": "Connaissance des énergies (31 juil. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Transactions des dirigeants",
+   "text": "Les déclarations des dirigeants à l'AMF n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Raisonnable, mais la dette limite la marge de sécurité",
+   "text": "Au cours de 25,28 €, Engie vaut environ 64 Md€ en Bourse et 119 Md€ avec la dette financière nette, soit 8,9 fois l'EBITDA des 12 derniers mois et environ 12 fois le résultat net récurrent attendu pour 2026, avec un rendement de 5,3 %. Enel se paie à peu près autant (13 fois, 6,9 fois l'EBITDA), Iberdrola bien plus cher. Le scénario central de cette analyse donne environ 22 €, un peu sous le cours ; la forte dette rend la valeur très sensible aux hypothèses.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; zonebourse.com ; AlphaSpread"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Historique",
+   "text": "Engie se payait 9 à 15 fois ses bénéfices de 2021 à 2025 (hors 2022), avec un rendement de 6 à 10 % ; le rendement actuel est dans le bas de cette fourchette. Sur la valeur d'entreprise, le titre se paie 8,6 fois l'EBITDA contre environ 6 fois en moyenne, car la dette de UK Power Networks est déjà comptée alors que son EBITDA n'est consolidé que depuis mai.",
+   "status": "Fait confirmé",
+   "source": "Calcul de cette analyse ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Enel : environ 13,5 fois les bénéfices 2026 et 5,2 % de rendement ; Iberdrola : environ 25 fois les bénéfices et 10 fois l'EBITDA.",
+   "status": "Donnée partielle",
+   "source": "zonebourse.com ; Rendement Bourse ; AlphaSpread"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Nucléaire belge",
+   "text": "La dette nette économique (60,3 Md€) inclut des provisions nucléaires : leur sort dans l'accord belge peut changer sensiblement la valeur.",
+   "status": "Donnée à relativiser",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Engie, ABC Bourse, XTB"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Accord sur le nucléaire belge, 12 décembre 2026",
+   "text": "Un accord clarifierait les obligations de long terme et la dette nette économique.",
+   "status": "Prochaine échéance",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels 2026, fin février 2027 (date approximative)",
+   "text": "Résultat net récurrent dans le haut de la fourchette de 4,9 à 5,5 Md€ et dividende 2026.",
+   "status": "Prochaine échéance",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "UK Power Networks en année pleine",
+   "text": "600 à 800 M€ d'EBIT attendus en 2026 selon le groupe.",
+   "status": "Partiellement intégré",
+   "source": "XTB (août 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Stockage et renouvelables",
+   "text": "Plus de 10 GW de stockage par batteries en service ou en construction.",
+   "status": "Partiellement intégré",
+   "source": "Webdisclosure (5 nov. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Un accord nucléaire coûteux combiné à une baisse durable des prix de l'électricité.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Bonne exécution opérationnelle, contribution plus rapide que prévu de UK Power Networks et plan de performance.",
+   "status": "",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies ; Test-Achats"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "2026 : résultat net récurrent dans le haut de la fourchette de 4,9 à 5,5 Md€ et EBIT hors nucléaire de 9,2 à 10,2 Md€.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Engie, ABC Bourse, XTB ; Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Réseaux électriques (+9,6 % d'EBIT organique), infrastructures énergétiques, renouvelables et stockage.",
+   "status": "",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Baisse des prix de l'électricité, météo défavorable en France (−87 M€) et dossier nucléaire belge.",
+   "status": "",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Pas de calendrier chiffré de désendettement.",
+   "status": "Non publié",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Engie, ABC Bourse, XTB"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant ; lecture à partir de communiqués et de résumés de presse.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Accord belge au 12 décembre, puis résultats annuels fin février 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "L'État actionnaire",
+   "text": "L'État français détient environ 23 % du capital et n'a pas participé à l'augmentation de capital de 2026.",
+   "status": "Fait confirmé",
+   "source": "Altaprofits ; Rachat de UK Power Networks (févr.-mai 2026) ; ABC Bourse, Zonebourse, Energy Monitor"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Salariés",
+   "text": "Les salariés détiennent environ 4 % du capital, avec une augmentation de capital réservée chaque année.",
+   "status": "Fait confirmé",
+   "source": "Altaprofits ; site Engie"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Dirigeants",
+   "text": "Les transactions individuelles déclarées à l'AMF n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "La présence de l'État peut peser sur la stratégie (nucléaire belge, tarifs, dividende).",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Les réseaux régulés et le stockage tirent la croissance, la dette baisse : la valeur pourrait dépasser 35 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance modérée, dividende stable à légèrement croissant : valeur proche du cours actuel.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Prix de l'électricité bas et nucléaire belge coûteux : la forte dette ferait baisser nettement la valeur des actions.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "EBIT hors nucléaire",
+   "text": "7,0 Md€ sur 9 mois 2026 (+9,7 %).",
+   "status": "",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Dette nette économique / EBITDA",
+   "text": "4,2 fois au 30 juin 2026 ; cible de 4 fois au plus.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Engie, ABC Bourse, XTB"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Résultat net récurrent",
+   "text": "Prévision 2026 : haut de 4,9 à 5,5 Md€.",
+   "status": "",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Nucléaire belge",
+   "text": "Échéance des discussions : 12 décembre 2026.",
+   "status": "",
+   "source": "Résultats sur 9 mois 2026 (5 nov. 2026) ; Option Finance, ABC Bourse, Connaissance des énergies"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Dividende",
+   "text": "1,35 € au titre de 2025 ; plancher de 1,10 €.",
+   "status": "",
+   "source": "Résultats annuels 2025 (26 févr. 2026) ; Zonebourse, Fortuneo ; Finance & Co"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "l'accord belge libère Engie de ses provisions à bon prix et que la dette repasse sous 4 fois l'EBITDA dès 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "le résultat net récurrent repasse sous 4,5 Md€ ou que la notation de crédit est abaissée.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Des réseaux régulés solides dans un métier banalisé",
+   "text": "Les réseaux de gaz et d'électricité donnent à Engie des revenus prévisibles fixés par les régulateurs ; la production et la vente d'énergie restent exposées aux prix de marché et à la concurrence. L'avantage concurrentiel tient surtout à la taille et à la régulation.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Effet de levier",
+   "text": "Avec 54,9 Md€ de dette financière nette, une petite variation de la valeur d'entreprise change beaucoup la valeur des actions : le scénario pessimiste tombe vers 10 €.",
+   "status": "Hypothèse",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Engie, ABC Bourse, XTB"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Investissements nets",
+   "text": "Le modèle retient des investissements nets de 9 à 9,5 % du chiffre d'affaires, après ventes de participations aux partenaires ; les investissements bruts sont plus élevés.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Résultat",
+   "text": "Environ 10 € (pessimiste), 22 € (central) et 41 € (optimiste) par action, contre 25,28 € de cours ; les intérêts minoritaires ne sont pas déduits.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

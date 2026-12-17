@@ -1,0 +1,1277 @@
+{
+ "company": {
+  "ticker": "ABS",
+  "name": "Asseco Business Solutions",
+  "initials": "AB",
+  "listing": "Bourse de Varsovie : ABS",
+  "currency": "PLN",
+  "symbol": "zł",
+  "as_of": "Novembre 2026",
+  "country": "Pologne",
+  "tag": "Hors PEA (Pologne)",
+  "sector": "Logiciels de gestion (ERP) pour les entreprises polonaises",
+  "price_basis": "Cours de Varsovie en zlotys : clôtures mensuelles de digrin.com (« real price », non ajustées des dividendes) depuis janvier 2018 ; le dernier point est la clôture du 13 novembre 2026 (86,00 zł, stockanalysis.com). Le titre est très peu échangé (environ 1 900 actions par jour).",
+  "shares_m": 32.61,
+  "net_debt_m": 55.3,
+  "verdict": "Neutre",
+  "verdict_line": "Un éditeur très rentable et sans dette, mais un prix plein au moment où l'effet KSeF s'estompe",
+  "fund_note": "Exercices civils, en millions de zlotys. La ligne « 12 mois » couvre octobre 2025 à septembre 2026 pour le chiffre d'affaires et les résultats (calcul : 2025 + neuf mois 2026 − neuf mois 2025, rapport du 29 octobre 2026), avec les multiples au cours du 13 novembre 2026 ; la marge brute, l'EBITDA et le cash-flow libre sont ceux des 12 mois à fin juin. La trésorerie affichée par stockanalysis.com (2,75 M zł au 30 juin) paraît faible : une partie des liquidités est peut-être classée en dépôts. Les montants annuels de dividendes ne sont pas détaillés ici."
+ },
+ "prices": [
+  {
+   "date": "2018-01-01",
+   "close": 28.0
+  },
+  {
+   "date": "2018-02-01",
+   "close": 28.5
+  },
+  {
+   "date": "2018-03-01",
+   "close": 28.1
+  },
+  {
+   "date": "2018-04-01",
+   "close": 27.2
+  },
+  {
+   "date": "2018-05-01",
+   "close": 23.1
+  },
+  {
+   "date": "2018-06-01",
+   "close": 26.0
+  },
+  {
+   "date": "2018-07-01",
+   "close": 26.9
+  },
+  {
+   "date": "2018-08-01",
+   "close": 26.1
+  },
+  {
+   "date": "2018-09-01",
+   "close": 24.2
+  },
+  {
+   "date": "2018-10-01",
+   "close": 24.3
+  },
+  {
+   "date": "2018-11-01",
+   "close": 23.6
+  },
+  {
+   "date": "2018-12-01",
+   "close": 27.9
+  },
+  {
+   "date": "2019-01-01",
+   "close": 29.0
+  },
+  {
+   "date": "2019-02-01",
+   "close": 29.5
+  },
+  {
+   "date": "2019-03-01",
+   "close": 30.0
+  },
+  {
+   "date": "2019-04-01",
+   "close": 28.0
+  },
+  {
+   "date": "2019-05-01",
+   "close": 28.0
+  },
+  {
+   "date": "2019-06-01",
+   "close": 27.4
+  },
+  {
+   "date": "2019-07-01",
+   "close": 28.0
+  },
+  {
+   "date": "2019-08-01",
+   "close": 27.6
+  },
+  {
+   "date": "2019-09-01",
+   "close": 27.4
+  },
+  {
+   "date": "2019-10-01",
+   "close": 27.6
+  },
+  {
+   "date": "2019-11-01",
+   "close": 28.0
+  },
+  {
+   "date": "2019-12-01",
+   "close": 28.4
+  },
+  {
+   "date": "2020-01-01",
+   "close": 33.0
+  },
+  {
+   "date": "2020-02-01",
+   "close": 35.2
+  },
+  {
+   "date": "2020-03-01",
+   "close": 31.0
+  },
+  {
+   "date": "2020-04-01",
+   "close": 36.0
+  },
+  {
+   "date": "2020-05-01",
+   "close": 34.2
+  },
+  {
+   "date": "2020-06-01",
+   "close": 32.2
+  },
+  {
+   "date": "2020-07-01",
+   "close": 32.8
+  },
+  {
+   "date": "2020-08-01",
+   "close": 36.2
+  },
+  {
+   "date": "2020-09-01",
+   "close": 34.6
+  },
+  {
+   "date": "2020-10-01",
+   "close": 32.6
+  },
+  {
+   "date": "2020-11-01",
+   "close": 33.6
+  },
+  {
+   "date": "2020-12-01",
+   "close": 36.8
+  },
+  {
+   "date": "2021-01-01",
+   "close": 38.8
+  },
+  {
+   "date": "2021-02-01",
+   "close": 38.2
+  },
+  {
+   "date": "2021-03-01",
+   "close": 37.2
+  },
+  {
+   "date": "2021-04-01",
+   "close": 35.5
+  },
+  {
+   "date": "2021-05-01",
+   "close": 36.0
+  },
+  {
+   "date": "2021-06-01",
+   "close": 34.9
+  },
+  {
+   "date": "2021-07-01",
+   "close": 36.2
+  },
+  {
+   "date": "2021-08-01",
+   "close": 35.8
+  },
+  {
+   "date": "2021-09-01",
+   "close": 35.4
+  },
+  {
+   "date": "2021-10-01",
+   "close": 40.6
+  },
+  {
+   "date": "2021-11-01",
+   "close": 40.6
+  },
+  {
+   "date": "2021-12-01",
+   "close": 43.4
+  },
+  {
+   "date": "2022-01-01",
+   "close": 40.8
+  },
+  {
+   "date": "2022-02-01",
+   "close": 37.7
+  },
+  {
+   "date": "2022-03-01",
+   "close": 43.0
+  },
+  {
+   "date": "2022-04-01",
+   "close": 40.4
+  },
+  {
+   "date": "2022-05-01",
+   "close": 40.5
+  },
+  {
+   "date": "2022-06-01",
+   "close": 40.2
+  },
+  {
+   "date": "2022-07-01",
+   "close": 38.1
+  },
+  {
+   "date": "2022-08-01",
+   "close": 35.9
+  },
+  {
+   "date": "2022-09-01",
+   "close": 31.3
+  },
+  {
+   "date": "2022-10-01",
+   "close": 28.8
+  },
+  {
+   "date": "2022-11-01",
+   "close": 30.8
+  },
+  {
+   "date": "2022-12-01",
+   "close": 33.4
+  },
+  {
+   "date": "2023-01-01",
+   "close": 36.0
+  },
+  {
+   "date": "2023-02-01",
+   "close": 37.6
+  },
+  {
+   "date": "2023-03-01",
+   "close": 37.9
+  },
+  {
+   "date": "2023-04-01",
+   "close": 38.4
+  },
+  {
+   "date": "2023-05-01",
+   "close": 41.1
+  },
+  {
+   "date": "2023-06-01",
+   "close": 39.4
+  },
+  {
+   "date": "2023-07-01",
+   "close": 40.8
+  },
+  {
+   "date": "2023-08-01",
+   "close": 40.5
+  },
+  {
+   "date": "2023-09-01",
+   "close": 41.0
+  },
+  {
+   "date": "2023-10-01",
+   "close": 44.2
+  },
+  {
+   "date": "2023-11-01",
+   "close": 49.7
+  },
+  {
+   "date": "2023-12-01",
+   "close": 48.0
+  },
+  {
+   "date": "2024-01-01",
+   "close": 53.4
+  },
+  {
+   "date": "2024-02-01",
+   "close": 54.4
+  },
+  {
+   "date": "2024-03-01",
+   "close": 53.6
+  },
+  {
+   "date": "2024-04-01",
+   "close": 62.0
+  },
+  {
+   "date": "2024-05-01",
+   "close": 59.6
+  },
+  {
+   "date": "2024-06-01",
+   "close": 64.4
+  },
+  {
+   "date": "2024-07-01",
+   "close": 55.0
+  },
+  {
+   "date": "2024-08-01",
+   "close": 60.2
+  },
+  {
+   "date": "2024-09-01",
+   "close": 58.6
+  },
+  {
+   "date": "2024-10-01",
+   "close": 57.2
+  },
+  {
+   "date": "2024-11-01",
+   "close": 51.0
+  },
+  {
+   "date": "2024-12-01",
+   "close": 56.8
+  },
+  {
+   "date": "2025-01-01",
+   "close": 62.0
+  },
+  {
+   "date": "2025-02-01",
+   "close": 68.8
+  },
+  {
+   "date": "2025-03-01",
+   "close": 69.4
+  },
+  {
+   "date": "2025-04-01",
+   "close": 84.8
+  },
+  {
+   "date": "2025-05-01",
+   "close": 87.0
+  },
+  {
+   "date": "2025-06-01",
+   "close": 88.0
+  },
+  {
+   "date": "2025-07-01",
+   "close": 88.0
+  },
+  {
+   "date": "2025-08-01",
+   "close": 82.0
+  },
+  {
+   "date": "2025-09-01",
+   "close": 85.0
+  },
+  {
+   "date": "2025-10-01",
+   "close": 88.0
+  },
+  {
+   "date": "2025-11-01",
+   "close": 82.6
+  },
+  {
+   "date": "2025-12-01",
+   "close": 85.0
+  },
+  {
+   "date": "2026-01-01",
+   "close": 84.4
+  },
+  {
+   "date": "2026-02-01",
+   "close": 78.6
+  },
+  {
+   "date": "2026-03-01",
+   "close": 80.8
+  },
+  {
+   "date": "2026-04-01",
+   "close": 82.8
+  },
+  {
+   "date": "2026-05-01",
+   "close": 93.8
+  },
+  {
+   "date": "2026-06-01",
+   "close": 82.6
+  },
+  {
+   "date": "2026-07-01",
+   "close": 88.0
+  },
+  {
+   "date": "2026-08-01",
+   "close": 86.8
+  },
+  {
+   "date": "2026-09-01",
+   "close": 86.2
+  },
+  {
+   "date": "2026-10-01",
+   "close": 87.0
+  },
+  {
+   "date": "2026-11-01",
+   "close": 86.0
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 307.43,
+   "gross_profit": 132.54,
+   "operating_income": 94.58,
+   "net_income": 80.65,
+   "eps": 2.41,
+   "fcf": 90.11,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 43.11,
+   "op_margin": 30.76,
+   "net_margin": 26.23,
+   "fcf_margin": 29.31,
+   "pe": 17.98,
+   "ps": 4.72,
+   "ev_ebitda": 14.92,
+   "fcf_yield": 6.21,
+   "div_yield": 4.88,
+   "debt_equity": 0.19,
+   "debt_ebitda": 0.59,
+   "current_ratio": 1.69,
+   "quick_ratio": "",
+   "roe": 23.77,
+   "roic": 23.1,
+   "payout": 82.87,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 338.52,
+   "gross_profit": 139.65,
+   "operating_income": 100.77,
+   "net_income": 85.29,
+   "eps": 2.55,
+   "fcf": 112.47,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 41.25,
+   "op_margin": 29.77,
+   "net_margin": 25.19,
+   "fcf_margin": 33.22,
+   "pe": 13.09,
+   "ps": 3.3,
+   "ev_ebitda": 10.7,
+   "fcf_yield": 10.08,
+   "div_yield": 6.89,
+   "debt_equity": 0.14,
+   "debt_ebitda": 0.44,
+   "current_ratio": 1.47,
+   "quick_ratio": "",
+   "roe": 24.09,
+   "roic": 23.58,
+   "payout": 83.07,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 380.54,
+   "gross_profit": 155.07,
+   "operating_income": 109.44,
+   "net_income": 95.03,
+   "eps": 2.84,
+   "fcf": 115.44,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 40.75,
+   "op_margin": 28.76,
+   "net_margin": 24.97,
+   "fcf_margin": 30.34,
+   "pe": 16.88,
+   "ps": 4.22,
+   "ev_ebitda": 13.83,
+   "fcf_yield": 7.2,
+   "div_yield": 5.42,
+   "debt_equity": 0.13,
+   "debt_ebitda": 0.39,
+   "current_ratio": 1.58,
+   "quick_ratio": "",
+   "roe": 25.65,
+   "roic": 25.54,
+   "payout": 80.88,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 428.81,
+   "gross_profit": 183.2,
+   "operating_income": 123.65,
+   "net_income": 115.03,
+   "eps": 3.46,
+   "fcf": 150.54,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 42.72,
+   "op_margin": 28.84,
+   "net_margin": 26.83,
+   "fcf_margin": 35.11,
+   "pe": 16.21,
+   "ps": 4.35,
+   "ev_ebitda": 14.47,
+   "fcf_yield": 8.08,
+   "div_yield": 5.81,
+   "debt_equity": 0.13,
+   "debt_ebitda": 0.35,
+   "current_ratio": 1.44,
+   "quick_ratio": "",
+   "roe": 30.1,
+   "roic": 29.76,
+   "payout": 75.54,
+   "buyback_yield": 0.51
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 476.77,
+   "gross_profit": 211.42,
+   "operating_income": 144.17,
+   "net_income": 132.88,
+   "eps": 4.03,
+   "fcf": 185.75,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 44.34,
+   "op_margin": 30.24,
+   "net_margin": 27.87,
+   "fcf_margin": 38.96,
+   "pe": 21.11,
+   "ps": 5.88,
+   "ev_ebitda": 18.46,
+   "fcf_yield": 6.62,
+   "div_yield": "",
+   "debt_equity": 0.1,
+   "debt_ebitda": 0.26,
+   "current_ratio": 1.78,
+   "quick_ratio": "",
+   "roe": 32.68,
+   "roic": 33.89,
+   "payout": 81.96,
+   "buyback_yield": 0.87
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-09-30",
+   "revenue": 520.44,
+   "gross_profit": "",
+   "operating_income": 173.69,
+   "net_income": 156.93,
+   "eps": 4.77,
+   "fcf": 210.44,
+   "ocf": 215.13,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 2.75,
+   "lt_debt": "",
+   "equity": 331.43,
+   "gross_margin": "",
+   "op_margin": 33.37,
+   "net_margin": 30.15,
+   "fcf_margin": 40.44,
+   "pe": 18.03,
+   "ps": 5.39,
+   "ev_ebitda": 15.83,
+   "fcf_yield": 7.5,
+   "div_yield": 3.84,
+   "debt_equity": 0.1,
+   "debt_ebitda": 0.19,
+   "current_ratio": 1.23,
+   "quick_ratio": "",
+   "roe": 42.16,
+   "roic": 40.06,
+   "payout": 78.41,
+   "buyback_yield": 0.19
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires sur 9 mois",
+   "unit": "M zł",
+   "q_label": "9 mois 2026",
+   "q": 374.7,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 331.0,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel sur 9 mois",
+   "unit": "M zł",
+   "q_label": "9 mois 2026",
+   "q": 121.1,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 91.5,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net sur 9 mois",
+   "unit": "M zł",
+   "q_label": "9 mois 2026",
+   "q": 108.6,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 84.6,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action sur 9 mois",
+   "unit": "zł",
+   "q_label": "9 mois 2026",
+   "q": 3.31,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 2.57,
+   "good_when": "up"
+  },
+  {
+   "metric": "Flux de trésorerie d'exploitation sur 9 mois",
+   "unit": "M zł",
+   "q_label": "9 mois 2026",
+   "q": 138.7,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 112.4,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net du trimestre (calculé)",
+   "unit": "M zł",
+   "q_label": "T3 2026",
+   "q": 36.6,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 33.1,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel du semestre",
+   "unit": "M zł",
+   "q_label": "S1 2026",
+   "q": 79.8,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net du semestre",
+   "unit": "M zł",
+   "q_label": "S1 2026",
+   "q": 72.0,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Asseco Business Solutions",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 18.03,
+   "fwd_pe": 15.0,
+   "ps": 5.39,
+   "ev_sales": 5.49,
+   "ev_ebitda": 15.83,
+   "p_fcf": 13.33,
+   "fcf_yield": 7.5,
+   "div_yield": 3.84,
+   "source": "calcul de cette analyse (cours du 13 nov. 2026, résultats des 12 mois à fin septembre, EBITDA et cash-flow libre à fin juin) ; PER prévisionnel : stockanalysis.com au 15 oct. 2026"
+  },
+  {
+   "company": "Sygnity",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 20.11,
+   "fwd_pe": "",
+   "ps": 4.75,
+   "ev_sales": 4.26,
+   "ev_ebitda": 15.98,
+   "p_fcf": 16.79,
+   "fcf_yield": 5.95,
+   "div_yield": 0,
+   "source": "calcul de cette analyse (voir la fiche Sygnity)"
+  },
+  {
+   "company": "Asseco Poland",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 14.08,
+   "fwd_pe": 22.15,
+   "ps": 1.04,
+   "ev_sales": 1.19,
+   "ev_ebitda": 7.47,
+   "p_fcf": 9.1,
+   "fcf_yield": 10.99,
+   "div_yield": 5.58,
+   "source": "calcul de cette analyse (voir la fiche Asseco Poland)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 520.44,
+   "rev_growth": 3.0,
+   "op_margin": 26.0,
+   "tax_rate": 12.0,
+   "da_pct": 2.3,
+   "capex_pct": 4.0,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 9.5,
+   "terminal_g": 2.0,
+   "rationale": "L'effet KSeF est terminé et le marché polonais reste atone : croissance de 3 % par an et marge opérationnelle de 26 %, sous les 28 à 31 % de 2021-2025."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 520.44,
+   "rev_growth": 8.0,
+   "op_margin": 31.0,
+   "tax_rate": 12.0,
+   "da_pct": 2.3,
+   "capex_pct": 4.0,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 2.5,
+   "rationale": "Croissance de 8 % par an, proche des prévisions des analystes sur 3 ans, et marge de 31 %, entre 2025 (30 %) et les 12 derniers mois (33 %) ; impôt de 12 % (taux effectif de 9 % sur 12 mois)."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 520.44,
+   "rev_growth": 11.0,
+   "op_margin": 34.0,
+   "tax_rate": 12.0,
+   "da_pct": 2.3,
+   "capex_pct": 4.0,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 3.0,
+   "rationale": "La croissance à deux chiffres se maintient après KSeF (nouveaux clients, hausses de prix) et la marge atteint 34 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Coûts de changement",
+   "score": 5,
+   "peer1": "Comarch",
+   "peer1_score": 4,
+   "peer2": "Sygnity",
+   "peer2_score": 5,
+   "comment": "L'ERP est au cœur de la comptabilité et de la facturation : le remplacer est long, coûteux et risqué."
+  },
+  {
+   "dimension": "Expertise réglementaire locale",
+   "score": 4,
+   "peer1": "Comarch",
+   "peer1_score": 4,
+   "peer2": "Sygnity",
+   "peer2_score": 4,
+   "comment": "Les règles fiscales polonaises (dont KSeF) changent souvent et sont difficiles à suivre pour un éditeur étranger."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 4,
+   "peer1": "Comarch",
+   "peer1_score": 3,
+   "peer2": "Sygnity",
+   "peer2_score": 3,
+   "comment": "Marge brute passée de 41 % (2022) à 46 % (12 mois à juin 2026)."
+  },
+  {
+   "dimension": "Marque",
+   "score": 3,
+   "peer1": "Comarch",
+   "peer1_score": 4,
+   "peer2": "Sygnity",
+   "peer2_score": 2,
+   "comment": "Connue en Pologne (WAPRO, Macrologic), inconnue ailleurs."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 2,
+   "peer1": "Comarch",
+   "peer1_score": 2,
+   "peer2": "Sygnity",
+   "peer2_score": 1,
+   "comment": "Réseau de revendeurs et d'experts-comptables, sans réel effet de réseau."
+  },
+  {
+   "dimension": "Échelle",
+   "score": 3,
+   "peer1": "Comarch",
+   "peer1_score": 4,
+   "peer2": "Sygnity",
+   "peer2_score": 2,
+   "comment": "Environ 520 M zł de ventes : moyen en Pologne, petit face à SAP ou Microsoft."
+  },
+  {
+   "dimension": "Actionnaire industriel",
+   "score": 4,
+   "peer1": "Comarch",
+   "peer1_score": 3,
+   "peer2": "Sygnity",
+   "peer2_score": 4,
+   "comment": "Contrôlée par le groupe Asseco, dont Constellation Software est devenu actionnaire de référence."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Un éditeur très rentable, au prix plein après l'effet KSeF",
+   "text": "ABS vend et maintient le logiciel de gestion (ERP) de milliers d'entreprises polonaises : clients captifs, marge opérationnelle d'environ 33 %, ROIC d'environ 40 %, pas de dette financière et environ 80 % des bénéfices reversés en dividendes. La croissance a été dopée par KSeF, la facturation électronique obligatoire, et ralentit : résultat net du 3e trimestre 2026 en hausse d'environ 11 %, contre +40 % au 1er semestre. À 86 zł, le titre vaut environ 18 fois les bénéfices, dans le haut de sa fourchette 2021-2025, et un peu au-dessus du scénario central du modèle.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une croissance régulière depuis 5 ans",
+   "text": "Chiffre d'affaires de 307 M zł en 2021 à 477 M zł en 2025, en hausse de 9 à 13 % chaque année ; bénéfice par action de 2,41 zł à 4,03 zł.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (états financiers et ratios, 13 nov. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une rentabilité très élevée",
+   "text": "Marge opérationnelle de 33 % et ROIC d'environ 40 % sur 12 mois ; marge brute en hausse de 41 % à 46 % depuis 2022.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (états financiers et ratios, 13 nov. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un cash-flow libre supérieur au bénéfice",
+   "text": "210 M zł sur les 12 mois à fin juin pour 154 M zł de résultat net ; rendement de cash-flow libre d'environ 7,5 % au cours actuel.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 15 oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un dividende élevé et croissant",
+   "text": "3,30 zł par action en 2026 (+13,6 %), 12 années de hausse consécutives, soit environ 3,8 % de rendement.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 15 oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des neuf premiers mois 2026 solides",
+   "text": "Chiffre d'affaires +13,2 %, résultat opérationnel +32,2 % et résultat net +28,4 % sur neuf mois.",
+   "status": "Fait confirmé",
+   "source": "Rapport du 3e trimestre 2026 (29 oct. 2026), Biznesradar"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "L'effet KSeF s'estompe",
+   "text": "La société attendait des revenus liés à KSeF du 3e trimestre 2025 au 2e trimestre 2026 ; au 2e trimestre 2026, les ventes en Pologne ne progressaient plus que de 2,7 % et les résultats étaient sous le consensus.",
+   "status": "Fait confirmé",
+   "source": "SII, analyse du 1er semestre 2026"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un 3e trimestre en ralentissement",
+   "text": "Résultat net du trimestre d'environ 36,6 M zł contre 33,1 M zł un an plus tôt (+11 %), calculé à partir des neuf mois et du semestre.",
+   "status": "Calcul de cette analyse",
+   "source": "Rapport du 3e trimestre 2026 (29 oct. 2026), Biznesradar ; SII, analyse du 1er semestre 2026"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un prix dans le haut de sa fourchette",
+   "text": "Environ 18 fois les bénéfices, contre 13 à 21 fois en fin d'année de 2021 à 2025 ; le titre a été multiplié par environ 3 depuis fin 2022.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (états financiers et ratios, 13 nov. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des analystes réservés",
+   "text": "2 analystes recensés, consensus « vendre », objectif moyen de 87 zł.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com (statistiques au 15 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Fin de l'effet KSeF",
+   "text": "Croissance qui retomberait sous 5 % en 2027.",
+   "status": "Risque significatif",
+   "source": "SII, analyse du 1er semestre 2026"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Dépendance à la Pologne",
+   "text": "La quasi-totalité des ventes est réalisée en Pologne.",
+   "status": "Risque significatif",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Faible liquidité",
+   "text": "Environ 1 900 actions échangées par jour : difficile d'acheter ou de vendre sans faire bouger le cours.",
+   "status": "Risque modéré",
+   "source": "stockanalysis.com (statistiques au 15 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Concurrence",
+   "text": "Comarch, enova, Symfonia ; SAP et Microsoft pour les grands clients.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Marge en hausse",
+   "text": "Marge opérationnelle de 28,8 % en 2023-2024, 30,2 % en 2025 et 33,2 % sur les 12 mois à fin juin.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (états financiers et ratios, 13 nov. 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Structure des revenus",
+   "text": "Sur neuf mois 2025, environ 87 % des ventes venaient de l'ERP et 92 % des entreprises.",
+   "status": "Fait confirmé",
+   "source": "Asseco BS, résultats du 3e trimestre 2025"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Distribution",
+   "text": "Taux de distribution de 75 à 83 % du bénéfice depuis 2021.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (états financiers et ratios, 13 nov. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La croissance au 4e trimestre 2026",
+   "text": "Elle dira si la croissance hors KSeF tient.",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La trésorerie",
+   "text": "stockanalysis.com n'affiche que 2,75 M zł de trésorerie au 30 juin : vérifier dans le rapport où sont classées les liquidités.",
+   "status": "À creuser",
+   "source": "stockanalysis.com (statistiques au 15 oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Aucun signal comptable majeur relevé",
+   "text": "Cash-flow libre supérieur au bénéfice, dette faible (0,2 fois l'EBITDA).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (états financiers et ratios, 13 nov. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Taux d'impôt faible",
+   "text": "Environ 9 % sur 12 mois, qui pourrait remonter.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com (statistiques au 15 oct. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Un prix plein pour une entreprise de qualité",
+   "text": "À 86 zł, ABS vaut environ 2,8 Md zł, 18 fois les bénéfices des 12 derniers mois, environ 15 fois les bénéfices attendus, avec 7,5 % de rendement de cash-flow libre et 3,8 % de dividende. Le modèle donne environ 46, 78 et 115 zł par action : le cours est environ 10 % au-dessus du scénario central.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (états financiers et ratios, 13 nov. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Sygnity (environ 20 fois les bénéfices) et Asseco Poland (environ 14 fois) sont suivis dans ce tableau de bord ; Comarch ne l'est pas.",
+   "status": "Donnée partielle",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels 2026, vers avril 2027 (date à confirmer)",
+   "text": "Croissance du 4e trimestre et dividende 2027.",
+   "status": "Prochaine échéance",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Stratégie du groupe Asseco",
+   "text": "Constellation Software, actionnaire de référence d'Asseco Poland, pourrait modifier la structure du groupe.",
+   "status": "Non intégré",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Un chiffre d'affaires 2026 inférieur à 500 M zł ou une marge opérationnelle sous 28 %.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Des résultats record sur le 1er semestre 2026 et une forte demande liée à KSeF.",
+   "status": "",
+   "source": "SII, analyse du 1er semestre 2026"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Pas de prévision chiffrée relevée.",
+   "status": "Non publié",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "ERP, KSeF, maintenance et abonnements récurrents.",
+   "status": "",
+   "source": "SII, analyse du 1er semestre 2026"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Ralentissement des ventes en Pologne au 2e trimestre 2026.",
+   "status": "",
+   "source": "SII, analyse du 1er semestre 2026"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Lecture à partir de résumés de presse.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels 2026, vers avril 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Actionnaire de contrôle",
+   "text": "Asseco Enterprise Solutions détient 46,47 % du capital ; elle appartient à 95,12 % à Asseco Poland.",
+   "status": "Fait confirmé",
+   "source": "SII, analyse du 1er semestre 2026"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Dirigeants",
+   "text": "Environ 6 % du capital détenu par des initiés selon stockanalysis.com.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 15 oct. 2026)"
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Croissance à deux chiffres maintenue après KSeF, marge de 34 %.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 8 % par an, marge d'environ 31 %.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Croissance de 3 % par an, marge ramenée à 26 %.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Croissance trimestrielle",
+   "text": "Résultat net +11 % au 3e trimestre 2026.",
+   "status": "",
+   "source": "Rapport du 3e trimestre 2026 (29 oct. 2026), Biznesradar"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Marge opérationnelle",
+   "text": "33 % sur les 12 mois.",
+   "status": "",
+   "source": "stockanalysis.com (états financiers et ratios, 13 nov. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Dividende",
+   "text": "3,30 zł par action en 2026.",
+   "status": "",
+   "source": "stockanalysis.com (statistiques au 15 oct. 2026)"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la croissance reste au-dessus de 10 % en 2027 sans KSeF.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "les ventes stagnent en 2027 ou si le dividende baisse.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Des clients captifs, un marché limité à la Pologne",
+   "text": "Les coûts de changement d'un ERP et l'expertise fiscale locale protègent ABS ; la limite est la dépendance à un seul pays et une concurrence locale active.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Point de départ",
+   "text": "Chiffre d'affaires des 12 mois à fin septembre 2026 (520 M zł), calculé à partir des rapports.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (états financiers et ratios, 13 nov. 2026) ; Rapport du 3e trimestre 2026 (29 oct. 2026), Biznesradar"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "Environ 55 M zł (dette de 58 M zł, surtout des loyers, moins 2,75 M zł de trésorerie au 30 juin).",
+   "status": "Donnée à vérifier",
+   "source": "stockanalysis.com (statistiques au 15 oct. 2026)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Lecture",
+   "text": "Le modèle donne environ 46 zł, 78 zł et 115 zł par action. Ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

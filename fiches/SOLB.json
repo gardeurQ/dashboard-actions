@@ -1,0 +1,1059 @@
+{
+ "company": {
+  "ticker": "SOLB",
+  "name": "Solvay",
+  "initials": "SO",
+  "listing": "Euronext Bruxelles : SOLB",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "Belgique",
+  "tag": "Éligible PEA",
+  "sector": "Chimie de base (carbonate de soude, peroxydes, silice)",
+  "price_basis": "Historique court : Solvay a détaché Syensqo en décembre 2023, les cours antérieurs ne sont donc pas comparables. La série commence en janvier 2024 ; elle est reconstituée à partir du certificat américain SLVYY (10 certificats pour 1 action, cours arrondis au cent de dollar), converti au taux moyen mensuel euro-dollar. Le dernier point est le dernier cours de Bruxelles relevé mi-novembre 2026 (24,42 €, digrin.com). Sur moins de trois ans, la droite de tendance et le MACD sont peu significatifs.",
+  "shares_m": 104.5,
+  "net_debt_m": 1800,
+  "verdict": "Spéculatif",
+  "verdict_line": "Rendement de près de 10 %, mais un dividende plus couvert par le cash-flow",
+  "fund_note": "Exercices civils. Les comptes de 2021 et 2022 incluent Syensqo et ne sont pas repris ; le bénéfice 2023 inclut la plus-value de scission. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec les multiples recalculés au cours de 24,42 €. Les dividendes versés sont estimés (2,43 € × 104,5 millions d'actions). La dette nette retenue est la dette nette sous-jacente publiée fin septembre 2026 (1,8 Md€, obligations hybrides comprises) ; les engagements de retraite ne sont pas déduits."
+ },
+ "prices": [
+  {
+   "date": "2024-01-01",
+   "close": 25.14
+  },
+  {
+   "date": "2024-02-01",
+   "close": 22.42
+  },
+  {
+   "date": "2024-03-01",
+   "close": 24.29
+  },
+  {
+   "date": "2024-04-01",
+   "close": 30.12
+  },
+  {
+   "date": "2024-05-01",
+   "close": 33.21
+  },
+  {
+   "date": "2024-06-01",
+   "close": 31.87
+  },
+  {
+   "date": "2024-07-01",
+   "close": 31.62
+  },
+  {
+   "date": "2024-08-01",
+   "close": 31.4
+  },
+  {
+   "date": "2024-09-01",
+   "close": 35.03
+  },
+  {
+   "date": "2024-10-01",
+   "close": 36.26
+  },
+  {
+   "date": "2024-11-01",
+   "close": 32.11
+  },
+  {
+   "date": "2024-12-01",
+   "close": 30.37
+  },
+  {
+   "date": "2025-01-01",
+   "close": 29.16
+  },
+  {
+   "date": "2025-02-01",
+   "close": 31.02
+  },
+  {
+   "date": "2025-03-01",
+   "close": 32.37
+  },
+  {
+   "date": "2025-04-01",
+   "close": 32.32
+  },
+  {
+   "date": "2025-05-01",
+   "close": 28.65
+  },
+  {
+   "date": "2025-06-01",
+   "close": 29.48
+  },
+  {
+   "date": "2025-07-01",
+   "close": 26.39
+  },
+  {
+   "date": "2025-08-01",
+   "close": 27.73
+  },
+  {
+   "date": "2025-09-01",
+   "close": 26.58
+  },
+  {
+   "date": "2025-10-01",
+   "close": 26.11
+  },
+  {
+   "date": "2025-11-01",
+   "close": 26.99
+  },
+  {
+   "date": "2025-12-01",
+   "close": 26.73
+  },
+  {
+   "date": "2026-01-01",
+   "close": 24.61
+  },
+  {
+   "date": "2026-02-01",
+   "close": 27.23
+  },
+  {
+   "date": "2026-03-01",
+   "close": 26.39
+  },
+  {
+   "date": "2026-04-01",
+   "close": 27.53
+  },
+  {
+   "date": "2026-05-01",
+   "close": 25.34
+  },
+  {
+   "date": "2026-06-01",
+   "close": 26.05
+  },
+  {
+   "date": "2026-07-01",
+   "close": 26.35
+  },
+  {
+   "date": "2026-08-01",
+   "close": 25.88
+  },
+  {
+   "date": "2026-09-01",
+   "close": 23.38
+  },
+  {
+   "date": "2026-10-01",
+   "close": 23.13
+  },
+  {
+   "date": "2026-11-01",
+   "close": 24.42
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 6025,
+   "gross_profit": 1383,
+   "operating_income": 820,
+   "net_income": 2093,
+   "eps": 20.09,
+   "fcf": 944,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 22.95,
+   "op_margin": 13.61,
+   "net_margin": 34.74,
+   "fcf_margin": 15.67,
+   "pe": 1.39,
+   "ps": 0.48,
+   "ev_ebitda": 2.9,
+   "fcf_yield": 32.42,
+   "div_yield": 10.39,
+   "debt_equity": 1.68,
+   "debt_ebitda": 1.32,
+   "current_ratio": 1.24,
+   "quick_ratio": 0.91,
+   "roe": "",
+   "roic": "",
+   "payout": 24.8,
+   "buyback_yield": -0.02
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 5130,
+   "gross_profit": 1146,
+   "operating_income": 596,
+   "net_income": 223,
+   "eps": 2.1,
+   "fcf": 343,
+   "ocf": "",
+   "dividends_paid": 254,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 22.34,
+   "op_margin": 11.62,
+   "net_margin": 4.35,
+   "fcf_margin": 6.69,
+   "pe": 14.58,
+   "ps": 0.63,
+   "ev_ebitda": 5.81,
+   "fcf_yield": 10.55,
+   "div_yield": 8.81,
+   "debt_equity": 1.52,
+   "debt_ebitda": 2.36,
+   "current_ratio": 1.3,
+   "quick_ratio": 0.94,
+   "roe": 17.2,
+   "roic": 15.33,
+   "payout": 116.59,
+   "buyback_yield": -1.82
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 4746,
+   "gross_profit": 1003,
+   "operating_income": 435,
+   "net_income": 30,
+   "eps": 0.28,
+   "fcf": 491,
+   "ocf": "",
+   "dividends_paid": 254,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 21.13,
+   "op_margin": 9.17,
+   "net_margin": 0.63,
+   "fcf_margin": 10.35,
+   "pe": 94.58,
+   "ps": 0.6,
+   "ev_ebitda": 6.95,
+   "fcf_yield": 17.3,
+   "div_yield": 9.55,
+   "debt_equity": 2.01,
+   "debt_ebitda": 2.9,
+   "current_ratio": 1.17,
+   "quick_ratio": 0.8,
+   "roe": 2.98,
+   "roic": 3.67,
+   "payout": 846.67,
+   "buyback_yield": 0.53
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 4574,
+   "gross_profit": 978,
+   "operating_income": 365,
+   "net_income": 4,
+   "eps": 0.03,
+   "fcf": 444,
+   "ocf": "",
+   "dividends_paid": 254,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 21.38,
+   "op_margin": 7.98,
+   "net_margin": 0.09,
+   "fcf_margin": 9.71,
+   "pe": "",
+   "ps": 0.56,
+   "ev_ebitda": 6.23,
+   "fcf_yield": 17.4,
+   "div_yield": 9.95,
+   "debt_equity": 2.01,
+   "debt_ebitda": 3.38,
+   "current_ratio": 1.15,
+   "quick_ratio": 0.82,
+   "roe": 0.78,
+   "roic": 0.95,
+   "payout": "",
+   "buyback_yield": 0.16
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires net sous-jacent",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 1031,
+   "prev_label": "T2 2026",
+   "prev": 1031,
+   "yoy_label": "T3 2025",
+   "yoy": 1044,
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA sous-jacent",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 173,
+   "prev_label": "T2 2026",
+   "prev": 187,
+   "yoy_label": "T3 2025",
+   "yoy": 232,
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge d'EBITDA sous-jacent",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 16.8,
+   "prev_label": "T2 2026",
+   "prev": 18.1,
+   "yoy_label": "T3 2025",
+   "yoy": 22.2,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net sous-jacent",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 35,
+   "prev_label": "T2 2026",
+   "prev": 64,
+   "yoy_label": "T3 2025",
+   "yoy": 90,
+   "good_when": "up"
+  },
+  {
+   "metric": "Free cash-flow aux actionnaires",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 54,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 117,
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA sous-jacent sur 9 mois",
+   "unit": "M€",
+   "q_label": "9 mois 2026",
+   "q": 579,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 712,
+   "good_when": "up"
+  },
+  {
+   "metric": "Dette nette sous-jacente",
+   "unit": "Md€",
+   "q_label": "30 sept. 2026",
+   "q": 1.8,
+   "prev_label": "31 mars 2026",
+   "prev": 1.7,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Levier (dette nette / EBITDA)",
+   "unit": "x",
+   "q_label": "30 sept. 2026",
+   "q": 2.4,
+   "prev_label": "31 déc. 2025",
+   "prev": 1.8,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Solvay",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": "",
+   "fwd_pe": 11.63,
+   "ps": 0.56,
+   "ev_sales": 0.95,
+   "ev_ebitda": 6.23,
+   "p_fcf": 5.75,
+   "fcf_yield": 17.4,
+   "div_yield": 9.95,
+   "source": "calcul de cette analyse (cours de mi-novembre 2026, comptes des 12 mois à fin juin, dette nette sous-jacente fin septembre) ; PER prévisionnel sur un résultat net sous-jacent 2026 estimé à environ 2,10 € par action (hypothèse de cette analyse, 1,69 € sur 9 mois)"
+  },
+  {
+   "company": "Tessenderlo",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": "",
+   "fwd_pe": "",
+   "ps": 0.4,
+   "ev_sales": "",
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "Simply Wall St (relevé le 13 nov. 2026)"
+  },
+  {
+   "company": "Syensqo",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": "",
+   "fwd_pe": "",
+   "ps": 1.2,
+   "ev_sales": "",
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "Simply Wall St (relevé le 13 nov. 2026)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 4574,
+   "rev_growth": 0.0,
+   "op_margin": 6.0,
+   "tax_rate": 25.0,
+   "da_pct": 7.3,
+   "capex_pct": 6.5,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 0.0,
+   "rationale": "Pas de reprise du carbonate de soude ni de Jubail : chiffre d'affaires stable, marge opérationnelle de 6 % et taux d'actualisation de 9 %."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 4574,
+   "rev_growth": 2.0,
+   "op_margin": 8.5,
+   "tax_rate": 25.0,
+   "da_pct": 7.3,
+   "capex_pct": 6.3,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 1.0,
+   "rationale": "Retour progressif vers la marge de 2025 grâce aux économies (300 M€ par an fin 2026) : croissance de 2 % par an et marge opérationnelle de 8,5 % ; investissements de 6,3 % des ventes (moins de 300 M€)."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 4574,
+   "rev_growth": 3.0,
+   "op_margin": 11.0,
+   "tax_rate": 25.0,
+   "da_pct": 7.3,
+   "capex_pct": 6.0,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 8.0,
+   "terminal_g": 1.5,
+   "rationale": "Reprise du cycle chimique et des prix du carbonate de soude : croissance de 3 % par an et marge de 11 %, proche de 2024."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Position de leader",
+   "score": 4,
+   "peer1": "Tessenderlo",
+   "peer1_score": 3,
+   "peer2": "Genesis / WE Soda",
+   "peer2_score": 4,
+   "comment": "Un des premiers producteurs mondiaux de carbonate de soude et de peroxyde d'hydrogène."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 3,
+   "peer1": "Tessenderlo",
+   "peer1_score": 2,
+   "peer2": "Genesis / WE Soda",
+   "peer2_score": 2,
+   "comment": "Produits de base, mais qualifiés chez les clients (verre, détergents, pneus) et livrés par contrats."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 1,
+   "peer1": "Tessenderlo",
+   "peer1_score": 1,
+   "peer2": "Genesis / WE Soda",
+   "peer2_score": 1,
+   "comment": "Aucun effet de réseau."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 2,
+   "peer1": "Tessenderlo",
+   "peer1_score": 2,
+   "peer2": "Genesis / WE Soda",
+   "peer2_score": 2,
+   "comment": "Faible en bas de cycle : les prix du carbonate de soude à l'export reculent face à l'offre chinoise et turque."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 2,
+   "peer1": "Tessenderlo",
+   "peer1_score": 3,
+   "peer2": "Genesis / WE Soda",
+   "peer2_score": 4,
+   "comment": "Le carbonate de soude synthétique européen coûte plus cher que le carbonate naturel américain et turc."
+  },
+  {
+   "dimension": "Savoir-faire",
+   "score": 4,
+   "peer1": "Tessenderlo",
+   "peer1_score": 3,
+   "peer2": "Genesis / WE Soda",
+   "peer2_score": 3,
+   "comment": "Silice pour pneus, terres rares à La Rochelle et peroxydes de spécialité."
+  },
+  {
+   "dimension": "Diversification",
+   "score": 3,
+   "peer1": "Tessenderlo",
+   "peer1_score": 3,
+   "peer2": "Genesis / WE Soda",
+   "peer2_score": 1,
+   "comment": "Carbonate de soude, peroxydes, silice, Coatis et terres rares."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Un rendement très élevé, mais fragile",
+   "text": "Solvay, recentré sur la chimie de base depuis la scission de Syensqo fin 2023, verse 2,43 € par action, soit près de 10 % de rendement au cours de 24,42 €. Mais les résultats reculent : EBITDA sous-jacent 2026 attendu à 720-740 M€ (−16 à −18 %) et cash-flow libre de 120 à 150 M€, nettement sous les 257 M€ nécessaires pour payer le dividende. L'action est bon marché (environ 6 fois l'EBITDA), mais le marché anticipe déjà un risque de baisse du dividende. C'est un pari sur la reprise du cycle chimique et la fin des perturbations au Moyen-Orient.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation basse",
+   "text": "Environ 0,56 fois le chiffre d'affaires et 6 fois l'EBITDA, avec un rendement de cash-flow libre de 17 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "Calcul de cette analyse ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des économies de coûts tenues",
+   "text": "283 M€ d'économies cumulées fin septembre 2026, en route vers 300 M€ par an fin 2026.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un acompte sur dividende maintenu",
+   "text": "Acompte de 0,97 € par action, stable, payé le 20 janvier 2027 ; politique de dividende « stable à croissant » réaffirmée début 2026.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance ; Résultats annuels 2025 (févr. 2026) ; AOF, Test-Achats"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des pénalités temporaires",
+   "text": "Le conflit au Moyen-Orient (−25 M€ au T3) et l'arrêt de l'usine de Jubail (environ −15 M€ par trimestre) devraient disparaître à terme ; le contrat prévoit des mécanismes de recouvrement.",
+   "status": "Hypothèse",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des actifs stratégiques",
+   "text": "Terres rares à La Rochelle, contrat d'approvisionnement avec Viridis à partir de 2028 et projet de coentreprise avec OneIM.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un dividende plus couvert",
+   "text": "Cash-flow libre 2026 attendu à 120-150 M€, contre environ 257 M€ de dividende ; 70 M€ seulement sur 9 mois.",
+   "status": "Fait confirmé",
+   "source": "Avertissement sur résultats (19 oct. 2026) ; communiqué Solvay, Option Finance, Test-Achats ; Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des résultats en forte baisse",
+   "text": "EBITDA sous-jacent du T3 en recul de 26,6 % en organique, marge de 16,8 % contre 22,2 % ; résultat net sous-jacent de 35 M€ contre 90 M€.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un endettement qui monte",
+   "text": "Dette nette sous-jacente de 1,8 Md€ fin septembre 2026 et levier de 2,4 fois l'EBITDA, contre 1,8 fois fin 2025.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance ; Résultats annuels 2025 (févr. 2026) ; AOF, Test-Achats"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des analystes prudents",
+   "text": "Une minorité d'analystes recommande l'achat ; Jefferies est à sous-performance avec un objectif de 20 €.",
+   "status": "Fait confirmé",
+   "source": "Eulerpool ; Option Finance (20 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Carbonate de soude",
+   "text": "Faiblesse persistante des prix à l'export face à l'offre de carbonate naturel (États-Unis, Turquie) et chinois.",
+   "status": "Risque significatif",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Coupe du dividende",
+   "text": "Sans rebond en 2027, le dividende de 2,43 € pourrait être réduit, ce qui pèserait sur le cours.",
+   "status": "Risque significatif",
+   "source": "Test-Achats"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Coûts de l'énergie en Europe",
+   "text": "La chimie de base européenne est très consommatrice d'énergie ; la crise au Moyen-Orient a renchéri l'énergie et le transport.",
+   "status": "Risque modéré",
+   "source": "Test-Achats (juil. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Jubail et Moyen-Orient",
+   "text": "La durée de l'arrêt de l'usine de peroxydes de Sadara reste inconnue.",
+   "status": "Risque modéré",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Notation de crédit",
+   "text": "Le groupe veut rester « investment grade » : une dette trop élevée pourrait l'obliger à arbitrer contre le dividende.",
+   "status": "Risque modéré",
+   "source": "Résultats annuels 2025 (févr. 2026) ; AOF, Test-Achats"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires qui recule",
+   "text": "6,0 Md€ en 2023, 5,1 Md€ en 2024, 4,7 Md€ en 2025 et 4,6 Md€ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des marges en érosion",
+   "text": "Marge opérationnelle de 13,6 % en 2023, 11,6 % en 2024, 9,2 % en 2025 et 8 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bénéfice net quasi nul",
+   "text": "30 M€ en 2025 et 4 M€ sur 12 mois, à cause des coûts de transformation et d'éléments non récurrents.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre qui baisse",
+   "text": "Cash-flow libre aux actionnaires de 361 M€ en 2024 et 350 M€ en 2025, puis 120 à 150 M€ attendus en 2026.",
+   "status": "Fait confirmé",
+   "source": "Test-Achats ; Avertissement sur résultats (19 oct. 2026) ; communiqué Solvay, Option Finance, Test-Achats"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un dividende stable",
+   "text": "2,43 € par action depuis la scission, soit environ 254 M€ par an.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Résultats annuels 2025 (févr. 2026) ; AOF, Test-Achats"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le dividende 2026",
+   "text": "Montant du solde de dividende proposé en février 2027 (1,46 € si le total reste à 2,43 €).",
+   "status": "À creuser",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La coentreprise terres rares",
+   "text": "Valorisation de l'apport à OneIM (environ 80 M€ d'EBITDA annuel) et trésorerie éventuellement encaissée.",
+   "status": "À creuser",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les engagements de retraite",
+   "text": "Montant des provisions pour retraites, non déduites dans la valorisation.",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le recouvrement à Jubail",
+   "text": "Montant et calendrier des compensations prévues par le contrat avec Sadara.",
+   "status": "À creuser",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Deux avertissements en un an",
+   "text": "Prévision 2025 revue à la baisse en été 2025 et prévision 2026 abaissée le 19 octobre 2026.",
+   "status": "Point de vigilance",
+   "source": "Avertissement sur résultats (19 oct. 2026) ; communiqué Solvay, Option Finance, Test-Achats ; Test-Achats (févr. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Taux de distribution supérieur au bénéfice",
+   "text": "Le dividende représente plus de huit fois le bénéfice net 2025.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Levier en hausse",
+   "text": "2,4 fois l'EBITDA fin septembre 2026 : la dette sert en partie à payer le dividende.",
+   "status": "Point de vigilance",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Gain exceptionnel en 2025",
+   "text": "Une vente de quotas de CO₂ d'environ 40 M€ au T3 2025 gonfle la base de comparaison.",
+   "status": "Donnée à relativiser",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Historique boursier court",
+   "text": "Moins de trois ans de cours depuis la scission : les indicateurs techniques sont peu fiables.",
+   "status": "Donnée à relativiser",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Bon marché, mais pour de bonnes raisons",
+   "text": "Au cours de 24,42 €, Solvay vaut environ 2,6 Md€ et 4,4 Md€ avec la dette nette, soit environ 6 fois l'EBITDA attendu pour 2026 et un rendement de près de 10 %. C'est le prix d'un dividende jugé menacé et de résultats qui baissent. Le scénario central de cette analyse donne environ 27 €, proche du cours ; sans reprise, la valeur tombe sous 10 €.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Historique",
+   "text": "Le titre se payait 0,5 à 0,6 fois ses ventes depuis la scission ; il reste dans cette fourchette.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Tessenderlo se paie environ 0,4 fois ses ventes et Syensqo 1,2 fois selon Simply Wall St.",
+   "status": "Donnée partielle",
+   "source": "Simply Wall St"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Objectif médian d'environ 26,5 € selon Eulerpool ; Jefferies vise 20 €.",
+   "status": "Donnée à relativiser",
+   "source": "Eulerpool ; Option Finance"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels 2026 et dividende, fin février 2027 (date approximative)",
+   "text": "Le solde de dividende dira si le total de 2,43 € est maintenu.",
+   "status": "Prochaine échéance",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Redémarrage de Jubail",
+   "text": "Un redémarrage supprimerait environ 15 M€ de perte d'EBITDA par trimestre.",
+   "status": "Prochaine échéance",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Accord avec OneIM",
+   "text": "Une coentreprise dans les terres rares pourrait apporter du cash.",
+   "status": "Prochaine échéance",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Reprise du cycle chimique",
+   "text": "Volumes et prix du carbonate de soude, demande du verre et de la construction.",
+   "status": "Partiellement intégré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une nouvelle baisse de l'EBITDA en 2027 et un levier au-dessus de 3 fois.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Transformation stratégique et économies de coûts dans un contexte difficile.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "2026 : EBITDA sous-jacent de 720 à 740 M€, cash-flow libre de 120 à 150 M€, investissements inférieurs à 300 M€.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Terres rares (La Rochelle), silice pour pneus basse consommation, peroxydes de spécialité.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Environnement économique difficile, arrêt de Jubail, faiblesse du carbonate de soude.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Pas d'engagement explicite sur le dividende 2026 total.",
+   "status": "Non publié",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Prudent ; lecture à partir du communiqué et de résumés de presse.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels fin février 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Solvac, actionnaire de référence",
+   "text": "La holding familiale Solvac est l'actionnaire de référence ; sa part exacte n'a pas été vérifiée dans cette analyse.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Dirigeants",
+   "text": "Philippe Kehren est directeur général ; les transactions déclarées n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Rachats d'actions",
+   "text": "Aucun programme de rachat significatif.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "L'actionnaire familial tient au dividende, ce qui peut retarder une baisse mais pas l'empêcher.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Reprise du cycle et redémarrage de Jubail : dividende maintenu et valeur vers 40 à 50 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Résultats stabilisés en 2027, dividende maintenu de justesse ou légèrement réduit : valeur autour de 27 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Pas de reprise, dividende réduit de moitié : le titre pourrait tomber sous 15 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "EBITDA sous-jacent",
+   "text": "173 M€ au T3 2026 ; prévision annuelle de 720 à 740 M€.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cash-flow libre",
+   "text": "70 M€ sur 9 mois 2026 ; 120 à 150 M€ attendus sur l'année.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Levier",
+   "text": "2,4 fois l'EBITDA fin septembre 2026.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Dividende",
+   "text": "Acompte de 0,97 € en janvier 2027 ; total 2025 de 2,43 €.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Jubail",
+   "text": "Arrêt de l'usine de peroxydes : environ −15 M€ d'EBITDA par trimestre.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "l'EBITDA repasse au-dessus de 850 M€ en 2027 et que le cash-flow libre couvre à nouveau le dividende.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "le dividende est réduit fortement et que le levier dépasse 3 fois l'EBITDA.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un leader dans des produits de base",
+   "text": "Solvay dispose de positions de premier plan dans le carbonate de soude et les peroxydes, mais ces produits se vendent surtout sur le prix. Son procédé synthétique européen est désavantagé face au carbonate naturel ; le savoir-faire dans la silice et les terres rares compense en partie.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées ; Genesis Alkali et WE Soda sont des producteurs de carbonate naturel non cotés.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette et retraites",
+   "text": "La dette nette sous-jacente de 1,8 Md€ inclut les obligations hybrides ; les engagements de retraite ne sont pas déduits, ce qui flatte la valeur.",
+   "status": "Hypothèse",
+   "source": "Résultats du 3e trimestre 2026 (4 nov. 2026) ; communiqué Solvay, BFM Bourse, Option Finance"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Valeur très sensible à la marge",
+   "text": "Un point de marge opérationnelle change la valeur d'environ 5 € par action, soit 20 % du cours.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Résultat",
+   "text": "Environ 9 € (pessimiste), 27 € (central) et 50 € (optimiste) par action, contre 24,42 € de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

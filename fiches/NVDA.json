@@ -1,0 +1,1471 @@
+{
+ "company": {
+  "ticker": "NVDA",
+  "name": "NVIDIA",
+  "initials": "NV",
+  "listing": "Nasdaq : NVDA",
+  "currency": "USD",
+  "symbol": "$",
+  "as_of": "Novembre 2026",
+  "country": "États-Unis",
+  "tag": "Action américaine (hors PEA)",
+  "sector": "Semi-conducteurs et calcul pour l'IA",
+  "price_basis": "Cours en dollars, clôtures mensuelles ajustées des divisions de capital, sans ajustement des dividendes. Les mois d'août à octobre 2026 sont recoupés entre plusieurs sources (écart possible d'environ 0,3 $) ; le dernier point est la clôture du 17 novembre 2026 (155,46 $, stockanalysis.com), juste avant la publication du troisième trimestre ; le titre a gagné plus de 3 % après la clôture. L'historique commence en 2018.",
+  "shares_m": 24150,
+  "net_debt_m": -21100,
+  "verdict": "Positif prudent",
+  "verdict_line": "Résultats et prévisions très au-dessus des attentes, mais une gouvernance ébranlée par le départ de Jensen Huang",
+  "fund_note": "Exercices clos fin janvier : « 2026 » couvre février 2025 à janvier 2026. La ligne « 12 mois » cumule les quatre trimestres clos le 25 octobre 2026 (calcul de cette analyse : exercice 2026 − neuf mois 2025 + neuf mois 2026), avec les multiples au cours du 17 novembre 2026 ; l'EBITDA est estimé (résultat d'exploitation + environ 4 Md$ d'amortissements) et les fonds propres, ratios de liquidité et rentabilités utilisent le bilan de juillet. Le bénéfice net comprend des plus-values sur participations (autres produits de 25,6 Md$ sur neuf mois), qui ne se répéteront pas forcément."
+ },
+ "prices": [
+  {
+   "date": "2018-01-01",
+   "close": 6.14
+  },
+  {
+   "date": "2018-02-01",
+   "close": 6.05
+  },
+  {
+   "date": "2018-03-01",
+   "close": 5.79
+  },
+  {
+   "date": "2018-04-01",
+   "close": 5.62
+  },
+  {
+   "date": "2018-05-01",
+   "close": 6.3
+  },
+  {
+   "date": "2018-06-01",
+   "close": 5.92
+  },
+  {
+   "date": "2018-07-01",
+   "close": 6.12
+  },
+  {
+   "date": "2018-08-01",
+   "close": 7.02
+  },
+  {
+   "date": "2018-09-01",
+   "close": 7.03
+  },
+  {
+   "date": "2018-10-01",
+   "close": 5.27
+  },
+  {
+   "date": "2018-11-01",
+   "close": 4.09
+  },
+  {
+   "date": "2018-12-01",
+   "close": 3.34
+  },
+  {
+   "date": "2019-01-01",
+   "close": 3.59
+  },
+  {
+   "date": "2019-02-01",
+   "close": 3.86
+  },
+  {
+   "date": "2019-03-01",
+   "close": 4.49
+  },
+  {
+   "date": "2019-04-01",
+   "close": 4.53
+  },
+  {
+   "date": "2019-05-01",
+   "close": 3.39
+  },
+  {
+   "date": "2019-06-01",
+   "close": 4.11
+  },
+  {
+   "date": "2019-07-01",
+   "close": 4.22
+  },
+  {
+   "date": "2019-08-01",
+   "close": 4.19
+  },
+  {
+   "date": "2019-09-01",
+   "close": 4.35
+  },
+  {
+   "date": "2019-10-01",
+   "close": 5.03
+  },
+  {
+   "date": "2019-11-01",
+   "close": 5.42
+  },
+  {
+   "date": "2019-12-01",
+   "close": 5.88
+  },
+  {
+   "date": "2020-01-01",
+   "close": 5.91
+  },
+  {
+   "date": "2020-02-01",
+   "close": 6.75
+  },
+  {
+   "date": "2020-03-01",
+   "close": 6.59
+  },
+  {
+   "date": "2020-04-01",
+   "close": 7.31
+  },
+  {
+   "date": "2020-05-01",
+   "close": 8.88
+  },
+  {
+   "date": "2020-06-01",
+   "close": 9.5
+  },
+  {
+   "date": "2020-07-01",
+   "close": 10.61
+  },
+  {
+   "date": "2020-08-01",
+   "close": 13.37
+  },
+  {
+   "date": "2020-09-01",
+   "close": 13.53
+  },
+  {
+   "date": "2020-10-01",
+   "close": 12.53
+  },
+  {
+   "date": "2020-11-01",
+   "close": 13.4
+  },
+  {
+   "date": "2020-12-01",
+   "close": 13.06
+  },
+  {
+   "date": "2021-01-01",
+   "close": 12.99
+  },
+  {
+   "date": "2021-02-01",
+   "close": 13.71
+  },
+  {
+   "date": "2021-03-01",
+   "close": 13.35
+  },
+  {
+   "date": "2021-04-01",
+   "close": 15.01
+  },
+  {
+   "date": "2021-05-01",
+   "close": 16.24
+  },
+  {
+   "date": "2021-06-01",
+   "close": 20.0
+  },
+  {
+   "date": "2021-07-01",
+   "close": 19.5
+  },
+  {
+   "date": "2021-08-01",
+   "close": 22.39
+  },
+  {
+   "date": "2021-09-01",
+   "close": 20.72
+  },
+  {
+   "date": "2021-10-01",
+   "close": 25.57
+  },
+  {
+   "date": "2021-11-01",
+   "close": 32.68
+  },
+  {
+   "date": "2021-12-01",
+   "close": 29.41
+  },
+  {
+   "date": "2022-01-01",
+   "close": 24.49
+  },
+  {
+   "date": "2022-02-01",
+   "close": 24.39
+  },
+  {
+   "date": "2022-03-01",
+   "close": 27.29
+  },
+  {
+   "date": "2022-04-01",
+   "close": 18.55
+  },
+  {
+   "date": "2022-05-01",
+   "close": 18.67
+  },
+  {
+   "date": "2022-06-01",
+   "close": 15.16
+  },
+  {
+   "date": "2022-07-01",
+   "close": 18.16
+  },
+  {
+   "date": "2022-08-01",
+   "close": 15.09
+  },
+  {
+   "date": "2022-09-01",
+   "close": 12.14
+  },
+  {
+   "date": "2022-10-01",
+   "close": 13.5
+  },
+  {
+   "date": "2022-11-01",
+   "close": 16.92
+  },
+  {
+   "date": "2022-12-01",
+   "close": 14.61
+  },
+  {
+   "date": "2023-01-01",
+   "close": 19.54
+  },
+  {
+   "date": "2023-02-01",
+   "close": 23.22
+  },
+  {
+   "date": "2023-03-01",
+   "close": 27.78
+  },
+  {
+   "date": "2023-04-01",
+   "close": 27.75
+  },
+  {
+   "date": "2023-05-01",
+   "close": 37.83
+  },
+  {
+   "date": "2023-06-01",
+   "close": 42.3
+  },
+  {
+   "date": "2023-07-01",
+   "close": 46.73
+  },
+  {
+   "date": "2023-08-01",
+   "close": 49.35
+  },
+  {
+   "date": "2023-09-01",
+   "close": 43.5
+  },
+  {
+   "date": "2023-10-01",
+   "close": 40.78
+  },
+  {
+   "date": "2023-11-01",
+   "close": 46.77
+  },
+  {
+   "date": "2023-12-01",
+   "close": 49.52
+  },
+  {
+   "date": "2024-01-01",
+   "close": 61.53
+  },
+  {
+   "date": "2024-02-01",
+   "close": 79.11
+  },
+  {
+   "date": "2024-03-01",
+   "close": 90.36
+  },
+  {
+   "date": "2024-04-01",
+   "close": 86.4
+  },
+  {
+   "date": "2024-05-01",
+   "close": 109.63
+  },
+  {
+   "date": "2024-06-01",
+   "close": 123.54
+  },
+  {
+   "date": "2024-07-01",
+   "close": 117.02
+  },
+  {
+   "date": "2024-08-01",
+   "close": 119.37
+  },
+  {
+   "date": "2024-09-01",
+   "close": 121.44
+  },
+  {
+   "date": "2024-10-01",
+   "close": 132.76
+  },
+  {
+   "date": "2024-11-01",
+   "close": 138.25
+  },
+  {
+   "date": "2024-12-01",
+   "close": 134.29
+  },
+  {
+   "date": "2025-01-01",
+   "close": 120.07
+  },
+  {
+   "date": "2025-02-01",
+   "close": 124.92
+  },
+  {
+   "date": "2025-03-01",
+   "close": 108.38
+  },
+  {
+   "date": "2025-04-01",
+   "close": 108.92
+  },
+  {
+   "date": "2025-05-01",
+   "close": 135.13
+  },
+  {
+   "date": "2025-06-01",
+   "close": 157.99
+  },
+  {
+   "date": "2025-07-01",
+   "close": 177.87
+  },
+  {
+   "date": "2025-08-01",
+   "close": 174.18
+  },
+  {
+   "date": "2025-09-01",
+   "close": 186.58
+  },
+  {
+   "date": "2025-10-01",
+   "close": 202.49
+  },
+  {
+   "date": "2025-11-01",
+   "close": 177.0
+  },
+  {
+   "date": "2025-12-01",
+   "close": 186.5
+  },
+  {
+   "date": "2026-01-01",
+   "close": 191.13
+  },
+  {
+   "date": "2026-02-01",
+   "close": 177.19
+  },
+  {
+   "date": "2026-03-01",
+   "close": 174.4
+  },
+  {
+   "date": "2026-04-01",
+   "close": 199.57
+  },
+  {
+   "date": "2026-05-01",
+   "close": 211.14
+  },
+  {
+   "date": "2026-06-01",
+   "close": 200.09
+  },
+  {
+   "date": "2026-07-01",
+   "close": 200.75
+  },
+  {
+   "date": "2026-08-01",
+   "close": 220.75
+  },
+  {
+   "date": "2026-09-01",
+   "close": 230.0
+  },
+  {
+   "date": "2026-10-01",
+   "close": 204.64
+  },
+  {
+   "date": "2026-11-01",
+   "close": 155.46
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2022",
+   "period_end": "2022-01-30",
+   "revenue": 26914,
+   "gross_profit": 17475,
+   "operating_income": 10041,
+   "net_income": 9752,
+   "eps": 0.39,
+   "fcf": 8132,
+   "ocf": 9108,
+   "dividends_paid": 399,
+   "buybacks": 0,
+   "cash": 21208,
+   "lt_debt": 10946,
+   "equity": 26612,
+   "gross_margin": 64.93,
+   "op_margin": 37.31,
+   "net_margin": 36.23,
+   "fcf_margin": 30.21,
+   "pe": 57.23,
+   "ps": 20.74,
+   "ev_ebitda": 48.93,
+   "fcf_yield": 1.46,
+   "div_yield": 0.07,
+   "debt_equity": 0.44,
+   "debt_ebitda": 1.05,
+   "current_ratio": 6.65,
+   "quick_ratio": 5.96,
+   "roe": 44.83,
+   "roic": 57.15,
+   "payout": 4.09,
+   "buyback_yield": 0.0
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-01-29",
+   "revenue": 26974,
+   "gross_profit": 15356,
+   "operating_income": 4224,
+   "net_income": 4368,
+   "eps": 0.17,
+   "fcf": 3808,
+   "ocf": 5641,
+   "dividends_paid": 398,
+   "buybacks": 10039,
+   "cash": 13296,
+   "lt_debt": 9703,
+   "equity": 22101,
+   "gross_margin": 56.93,
+   "op_margin": 15.66,
+   "net_margin": 16.19,
+   "fcf_margin": 14.12,
+   "pe": 108.87,
+   "ps": 17.63,
+   "ev_ebitda": 66.6,
+   "fcf_yield": 0.8,
+   "div_yield": 0.08,
+   "debt_equity": 0.54,
+   "debt_ebitda": 1.69,
+   "current_ratio": 3.52,
+   "quick_ratio": 2.61,
+   "roe": 17.93,
+   "roic": 17.23,
+   "payout": 9.11,
+   "buyback_yield": 2.11
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-01-28",
+   "revenue": 60922,
+   "gross_profit": 44301,
+   "operating_income": 32972,
+   "net_income": 29760,
+   "eps": 1.19,
+   "fcf": 27021,
+   "ocf": 28090,
+   "dividends_paid": 395,
+   "buybacks": 9533,
+   "cash": 25984,
+   "lt_debt": 8459,
+   "equity": 42978,
+   "gross_margin": 72.72,
+   "op_margin": 54.12,
+   "net_margin": 48.85,
+   "fcf_margin": 44.35,
+   "pe": 51.14,
+   "ps": 24.98,
+   "ev_ebitda": 43.71,
+   "fcf_yield": 1.78,
+   "div_yield": 0.03,
+   "debt_equity": 0.26,
+   "debt_ebitda": 0.32,
+   "current_ratio": 4.17,
+   "quick_ratio": 3.38,
+   "roe": 91.46,
+   "roic": 103.44,
+   "payout": 1.33,
+   "buyback_yield": 0.63
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-01-26",
+   "revenue": 130497,
+   "gross_profit": 97858,
+   "operating_income": 81453,
+   "net_income": 72880,
+   "eps": 2.94,
+   "fcf": 60853,
+   "ocf": 64089,
+   "dividends_paid": 834,
+   "buybacks": 33706,
+   "cash": 43210,
+   "lt_debt": 8463,
+   "equity": 79327,
+   "gross_margin": 74.99,
+   "op_margin": 62.42,
+   "net_margin": 55.85,
+   "fcf_margin": 46.63,
+   "pe": 47.92,
+   "ps": 26.77,
+   "ev_ebitda": 41.52,
+   "fcf_yield": 1.74,
+   "div_yield": 0.02,
+   "debt_equity": 0.13,
+   "debt_ebitda": 0.12,
+   "current_ratio": 4.44,
+   "quick_ratio": 3.67,
+   "roe": 119.18,
+   "roic": 153.26,
+   "payout": 1.14,
+   "buyback_yield": 0.97
+  },
+  {
+   "period": "2026",
+   "period_end": "2026-01-25",
+   "revenue": 215938,
+   "gross_profit": 153463,
+   "operating_income": 130387,
+   "net_income": 120067,
+   "eps": 4.9,
+   "fcf": 96676,
+   "ocf": 102718,
+   "dividends_paid": 976,
+   "buybacks": 40100,
+   "cash": 62556,
+   "lt_debt": 7469,
+   "equity": 157293,
+   "gross_margin": 71.07,
+   "op_margin": 60.38,
+   "net_margin": 55.6,
+   "fcf_margin": 44.77,
+   "pe": 37.98,
+   "ps": 21.12,
+   "ev_ebitda": 33.84,
+   "fcf_yield": 2.12,
+   "div_yield": 0.02,
+   "debt_equity": 0.07,
+   "debt_ebitda": 0.09,
+   "current_ratio": 3.91,
+   "quick_ratio": 3.14,
+   "roe": 101.49,
+   "roic": 104.26,
+   "payout": 0.81,
+   "buyback_yield": 0.88
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-10-25",
+   "revenue": 361732,
+   "gross_profit": 271100,
+   "operating_income": 239087,
+   "net_income": 226267,
+   "eps": 9.31,
+   "fcf": 148676,
+   "ocf": 158918,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 53500,
+   "lt_debt": 32400,
+   "equity": 228984,
+   "gross_margin": 74.94,
+   "op_margin": 66.1,
+   "net_margin": 62.55,
+   "fcf_margin": 41.1,
+   "pe": 16.7,
+   "ps": 10.38,
+   "ev_ebitda": 15.36,
+   "fcf_yield": 3.96,
+   "div_yield": 0.64,
+   "debt_equity": 0.14,
+   "debt_ebitda": 0.13,
+   "current_ratio": 4.59,
+   "quick_ratio": 2.92,
+   "roe": 117.15,
+   "roic": 96.61,
+   "payout": "",
+   "buyback_yield": ""
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires",
+   "unit": "M$",
+   "q_label": "T3 FY27",
+   "q": 115840,
+   "prev_label": "T2 FY27",
+   "prev": 96150,
+   "yoy_label": "T3 FY26",
+   "yoy": 57006,
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires du centre de données",
+   "unit": "M$",
+   "q_label": "T3 FY27",
+   "q": 107600,
+   "prev_label": "T2 FY27",
+   "prev": 88900,
+   "yoy_label": "T3 FY26",
+   "yoy": 51200,
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires « edge » (PC, jeu, automobile, robotique)",
+   "unit": "M$",
+   "q_label": "T3 FY27",
+   "q": 8200,
+   "prev_label": "T2 FY27",
+   "prev": 7200,
+   "yoy_label": "T3 FY26",
+   "yoy": 5800,
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge brute (comptable)",
+   "unit": "%",
+   "q_label": "T3 FY27",
+   "q": 74.8,
+   "prev_label": "T2 FY27",
+   "prev": 75.0,
+   "yoy_label": "T3 FY26",
+   "yoy": 73.4,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat d'exploitation (comptable)",
+   "unit": "M$",
+   "q_label": "T3 FY27",
+   "q": 77500,
+   "prev_label": "T2 FY27",
+   "prev": 63700,
+   "yoy_label": "T3 FY26",
+   "yoy": 36000,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net (comptable)",
+   "unit": "M$",
+   "q_label": "T3 FY27",
+   "q": 65300,
+   "prev_label": "T2 FY27",
+   "prev": 59700,
+   "yoy_label": "T3 FY26",
+   "yoy": 31900,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action dilué (ajusté)",
+   "unit": "$",
+   "q_label": "T3 FY27",
+   "q": 2.68,
+   "prev_label": "Consensus",
+   "prev": 2.48,
+   "yoy_label": "T3 FY26",
+   "yoy": 1.27,
+   "good_when": "up"
+  },
+  {
+   "metric": "Cash-flow libre",
+   "unit": "M$",
+   "q_label": "T3 FY27",
+   "q": 43800,
+   "prev_label": "T2 FY27",
+   "prev": 21300,
+   "yoy_label": "T3 FY26",
+   "yoy": 22100,
+   "good_when": "up"
+  },
+  {
+   "metric": "Retour aux actionnaires (rachats et dividendes)",
+   "unit": "M$",
+   "q_label": "T3 FY27",
+   "q": 28100,
+   "prev_label": "T2 FY27",
+   "prev": 26000,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Créances clients",
+   "unit": "M$",
+   "q_label": "25 oct. 2026",
+   "q": 81000,
+   "prev_label": "25 janv. 2026",
+   "prev": 38500,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Stocks",
+   "unit": "M$",
+   "q_label": "25 oct. 2026",
+   "q": 39700,
+   "prev_label": "25 janv. 2026",
+   "prev": 21400,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Dette à long terme",
+   "unit": "M$",
+   "q_label": "25 oct. 2026",
+   "q": 32400,
+   "prev_label": "25 janv. 2026",
+   "prev": 7500,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Objectif de chiffre d'affaires du T4 FY27 (avec une semaine de plus)",
+   "unit": "M$",
+   "q_label": "Objectif (± 3 %)",
+   "q": 130000,
+   "prev_label": "Consensus LSEG",
+   "prev": 125100,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Objectif de marge brute du T4 FY27 (milieu)",
+   "unit": "%",
+   "q_label": "Objectif",
+   "q": 71.5,
+   "prev_label": "T3 FY27",
+   "prev": 74.8,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "NVIDIA",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-17",
+   "pe": 16.7,
+   "fwd_pe": 12.84,
+   "ps": 10.38,
+   "ev_sales": 10.32,
+   "ev_ebitda": 15.36,
+   "p_fcf": 25.25,
+   "fcf_yield": 3.96,
+   "div_yield": 0.64,
+   "source": "calcul de cette analyse (cours du 17 nov. 2026, comptes des 12 mois clos le 25 oct. 2026) ; PER prévisionnel : stockanalysis.com (17 nov. 2026)"
+  },
+  {
+   "company": "AMD",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-09",
+   "pe": 96,
+   "fwd_pe": 42,
+   "ps": 14.6,
+   "ev_sales": "",
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "Trefis (9 nov. et 5 nov. 2026) ; TIKR (PER prévisionnel du 2 nov. 2026)"
+  },
+  {
+   "company": "Broadcom",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-06",
+   "pe": 41.55,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": "",
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "Fox Business (6 nov. 2026)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 361732,
+   "rev_growth": 5.0,
+   "op_margin": 48.0,
+   "tax_rate": 17.0,
+   "da_pct": 1.2,
+   "capex_pct": 2.4,
+   "nwc_pct": 20.0,
+   "other_pct": 0.0,
+   "wacc": 10.5,
+   "terminal_g": 2.0,
+   "rationale": "Les dépenses d'infrastructure d'IA se tassent après 2027, la concurrence des puces maison et d'AMD pèse sur les prix : croissance moyenne de 5 % par an à partir des 12 derniers mois (362 Md$) et marge d'exploitation de 48 %, sous le point bas de 2025 (62 %)."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 361732,
+   "rev_growth": 20.0,
+   "op_margin": 58.0,
+   "tax_rate": 17.0,
+   "da_pct": 1.2,
+   "capex_pct": 2.4,
+   "nwc_pct": 15.0,
+   "other_pct": 0.0,
+   "wacc": 9.5,
+   "terminal_g": 3.0,
+   "rationale": "La demande reste forte jusqu'en 2028 puis ralentit : croissance moyenne de 20 % par an, et marge de 58 % après le tassement de la marge brute (71-72 % au quatrième trimestre) ; l'objectif de la direction (environ +75 % en 2027/28) est beaucoup plus rapide au début, puis plus lent."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 361732,
+   "rev_growth": 30.0,
+   "op_margin": 62.0,
+   "tax_rate": 17.0,
+   "da_pct": 1.2,
+   "capex_pct": 2.4,
+   "nwc_pct": 12.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 3.5,
+   "rationale": "Le calcul accéléré s'étend au-delà des géants du cloud (États souverains, entreprises, CPU, robotique) : croissance moyenne de 30 % par an et marge proche de celle des 12 derniers mois (66 %)."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 4,
+   "peer1": "AMD",
+   "peer1_score": 3,
+   "peer2": "Broadcom",
+   "peer2_score": 3,
+   "comment": "Référence reconnue du calcul accéléré chez les développeurs et les directions techniques ; image moins forte hors du monde de l'IA et du jeu vidéo."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 5,
+   "peer1": "AMD",
+   "peer1_score": 2,
+   "peer2": "Broadcom",
+   "peer2_score": 4,
+   "comment": "CUDA, les bibliothèques et deux décennies d'outils pour développeurs rendent le changement de plateforme long et coûteux ; chez AMD le portage reste un frein, chez Broadcom les clients sont liés par des puces sur mesure."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 4,
+   "peer1": "AMD",
+   "peer1_score": 2,
+   "peer2": "Broadcom",
+   "peer2_score": 2,
+   "comment": "Plus de développeurs, de modèles et de logiciels sur la plateforme attirent plus de clients ; l'effet est réel mais pas absolu, car les grands clients développent leurs propres puces."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 5,
+   "peer1": "AMD",
+   "peer1_score": 3,
+   "peer2": "Broadcom",
+   "peer2_score": 4,
+   "comment": "Marge brute de 75 % au dernier trimestre : le prix est fixé par la rareté et la valeur d'usage, pas par le coût. Elle devrait toutefois redescendre vers 71-72 % au quatrième trimestre selon la direction."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 4,
+   "peer1": "AMD",
+   "peer1_score": 3,
+   "peer2": "Broadcom",
+   "peer2_score": 4,
+   "comment": "Présent chez tous les grands nuages et dans les centres de calcul spécialisés ; accords de plusieurs millions de processeurs graphiques annoncés avec AWS."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 5,
+   "peer1": "AMD",
+   "peer1_score": 3,
+   "peer2": "Broadcom",
+   "peer2_score": 5,
+   "comment": "Architecture, interconnexion, logiciels et mises à jour annuelles de la gamme ; Broadcom est son rival le plus sérieux sur les puces sur mesure et le réseau."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 3,
+   "peer1": "AMD",
+   "peer1_score": 3,
+   "peer2": "Broadcom",
+   "peer2_score": 4,
+   "comment": "Sans usine propre, NVIDIA dépend de TSMC et de fournisseurs de mémoire : l'échelle lui donne un accès prioritaire, mais la hausse du prix de la mémoire pèse sur la marge."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Des résultats hors normes, un titre au plus bas de l'année à cause de la gouvernance",
+   "text": "NVIDIA a publié le 17 novembre un troisième trimestre très au-dessus des attentes : 115,8 Md$ de chiffre d'affaires (+103 % sur un an), 2,68 $ de bénéfice ajusté par action contre 2,48 $ attendus, et un objectif de 130 Md$ pour le quatrième trimestre contre 125 Md$ attendus. Le cash-flow libre a doublé en un trimestre (43,8 Md$). Le titre a pourtant perdu environ 36 % depuis son record d'octobre : élections de mi-mandat, crainte d'un plafonnement des dépenses d'IA, puis démission soudaine de Jensen Huang le 11 novembre, sur fond d'enquête interne. À 155 $, NVIDIA vaut environ 17 fois ses bénéfices des 12 derniers mois et 13 fois les bénéfices attendus. La question n'est plus seulement la durée du cycle de l'IA, mais aussi la capacité du groupe à fonctionner sans son fondateur.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un trimestre nettement au-dessus des attentes",
+   "text": "115,8 Md$ de chiffre d'affaires (+20 % sur un trimestre, +103 % sur un an) contre 108 Md$ visés ; centre de données à 107,6 Md$ (+110 %) ; marge brute de 74,8 %.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des prévisions relevées",
+   "text": "130 Md$ visés au quatrième trimestre (± 3 %, avec une semaine de plus), sans aucune vente de puces de calcul en Chine, contre 125,1 Md$ attendus ; la croissance visée pour l'exercice 2027/28 est relevée à environ 75 %.",
+   "status": "Annonce de la direction",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K) ; CNBC, Kiplinger et MarketBeat (17 nov. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Le cash rattrape le résultat",
+   "text": "Cash-flow libre de 43,8 Md$ au troisième trimestre contre 21,3 Md$ au deuxième, soit 113,7 Md$ sur neuf mois ; c'était le principal point de vigilance de la publication précédente.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un retour aux actionnaires massif",
+   "text": "28,1 Md$ rendus au troisième trimestre (22,1 Md$ de rachats, 6,0 Md$ de dividendes) ; autorisation de rachat portée à environ 227 Md$ après une hausse de 150 Md$ en septembre.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation au plus bas depuis des années",
+   "text": "Environ 17 fois le bénéfice comptable des 12 derniers mois et 12,8 fois les bénéfices attendus selon stockanalysis.com, avec 4,0 % de rendement de cash-flow libre.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (17 nov. 2026) ; calcul de cette analyse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Le départ brutal du fondateur",
+   "text": "Jensen Huang a démissionné le 11 novembre de ses fonctions de directeur général et d'administrateur, avec effet immédiat ; la directrice financière Colette Kress assure l'intérim et le conseil cherche un successeur. Une commission indépendante du conseil mène une enquête dont l'issue n'est pas connue.",
+   "status": "Fait confirmé",
+   "source": "Annonce de la transition à la direction générale (12 nov. 2026, formulaire 8-K) ; presse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une marge brute qui baisse au quatrième trimestre",
+   "text": "Elle est annoncée entre 71 et 72 %, contre 74,8 % au troisième trimestre, à cause notamment des achats de mémoire sur plusieurs années.",
+   "status": "Annonce de la direction",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K) ; CNBC, Kiplinger et MarketBeat (17 nov. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des créances et des stocks toujours en forte hausse",
+   "text": "Créances de 81,0 Md$ et stocks de 39,7 Md$ au 25 octobre, contre 38,5 et 21,4 Md$ en janvier : ils ont doublé en neuf mois.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un bénéfice comptable gonflé par les participations",
+   "text": "Les autres produits atteignent 25,6 Md$ sur neuf mois (5,0 Md$ un an plus tôt) ; au troisième trimestre, le résultat net comptable (65,3 Md$) dépasse de peu le résultat ajusté (64,9 Md$).",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une dette multipliée par quatre",
+   "text": "Dette à long terme de 32,4 Md$ au 25 octobre contre 7,5 Md$ en janvier, et des engagements de location de centres de données et de services cloud portés à 102 Md$.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K) ; CNBC, Kiplinger et MarketBeat (17 nov. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Gouvernance et succession",
+   "text": "Pas de successeur désigné, une enquête interne en cours et un fondateur qui détient encore environ 3,6 % du capital ; un nouveau dirigeant pourrait changer la stratégie ou la politique d'investissement.",
+   "status": "Risque significatif",
+   "source": "Annonce de la transition à la direction générale (12 nov. 2026, formulaire 8-K) ; presse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Concentration sur quelques clients",
+   "text": "Les achats de quelques géants du cloud et laboratoires d'IA conditionnent la croissance ; NVIDIA finance aussi une partie de ses clients (participations, engagements de location).",
+   "status": "Risque significatif",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Politique et réglementation",
+   "text": "Après la victoire des démocrates aux élections de mi-mandat, la presse évoque un encadrement plus strict des centres de données ; aucune vente de puces de calcul en Chine n'est prévue.",
+   "status": "Risque significatif",
+   "source": "getquin (nov. 2026) ; Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Concurrence et puces sur mesure",
+   "text": "Les géants du cloud développent leurs propres puces et AMD gagne des parts ; une baisse de prix pèserait sur la marge brute.",
+   "status": "Risque significatif",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Bilan en transformation",
+   "text": "Créances, stocks, dette et engagements hors bilan augmentent plus vite que le chiffre d'affaires.",
+   "status": "Risque modéré",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires multiplié par plus de treize en quatre ans",
+   "text": "26,9 Md$ pour l'exercice clos en janvier 2022 ; 361,7 Md$ sur les 12 mois clos le 25 octobre 2026.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K) ; calcul de cette analyse"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge d'exploitation de 66 %",
+   "text": "15,7 % en 2023, 62 % en 2025, 60 % en 2026 et environ 66 % sur les 12 derniers mois.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K) ; calcul de cette analyse"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre de 149 Md$ sur 12 mois",
+   "text": "Environ 41 % du chiffre d'affaires ; le ratio s'était dégradé au deuxième trimestre avant de remonter au troisième.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K) ; calcul de cette analyse"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des acquisitions dans le logiciel",
+   "text": "Accord pour racheter Hugging Face, la plateforme de modèles d'IA ouverts ; le prix n'est pas précisé dans le communiqué.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "L'enquête du conseil",
+   "text": "Son périmètre exact, son calendrier et ses conséquences possibles (sanctions, relations commerciales en Asie) ne sont pas connus.",
+   "status": "À creuser",
+   "source": "Annonce de la transition à la direction générale (12 nov. 2026, formulaire 8-K) ; presse"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La qualité des créances",
+   "text": "81 Md$ de créances : quels clients, quels délais de paiement, quelle part est liée à des accords de financement avec NVIDIA ?",
+   "status": "À creuser",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les 44,2 Md$ de participations en actions",
+   "text": "Quelles sociétés, avec quels contrats d'achat en retour, et combien de plus-values latentes sont déjà dans le bénéfice ?",
+   "status": "À creuser",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les achats de mémoire pluriannuels",
+   "text": "Ils expliquent l'essentiel de la hausse prévue au quatrième trimestre et la baisse de marge : quel engagement total, et sur quelle durée ?",
+   "status": "À creuser",
+   "source": "CNBC, Kiplinger et MarketBeat (17 nov. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Départ du dirigeant fondateur sur fond d'enquête",
+   "text": "Démission avec effet immédiat, sans raison donnée dans le communiqué, alors que le conseil avait lancé une enquête indépendante le 8 novembre.",
+   "status": "Fait confirmé",
+   "source": "Annonce de la transition à la direction générale (12 nov. 2026, formulaire 8-K) ; presse"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Créances qui doublent en neuf mois",
+   "text": "De 38,5 à 81,0 Md$ : le chiffre d'affaires est comptabilisé bien avant d'être encaissé.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Plus-values dans le résultat",
+   "text": "25,6 Md$ d'autres produits sur neuf mois, dont des gains sur participations.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dette et engagements en forte hausse",
+   "text": "Dette à long terme passée de 7,5 à 32,4 Md$ et 102 Md$ d'engagements de location et de services cloud, alors que 28,1 Md$ ont été rendus aux actionnaires au trimestre.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K) ; CNBC, Kiplinger et MarketBeat (17 nov. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Ventes d'initiés importantes",
+   "text": "L'administrateur Mark Stevens a vendu environ 129 M$ d'actions début septembre puis 300 M$ le 18 septembre, hors plan prédéfini ; aucun achat d'initié relevé.",
+   "status": "Fait confirmé",
+   "source": "MarketBeat (2 sept. 2026) ; StockTwits (sept. 2026) ; Massive (formulaires 4)"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Peu chère sur les bénéfices, si le cycle et la gouvernance tiennent",
+   "text": "À 155 $, NVIDIA vaut environ 3 750 Md$, 17 fois le bénéfice comptable des 12 derniers mois (18,5 fois le bénéfice ajusté), 15 fois l'EBITDA et 12,8 fois les bénéfices attendus, avec 4,0 % de rendement de cash-flow libre. Le modèle donne environ 78 $, 212 $ et 386 $ par action : le cours est sous le scénario central, ce qui reflète la décote liée à la gouvernance et au doute sur la durée du cycle.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; stockanalysis.com (17 nov. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "AMD affichait un PER de 96 sur 12 mois et d'environ 42 sur l'année à venir, Broadcom un PER de 41,6 début novembre : NVIDIA est nettement la moins chère des trois sur les bénéfices.",
+   "status": "Donnée partielle",
+   "source": "Trefis, TIKR, Fox Business (début nov. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Réaction du marché",
+   "text": "Le titre a gagné plus de 3 % après la clôture du 17 novembre ; ce mouvement n'est pas intégré dans le cours retenu (155,46 $).",
+   "status": "Fait confirmé",
+   "source": "CNBC, Kiplinger et MarketBeat (17 nov. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Nomination d'un directeur général permanent",
+   "text": "Candidats internes et externes ; un nom reconnu réduirait l'incertitude, une longue vacance la prolongerait.",
+   "status": "Prochaine échéance",
+   "source": "Annonce de la transition à la direction générale (12 nov. 2026, formulaire 8-K) ; presse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Conclusions de l'enquête du conseil",
+   "text": "Leur contenu pourrait peser sur l'image du groupe et ses relations commerciales.",
+   "status": "Non intégré",
+   "source": "Annonce de la transition à la direction générale (12 nov. 2026, formulaire 8-K) ; presse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels, vers fin février 2027",
+   "text": "Chiffre d'affaires du quatrième trimestre (130 Md$ visés), marge brute (71-72 % visés) et premières indications sur 2027/28.",
+   "status": "Prochaine échéance",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Montée en puissance de Vera Rubin",
+   "text": "La plateforme est livrée et tourne chez les grands clients du cloud ; son rythme conditionne la croissance de 2027/28.",
+   "status": "Partiellement intégré",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario de croissance",
+   "text": "Un quatrième trimestre sous l'objectif, une marge brute sous 70 %, une dépréciation de stocks ou de participations, ou des conclusions d'enquête lourdes.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Un départ « explosif » de Vera Rubin, une feuille de route tenue et des ambitions intactes, selon la directrice générale par intérim.",
+   "status": "",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "130 Md$ au quatrième trimestre (± 3 %), marge brute de 71 à 72 %, frais d'exploitation d'environ 11 Md$, impôt de 16 à 18 % ; croissance d'environ 75 % visée pour l'exercice 2027/28.",
+   "status": "",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K) ; CNBC, Kiplinger et MarketBeat (17 nov. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Vera Rubin, processeurs Vera, accords élargis avec Anthropic et Meta, rachat de Hugging Face, capacité de production accrue chez plusieurs partenaires.",
+   "status": "",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Transition à la direction générale, coût de la mémoire, absence de ventes de calcul en Chine.",
+   "status": "",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K) ; CNBC, Kiplinger et MarketBeat (17 nov. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Le communiqué ne détaille plus les ventes par marché (jeu, visualisation, automobile) ; il ne donne pas la raison du départ de Jensen Huang.",
+   "status": "Non publié",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant sur l'activité, prudent sur la gouvernance ; lecture à partir du communiqué et de résumés de presse, pas de la transcription intégrale.",
+   "status": "",
+   "source": "CNBC, Kiplinger et MarketBeat (17 nov. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Nomination du directeur général, conclusions de l'enquête, résultats annuels vers fin février 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Départ du fondateur",
+   "text": "Jensen Huang quitte la direction et le conseil ; il détient encore environ 3,6 % du capital, et d'éventuelles ventes de sa part pèseraient sur le titre.",
+   "status": "Fait confirmé",
+   "source": "Annonce de la transition à la direction générale (12 nov. 2026, formulaire 8-K) ; presse"
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Ventes importantes d'un administrateur",
+   "text": "Mark Stevens a vendu environ 1,5 Md$ d'actions sur 12 mois, dont 300 M$ le 18 septembre hors plan prédéfini.",
+   "status": "Fait confirmé",
+   "source": "MarketBeat (2 sept. 2026) ; StockTwits (sept. 2026) ; Massive (formulaires 4)"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Ventes de la direction dans des plans prédéfinis",
+   "text": "Colette Kress et plusieurs administrateurs vendent dans le cadre de plans « 10b5-1 » : ces ventes sont programmées.",
+   "status": "Routine",
+   "source": "MarketBeat (2 sept. 2026) ; StockTwits (sept. 2026) ; Massive (formulaires 4)"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "Les mouvements des investisseurs institutionnels après le départ de Jensen Huang n'ont pas été vérifiés.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Un successeur crédible est nommé vite, l'enquête est close sans conséquence et la croissance d'environ 75 % est tenue en 2027/28.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance rapide jusqu'en 2028 puis ralentissement, marge d'exploitation d'environ 58 % et rachats d'actions soutenus.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Tassement des investissements des clients après 2027, pression sur les prix, marge brute sous 70 % et une succession difficile.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Chiffre d'affaires du quatrième trimestre",
+   "text": "130 Md$ visés (± 3 %).",
+   "status": "",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Marge brute",
+   "text": "71 à 72 % visés au quatrième trimestre, après 74,8 %.",
+   "status": "",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Créances et stocks",
+   "text": "81,0 Md$ et 39,7 Md$ au 25 octobre.",
+   "status": "",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cash-flow libre",
+   "text": "43,8 Md$ au troisième trimestre ; doit rester proche du résultat d'exploitation.",
+   "status": "",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Direction générale",
+   "text": "Nomination d'un successeur et conclusions de l'enquête.",
+   "status": "",
+   "source": "Annonce de la transition à la direction générale (12 nov. 2026, formulaire 8-K) ; presse"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "un successeur reconnu est nommé rapidement, l'enquête se clôt sans suite et l'objectif du quatrième trimestre est dépassé : le PER prévisionnel d'environ 13 paraîtrait alors très bas.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "l'enquête révèle des problèmes commerciaux, la marge brute tombe sous 70 %, des stocks ou des participations doivent être dépréciés ou un grand client réduit ses commandes.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage large, qui ne reposait pas sur un seul homme",
+   "text": "CUDA, les bibliothèques et l'écosystème de développeurs créent des coûts de changement élevés, et la marge brute de 75 % montre un vrai pouvoir de prix. Le départ du fondateur ne change pas cet avantage à court terme, mais il retire la personne qui a orienté chaque choix stratégique depuis 1993.",
+   "status": "Opinion de l'analyse",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K) ; Annonce de la transition à la direction générale (12 nov. 2026, formulaire 8-K) ; presse"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Trésorerie nette retenue",
+   "text": "Environ 21,1 Md$ au 25 octobre 2026 (29,1 Md$ de trésorerie et 24,4 Md$ de titres de créance, moins 32,4 Md$ de dette à long terme) ; les 44,2 Md$ de participations en actions ne sont pas ajoutés.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Point de départ",
+   "text": "Le modèle part des 12 derniers mois (362 Md$) et applique un taux de croissance unique sur cinq ans, alors que la direction vise environ +75 % en 2027/28 puis un ralentissement.",
+   "status": "Limite",
+   "source": "Communiqué du T3 exercice 2027 (17 nov. 2026, formulaire 8-K)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Une dispersion très large",
+   "text": "La valeur par action va d'environ 78 $ à 386 $ selon les scénarios : ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

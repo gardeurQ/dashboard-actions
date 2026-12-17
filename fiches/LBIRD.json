@@ -1,0 +1,1042 @@
+{
+ "company": {
+  "ticker": "LBIRD",
+  "name": "Lumibird",
+  "initials": "LU",
+  "listing": "Euronext Paris : LBIRD",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "France",
+  "tag": "Éligible PEA et PEA-PME",
+  "sector": "Lasers (défense, spatial, lidar) et médical",
+  "price_basis": "Historique très incomplet : aucune série mensuelle n'était accessible. La courbe relie les cours de fin d'année 2019-2023 (MarketScreener) et une quinzaine de cours datés relevés dans la presse et sur des pages de cotation ; aucun point n'a été trouvé entre mai 2024 et avril 2025 ni entre avril et décembre 2025. Le dernier point est la clôture du 13 novembre 2026 (24,75 €, ABC Bourse). La tendance générale reste lisible, mais le RSI, le MACD et le score de fenêtre d'entrée ne sont pas fiables pour cette valeur.",
+  "shares_m": 22.07,
+  "net_debt_m": -215,
+  "verdict": "Positif prudent",
+  "verdict_line": "Bientôt un pur acteur des lasers de défense et du spatial, avec une trésorerie nette après la vente du médical",
+  "fund_note": "Exercices civils. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec les multiples recalculés au cours de 24,75 €. Les comptes incluent encore la division Médical, en cours de cession à IPG Photonics. Les multiples de valeur d'entreprise des années passées ne sont pas calculés faute de dette nette historique ; les multiples des 12 derniers mois utilisent une dette nette d'environ 85 M€, implicite dans la valeur d'entreprise de stockanalysis.com avant la cession ; la valorisation par les flux retient au contraire une trésorerie nette pro forma d'environ 215 M€ après la cession (estimation de cette analyse). Le premier dividende (0,37 €) a été versé en mai 2026."
+ },
+ "prices": [
+  {
+   "date": "2019-12-01",
+   "close": 15.2
+  },
+  {
+   "date": "2020-05-01",
+   "close": 11.4
+  },
+  {
+   "date": "2020-12-01",
+   "close": 14.04
+  },
+  {
+   "date": "2021-12-01",
+   "close": 24.05
+  },
+  {
+   "date": "2022-12-01",
+   "close": 16.56
+  },
+  {
+   "date": "2023-12-01",
+   "close": 12.18
+  },
+  {
+   "date": "2024-04-01",
+   "close": 13.35
+  },
+  {
+   "date": "2024-05-01",
+   "close": 12.8
+  },
+  {
+   "date": "2025-04-01",
+   "close": 9.66
+  },
+  {
+   "date": "2025-12-01",
+   "close": 21.2
+  },
+  {
+   "date": "2026-01-01",
+   "close": 23.6
+  },
+  {
+   "date": "2026-04-01",
+   "close": 21.35
+  },
+  {
+   "date": "2026-06-01",
+   "close": 24.75
+  },
+  {
+   "date": "2026-07-01",
+   "close": 27.25
+  },
+  {
+   "date": "2026-08-01",
+   "close": 26.35
+  },
+  {
+   "date": "2026-09-01",
+   "close": 25.2
+  },
+  {
+   "date": "2026-10-01",
+   "close": 24.05
+  },
+  {
+   "date": "2026-11-01",
+   "close": 24.75
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 166.39,
+   "gross_profit": 105.98,
+   "operating_income": 19.76,
+   "net_income": 13.86,
+   "eps": 0.62,
+   "fcf": 6.47,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 63.7,
+   "op_margin": 11.88,
+   "net_margin": 8.33,
+   "fcf_margin": 3.89,
+   "pe": 38.79,
+   "ps": 3.19,
+   "ev_ebitda": "",
+   "fcf_yield": 1.22,
+   "div_yield": 0,
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": "",
+   "roic": "",
+   "payout": "",
+   "buyback_yield": ""
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 194.29,
+   "gross_profit": 120.42,
+   "operating_income": 16.36,
+   "net_income": 11.35,
+   "eps": 0.51,
+   "fcf": -28.02,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 61.98,
+   "op_margin": 8.42,
+   "net_margin": 5.84,
+   "fcf_margin": -14.42,
+   "pe": 32.47,
+   "ps": 1.88,
+   "ev_ebitda": "",
+   "fcf_yield": -7.67,
+   "div_yield": 0,
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": "",
+   "roic": "",
+   "payout": "",
+   "buyback_yield": ""
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 206.55,
+   "gross_profit": 128.11,
+   "operating_income": 18.4,
+   "net_income": 7.13,
+   "eps": 0.32,
+   "fcf": -4.89,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 62.02,
+   "op_margin": 8.91,
+   "net_margin": 3.45,
+   "fcf_margin": -2.37,
+   "pe": 38.06,
+   "ps": 1.3,
+   "ev_ebitda": "",
+   "fcf_yield": -1.82,
+   "div_yield": 0,
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": "",
+   "roic": "",
+   "payout": "",
+   "buyback_yield": ""
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 210.06,
+   "gross_profit": 132.37,
+   "operating_income": 14.9,
+   "net_income": 5.7,
+   "eps": 0.26,
+   "fcf": 11.41,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 63.02,
+   "op_margin": 7.09,
+   "net_margin": 2.71,
+   "fcf_margin": 5.43,
+   "pe": "",
+   "ps": "",
+   "ev_ebitda": "",
+   "fcf_yield": "",
+   "div_yield": 0,
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": "",
+   "roic": "",
+   "payout": "",
+   "buyback_yield": ""
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 228.53,
+   "gross_profit": 144.79,
+   "operating_income": 25.65,
+   "net_income": 14.01,
+   "eps": 0.64,
+   "fcf": 12.64,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 63.36,
+   "op_margin": 11.22,
+   "net_margin": 6.13,
+   "fcf_margin": 5.53,
+   "pe": 33.13,
+   "ps": 2.05,
+   "ev_ebitda": "",
+   "fcf_yield": 2.7,
+   "div_yield": 0,
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": "",
+   "roic": "",
+   "payout": "",
+   "buyback_yield": ""
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 236.43,
+   "gross_profit": 144.59,
+   "operating_income": 25.15,
+   "net_income": 14.21,
+   "eps": 0.64,
+   "fcf": 16.04,
+   "ocf": "",
+   "dividends_paid": 8.2,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 61.16,
+   "op_margin": 10.64,
+   "net_margin": 6.01,
+   "fcf_margin": 6.78,
+   "pe": 38.43,
+   "ps": 2.31,
+   "ev_ebitda": 19.6,
+   "fcf_yield": 2.94,
+   "div_yield": 1.49,
+   "debt_equity": 0.71,
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 6.93,
+   "roic": "",
+   "payout": 57.5,
+   "buyback_yield": ""
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires sur 9 mois",
+   "unit": "M€",
+   "q_label": "9 mois 2026",
+   "q": 168.8,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 155.1,
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires du trimestre",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 54.1,
+   "prev_label": "T2 2026",
+   "prev": 65.0,
+   "yoy_label": "T3 2025",
+   "yoy": 48.3,
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires Photonique",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 59.1,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 51.3,
+   "good_when": "up"
+  },
+  {
+   "metric": "dont Défense et Spatial",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 29.4,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 25.2,
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires Médical",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 55.6,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 55.6,
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 20.0,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 20.2,
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge d'EBITDA",
+   "unit": "%",
+   "q_label": "S1 2026",
+   "q": 17.5,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 18.9,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 5.1,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 4.9,
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Lumibird",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 38.43,
+   "fwd_pe": "",
+   "ps": 2.31,
+   "ev_sales": 2.67,
+   "ev_ebitda": 19.6,
+   "p_fcf": 34.05,
+   "fcf_yield": 2.94,
+   "div_yield": 1.49,
+   "source": "calcul de cette analyse (cours du 13 nov. 2026, comptes des 12 mois à fin juin, dette nette d'environ 85 M€ avant cession)"
+  },
+  {
+   "company": "Lumibird Medical (prix de cession)",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-07-15",
+   "pe": "",
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": 2.7,
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "calcul de cette analyse : valeur d'entreprise de 300 M€ (hors complément de prix) rapportée à environ 110 M€ de chiffre d'affaires annuel ; Idéal Investisseur"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 126,
+   "rev_growth": 5.0,
+   "op_margin": 10.0,
+   "tax_rate": 25.0,
+   "da_pct": 5.0,
+   "capex_pct": 7.0,
+   "nwc_pct": 20.0,
+   "other_pct": 0.0,
+   "wacc": 10.0,
+   "terminal_g": 2.0,
+   "rationale": "Photonique seule après la cession : croissance de 5 % par an (fin des grands contrats de défense) et marge opérationnelle de 10 % ; taux d'actualisation de 10 %."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 126,
+   "rev_growth": 10.0,
+   "op_margin": 14.0,
+   "tax_rate": 25.0,
+   "da_pct": 5.0,
+   "capex_pct": 7.0,
+   "nwc_pct": 20.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 3.0,
+   "rationale": "Photonique seule : croissance de 10 % par an portée par la défense et le spatial (+16,5 % au 1er semestre 2026) et marge opérationnelle de 14 % ; un cinquième de la hausse des ventes immobilisé en stocks."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 126,
+   "rev_growth": 15.0,
+   "op_margin": 18.0,
+   "tax_rate": 25.0,
+   "da_pct": 5.0,
+   "capex_pct": 7.0,
+   "nwc_pct": 20.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 3.5,
+   "rationale": "Réarmement européen et lidar : croissance de 15 % par an (rythme du 1er semestre 2026) et marge de 18 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Technologie",
+   "score": 4,
+   "peer1": "Exail",
+   "peer1_score": 4,
+   "peer2": "IPG Photonics",
+   "peer2_score": 4,
+   "comment": "Savoir-faire reconnu dans les lasers solides, à fibre et les diodes de forte puissance."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 4,
+   "peer1": "Exail",
+   "peer1_score": 4,
+   "peer2": "IPG Photonics",
+   "peer2_score": 3,
+   "comment": "Les lasers sont qualifiés dans des programmes de défense et spatiaux sur plusieurs années."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 1,
+   "peer1": "Exail",
+   "peer1_score": 1,
+   "peer2": "IPG Photonics",
+   "peer2_score": 1,
+   "comment": "Aucun effet de réseau."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 3,
+   "peer1": "Exail",
+   "peer1_score": 3,
+   "peer2": "IPG Photonics",
+   "peer2_score": 2,
+   "comment": "Bon dans la défense européenne (souveraineté), plus faible dans les applications industrielles."
+  },
+  {
+   "dimension": "Souveraineté européenne",
+   "score": 4,
+   "peer1": "Exail",
+   "peer1_score": 4,
+   "peer2": "IPG Photonics",
+   "peer2_score": 1,
+   "comment": "Fournisseur européen de lasers pour la défense, un atout avec le réarmement."
+  },
+  {
+   "dimension": "Échelle",
+   "score": 2,
+   "peer1": "Exail",
+   "peer1_score": 3,
+   "peer2": "IPG Photonics",
+   "peer2_score": 5,
+   "comment": "Petite taille (environ 125 M€ de ventes en photonique) face aux leaders américains."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 2,
+   "peer1": "Exail",
+   "peer1_score": 3,
+   "peer2": "IPG Photonics",
+   "peer2_score": 4,
+   "comment": "Production en France, plus coûteuse que celle des concurrents chinois dans l'industriel."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Un pur acteur des lasers de défense en devenir",
+   "text": "Lumibird va céder sa division Médical à IPG Photonics pour une valeur d'entreprise de 300 M€ (plus jusqu'à 50 M€ de complément), soit plus de la moitié de sa capitalisation. Il restera la Photonique, en forte croissance (+15 % au 1er semestre 2026), tirée par la défense et le spatial, et une trésorerie nette d'environ 200 M€. Au cours de 24,75 €, le marché valorise la Photonique autour de 330 M€, soit environ 2,6 fois ses ventes. L'intérêt dépend de la poursuite de la croissance en défense et de l'usage de la trésorerie.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une cession à un bon prix",
+   "text": "300 M€ de valeur d'entreprise pour le Médical, soit environ 2,7 fois ses ventes, plus un complément de prix possible de 50 M€.",
+   "status": "Fait confirmé",
+   "source": "Projet de cession de Lumibird Medical (juil. 2026) ; Idéal Investisseur"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une Photonique en forte croissance",
+   "text": "59,1 M€ au 1er semestre 2026 (+15,3 %), dont 29,4 M€ en défense et spatial (+16,5 %) et 10,5 M€ en photonique médicale (+58 %).",
+   "status": "Fait confirmé",
+   "source": "Projet de cession de Lumibird Medical (juil. 2026) ; Idéal Investisseur ; Résultats semestriels 2026 (21 sept. 2026) ; ABC Bourse, Fortuneo, Boursier.com"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un 3e trimestre en accélération",
+   "text": "Chiffre d'affaires du T3 2026 en hausse de 12 % ; la direction vise un 4e trimestre record.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires sur 9 mois (26 oct. 2026) ; Option Finance, BFM Bourse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un carnet de commandes élevé",
+   "text": "Les grands programmes gagnés ces dernières années contribuent désormais pleinement aux ventes, avec un carnet historiquement élevé.",
+   "status": "Fait confirmé",
+   "source": "Résultats semestriels 2026 (21 sept. 2026) ; ABC Bourse, Fortuneo, Boursier.com"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Le réarmement européen",
+   "text": "Les lasers de défense (désignation, télémétrie, contre-mesures) profitent de la hausse des budgets militaires.",
+   "status": "Hypothèse",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des marges en baisse",
+   "text": "EBITDA de 20,0 M€ au 1er semestre 2026 (17,5 % des ventes) contre 20,2 M€ (18,9 %) un an plus tôt, à cause des investissements.",
+   "status": "Fait confirmé",
+   "source": "Résultats semestriels 2026 (21 sept. 2026) ; ABC Bourse, Fortuneo, Boursier.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un 3e trimestre sous les attentes",
+   "text": "Stifel a jugé le T3 inférieur à ses attentes ; le titre a perdu 4,8 % à 22,90 euros le 27 octobre.",
+   "status": "Fait confirmé",
+   "source": "Option Finance (27 oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une valorisation déjà élevée sur les bénéfices",
+   "text": "Environ 36 fois le bénéfice des 12 derniers mois et 18 fois l'EBITDA.",
+   "status": "Fait confirmé",
+   "source": "Calcul de cette analyse ; stockanalysis.com, états financiers (données S&P Global)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Le lidar recule",
+   "text": "Environnement, topographie et sécurité : 5,2 M€ au 1er semestre 2026 (−16,2 %).",
+   "status": "Fait confirmé",
+   "source": "Projet de cession de Lumibird Medical (juil. 2026) ; Idéal Investisseur"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Cession non finalisée",
+   "text": "La vente du Médical doit être bouclée au plus tard le 31 décembre 2026, sous réserve de conditions suspensives.",
+   "status": "Risque significatif",
+   "source": "Option Finance (27 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Dépendance aux programmes de défense",
+   "text": "Quelques grands contrats pèsent lourd ; un retard ou une fin de programme réduirait fortement les ventes.",
+   "status": "Risque significatif",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Utilisation de la trésorerie",
+   "text": "Une grosse acquisition mal choisie pourrait détruire la valeur apportée par la cession.",
+   "status": "Risque modéré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Faible liquidité",
+   "text": "Petite capitalisation (environ 500 M€) et volumes réduits : mouvements de cours brutaux (près de 7 % de volatilité journalière en juin).",
+   "status": "Risque modéré",
+   "source": "ABC Bourse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Concurrence",
+   "text": "IPG Photonics, Coherent et les fabricants chinois dans les applications industrielles.",
+   "status": "Risque modéré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une croissance régulière",
+   "text": "Chiffre d'affaires de 166 M€ en 2021 à 229 M€ en 2025, soit environ 8 % par an.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge brute élevée",
+   "text": "Entre 61 et 64 % sur toute la période.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge opérationnelle qui remonte",
+   "text": "7,1 % en 2024, 11,2 % en 2025 et 10,6 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre redevenu positif",
+   "text": "−28 M€ en 2022 et −5 M€ en 2023 (investissements industriels), puis 11 M€ en 2024, 13 M€ en 2025 et 16 M€ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un premier dividende",
+   "text": "0,37 € par action détaché le 18 mai 2026.",
+   "status": "Fait confirmé",
+   "source": "ABC Bourse"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "L'usage du produit de cession",
+   "text": "Désendettement, acquisitions dans la photonique de défense ou retour aux actionnaires ?",
+   "status": "À creuser",
+   "source": "Projet de cession de Lumibird Medical (juil. 2026) ; Idéal Investisseur"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La rentabilité de la Photonique seule",
+   "text": "Marge d'EBITDA de la division après la cession, hors coûts centraux.",
+   "status": "À creuser",
+   "source": "Résultats semestriels 2026 (21 sept. 2026) ; ABC Bourse, Fortuneo, Boursier.com"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le carnet de commandes",
+   "text": "Montant et durée des grands programmes de défense et spatiaux.",
+   "status": "À creuser",
+   "source": "Résultats semestriels 2026 (21 sept. 2026) ; ABC Bourse, Fortuneo, Boursier.com"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La fiscalité de la cession",
+   "text": "Impôt sur la plus-value et trésorerie réellement encaissée.",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Résultats retardés par les investissements",
+   "text": "Le résultat opérationnel courant recule au 1er semestre 2026 malgré la croissance des ventes.",
+   "status": "Point de vigilance",
+   "source": "Résultats semestriels 2026 (21 sept. 2026) ; ABC Bourse, Fortuneo, Boursier.com ; Bourse Direct"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Historique boursier incomplet",
+   "text": "Aucune série mensuelle n'a pu être obtenue : les indicateurs techniques sont peu fiables.",
+   "status": "Donnée à relativiser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Cession d'un administrateur",
+   "text": "Cession de 729 000 € par un administrateur en juillet 2023 ; aucune transaction plus récente relevée.",
+   "status": "Fait confirmé",
+   "source": "ABC Bourse"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Comptes encore mixtes",
+   "text": "Les chiffres historiques incluent le Médical : ils ne reflètent pas le futur périmètre.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com, états financiers (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dette nette approximative",
+   "text": "La dette nette d'avant cession (environ 85 M€) est déduite de la valeur d'entreprise d'un agrégateur, pas des comptes publiés.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "La Photonique valorisée environ 2,4 fois ses ventes",
+   "text": "Au cours de 24,75 €, Lumibird vaut environ 545 M€. Après la cession (300 M€) et le remboursement de la dette (environ 85 M€), il resterait environ 215 M€ de trésorerie nette, ce qui valorise la Photonique autour de 330 M€, soit environ 2,6 fois ses ventes annuelles (environ 125 M€). Le scénario central de cette analyse donne environ 19 € par action, sous le cours ; il faut une croissance de 15 % par an pour justifier 27 €. Stifel vise 30 €.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; Option Finance"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Multiples actuels",
+   "text": "Environ 36 fois le bénéfice et 18 fois l'EBITDA des 12 derniers mois, Médical inclus.",
+   "status": "Fait confirmé",
+   "source": "Calcul de cette analyse"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Prix du Médical",
+   "text": "La cession valorise le Médical environ 2,7 fois ses ventes, un repère pour la Photonique, plus rentable et en croissance.",
+   "status": "Hypothèse",
+   "source": "Projet de cession de Lumibird Medical (juil. 2026) ; Idéal Investisseur"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Analystes",
+   "text": "Consensus d'environ 27,50 € relevé par ABC Bourse ; Stifel à l'achat avec 30 €.",
+   "status": "Donnée à relativiser",
+   "source": "ABC Bourse ; Option Finance"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Finalisation de la cession, au plus tard le 31 décembre 2026",
+   "text": "Encaissement d'environ 300 M€.",
+   "status": "Prochaine échéance",
+   "source": "Option Finance (27 oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Chiffre d'affaires 2026, fin janvier 2027 (date approximative)",
+   "text": "Confirmation d'un 4e trimestre record.",
+   "status": "Prochaine échéance",
+   "source": "Chiffre d'affaires sur 9 mois (26 oct. 2026) ; Option Finance, BFM Bourse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Annonce de l'usage de la trésorerie",
+   "text": "Acquisitions, dividende exceptionnel ou rachat d'actions.",
+   "status": "Prochaine échéance",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Nouveaux contrats de défense",
+   "text": "Commandes liées au réarmement européen.",
+   "status": "Partiellement intégré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "L'échec de la cession ou un net ralentissement de la Photonique.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Forte croissance et amélioration de la rentabilité de la Photonique, carnet historiquement élevé.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (21 sept. 2026) ; ABC Bourse, Fortuneo, Boursier.com"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Un 4e trimestre 2026 record attendu ; pas de prévision chiffrée de marge.",
+   "status": "",
+   "source": "Chiffre d'affaires sur 9 mois (26 oct. 2026) ; Option Finance, BFM Bourse"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Défense et spatial, photonique médicale, reprise attendue du lidar.",
+   "status": "",
+   "source": "Projet de cession de Lumibird Medical (juil. 2026) ; Idéal Investisseur ; Résultats semestriels 2026 (21 sept. 2026) ; ABC Bourse, Fortuneo, Boursier.com"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Recul de l'activité environnement, topographie et sécurité ; investissements qui pèsent sur les marges.",
+   "status": "",
+   "source": "Projet de cession de Lumibird Medical (juil. 2026) ; Idéal Investisseur ; Résultats semestriels 2026 (21 sept. 2026) ; ABC Bourse, Fortuneo, Boursier.com"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Pas d'indication sur l'usage du produit de cession.",
+   "status": "Non publié",
+   "source": "Projet de cession de Lumibird Medical (juil. 2026) ; Idéal Investisseur"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant ; lecture à partir de résumés de presse.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Finalisation de la cession d'ici fin 2026.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Actionnariat",
+   "text": "La répartition du capital (dirigeants fondateurs, ESIRA) n'a pas été vérifiée dans cette analyse.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Transactions",
+   "text": "Dernière transaction d'initié relevée : cession de 729 000 € par ESIRA en juillet 2023.",
+   "status": "Fait confirmé",
+   "source": "ABC Bourse"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Dirigeants",
+   "text": "Les déclarations récentes n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "Le contrôle familial facilite les décisions stratégiques mais peut retarder un retour de cash aux minoritaires.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "La défense tire la Photonique à +15 % par an et la trésorerie est bien employée : valeur vers 27 € ou plus.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 10 % par an et marge de 14 % : environ 19 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Ralentissement des programmes et marges faibles : environ 13 €, soutenus par la trésorerie.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Chiffre d'affaires Photonique",
+   "text": "59,1 M€ au 1er semestre 2026 (+15,3 %).",
+   "status": "",
+   "source": "Projet de cession de Lumibird Medical (juil. 2026) ; Idéal Investisseur"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Défense et spatial",
+   "text": "29,4 M€ au 1er semestre 2026 (+16,5 %).",
+   "status": "",
+   "source": "Projet de cession de Lumibird Medical (juil. 2026) ; Idéal Investisseur"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Marge d'EBITDA",
+   "text": "17,5 % au 1er semestre 2026, contre 18,9 %.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (21 sept. 2026) ; ABC Bourse, Fortuneo, Boursier.com"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cession du Médical",
+   "text": "300 M€ de valeur d'entreprise, finalisation d'ici fin 2026.",
+   "status": "",
+   "source": "Projet de cession de Lumibird Medical (juil. 2026) ; Idéal Investisseur"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Trésorerie nette",
+   "text": "Environ 215 M€ attendus après la cession (estimation de cette analyse).",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la Photonique dépasse 140 M€ de ventes en 2027 avec une marge d'EBITDA supérieure à 20 %.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "la cession échoue ou que la croissance de la Photonique tombe sous 5 %.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Une niche technologique et souveraine",
+   "text": "Lumibird dispose d'un savoir-faire reconnu et d'une position de fournisseur européen pour la défense, avec des produits qualifiés sur de longs programmes. Sa petite taille reste un handicap face aux leaders américains dans les applications industrielles.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Photonique seule",
+   "text": "Le modèle valorise uniquement la Photonique (environ 126 M€ de ventes sur 12 mois, estimation de cette analyse) et ajoute une trésorerie nette d'environ 215 M€ après la cession ; le complément de prix (jusqu'à 50 M€) n'est pas compté.",
+   "status": "Hypothèse",
+   "source": "Projet de cession de Lumibird Medical (juil. 2026) ; Idéal Investisseur"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Fiscalité ignorée",
+   "text": "L'impôt éventuel sur la plus-value de cession n'est pas déduit.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Résultat",
+   "text": "Environ 13,5 € (pessimiste), 19 € (central) et 27 € (optimiste) par action, contre 24,75 € de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

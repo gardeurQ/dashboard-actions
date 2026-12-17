@@ -1,0 +1,855 @@
+{
+ "company": {
+  "ticker": "AMUN",
+  "name": "Amundi",
+  "initials": "AM",
+  "listing": "Euronext Paris : AMUN",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "France",
+  "tag": "Éligible PEA",
+  "sector": "Gestion d'actifs (premier gestionnaire européen, filiale de Crédit Agricole)",
+  "price_basis": "Historique incomplet : clôtures de fin d'année 2021 à 2025 ajustées des dividendes (stockanalysis.com), puis cours réels relevés en 2026 (juin à novembre) ; le dernier point est la clôture du 13 novembre 2026 (96,65 €, ABC Bourse). Les clôtures ajustées sont inférieures aux cours réels de l'époque, car Amundi verse un dividende élevé. Les indicateurs techniques sont donc approximatifs.",
+  "shares_m": 201.58,
+  "net_debt_m": -4290,
+  "verdict": "Positif prudent",
+  "verdict_line": "Une collecte et des bénéfices en nette hausse, une valorisation modeste et un dividende élevé",
+  "fund_note": "Exercices calendaires, en millions d'euros. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec des multiples au cours du 13 novembre 2026. Le chiffre d'affaires de stockanalysis est un chiffre brut, plus large que les revenus nets suivis par Amundi. Le résultat net comprend la quote-part des coentreprises (Inde, Chine). Le cash-flow libre d'un gestionnaire d'actifs varie avec les placements de trésorerie et n'est pas un bon indicateur isolé (négatif en 2022). Les montants annuels de dividendes et de rachats ne sont pas détaillés ici."
+ },
+ "prices": [
+  {
+   "date": "2021-12-01",
+   "close": 52.83
+  },
+  {
+   "date": "2022-12-01",
+   "close": 41.75
+  },
+  {
+   "date": "2023-12-01",
+   "close": 51.97
+  },
+  {
+   "date": "2024-12-01",
+   "close": 57.5
+  },
+  {
+   "date": "2025-12-01",
+   "close": 67.07
+  },
+  {
+   "date": "2026-06-01",
+   "close": 85.1
+  },
+  {
+   "date": "2026-07-01",
+   "close": 94.35
+  },
+  {
+   "date": "2026-08-01",
+   "close": 94.4
+  },
+  {
+   "date": "2026-09-01",
+   "close": 91.25
+  },
+  {
+   "date": "2026-10-01",
+   "close": 91.15
+  },
+  {
+   "date": "2026-11-01",
+   "close": 96.65
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 5923,
+   "gross_profit": 3187,
+   "operating_income": 1641,
+   "net_income": 1369,
+   "eps": 6.75,
+   "fcf": 1908,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 53.81,
+   "op_margin": 27.71,
+   "net_margin": 23.11,
+   "fcf_margin": 32.21,
+   "pe": 10.72,
+   "ps": 2.48,
+   "ev_ebitda": 6.3,
+   "fcf_yield": 12.99,
+   "div_yield": 7.76,
+   "debt_equity": 1.14,
+   "debt_ebitda": 7.08,
+   "current_ratio": 2.89,
+   "quick_ratio": 2.54,
+   "roe": 13.34,
+   "roic": 18.65,
+   "payout": 42.76,
+   "buyback_yield": -0.29
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 5980,
+   "gross_profit": 3110,
+   "operating_income": 1427,
+   "net_income": 1074,
+   "eps": 5.28,
+   "fcf": -233.98,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 52.01,
+   "op_margin": 23.86,
+   "net_margin": 17.96,
+   "fcf_margin": -3.91,
+   "pe": 10.05,
+   "ps": 1.81,
+   "ev_ebitda": 5.55,
+   "fcf_yield": -2.17,
+   "div_yield": 9.82,
+   "debt_equity": 1.11,
+   "debt_ebitda": 8.08,
+   "current_ratio": 3.28,
+   "quick_ratio": 3.0,
+   "roe": 9.85,
+   "roic": 14.16,
+   "payout": 77.41,
+   "buyback_yield": -0.31
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 5995,
+   "gross_profit": 3227,
+   "operating_income": 1518,
+   "net_income": 1165,
+   "eps": 5.7,
+   "fcf": 1490,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 53.83,
+   "op_margin": 25.32,
+   "net_margin": 19.43,
+   "fcf_margin": 24.85,
+   "pe": 10.75,
+   "ps": 2.09,
+   "ev_ebitda": 5.86,
+   "fcf_yield": 11.89,
+   "div_yield": 7.89,
+   "debt_equity": 1.89,
+   "debt_ebitda": 13.44,
+   "current_ratio": 5.59,
+   "quick_ratio": 5.08,
+   "roe": 10.31,
+   "roic": 13.02,
+   "payout": 71.3,
+   "buyback_yield": -0.39
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 6656,
+   "gross_profit": 3580,
+   "operating_income": 1718,
+   "net_income": 1305,
+   "eps": 6.37,
+   "fcf": 1522,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 53.79,
+   "op_margin": 25.81,
+   "net_margin": 19.61,
+   "fcf_margin": 22.87,
+   "pe": 10.06,
+   "ps": 1.97,
+   "ev_ebitda": 5.49,
+   "fcf_yield": 11.59,
+   "div_yield": 7.39,
+   "debt_equity": 1.86,
+   "debt_ebitda": 12.31,
+   "current_ratio": 5.43,
+   "quick_ratio": 5.11,
+   "roe": 11.09,
+   "roic": 13.37,
+   "payout": 64.01,
+   "buyback_yield": -0.28
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 6799,
+   "gross_profit": 3498,
+   "operating_income": 1594,
+   "net_income": 1592,
+   "eps": 7.74,
+   "fcf": 1728,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 51.45,
+   "op_margin": 23.44,
+   "net_margin": 23.42,
+   "fcf_margin": 25.42,
+   "pe": 9.04,
+   "ps": 2.12,
+   "ev_ebitda": 6.59,
+   "fcf_yield": 12.01,
+   "div_yield": 6.34,
+   "debt_equity": 1.73,
+   "debt_ebitda": 12.86,
+   "current_ratio": 4.43,
+   "quick_ratio": 4.19,
+   "roe": 12.84,
+   "roic": 12.27,
+   "payout": 54.41,
+   "buyback_yield": -0.4
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 7190,
+   "gross_profit": 3550,
+   "operating_income": 1640,
+   "net_income": 1350,
+   "eps": 6.54,
+   "fcf": 2440,
+   "ocf": 2550,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": 12530,
+   "gross_margin": 49.37,
+   "op_margin": 22.81,
+   "net_margin": 18.78,
+   "fcf_margin": 33.94,
+   "pe": 14.78,
+   "ps": 2.71,
+   "ev_ebitda": 8.94,
+   "fcf_yield": 12.52,
+   "div_yield": 4.4,
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 10.97,
+   "roic": 13.12,
+   "payout": 63.79,
+   "buyback_yield": -0.45
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Résultat net ajusté",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 409,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance du résultat net ajusté",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 20.2,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action ajusté",
+   "unit": "€",
+   "q_label": "T3 2026",
+   "q": 2.04,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 1.65,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net comptable (avec plus-value SBI FM)",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 675,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 249,
+   "good_when": "up"
+  },
+  {
+   "metric": "Revenus nets ajustés",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 908,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 815,
+   "good_when": "up"
+  },
+  {
+   "metric": "Coefficient d'exploitation",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 50.0,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Encours gérés",
+   "unit": "Md€",
+   "q_label": "30 sept. 2026",
+   "q": 2579,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Collecte nette hors transferts indiens",
+   "unit": "Md€",
+   "q_label": "T3 2026",
+   "q": 45.6,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Amundi",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 14.78,
+   "fwd_pe": 12.4,
+   "ps": 2.71,
+   "ev_sales": 2.11,
+   "ev_ebitda": 8.94,
+   "p_fcf": 7.98,
+   "fcf_yield": 12.52,
+   "div_yield": 4.4,
+   "source": "calcul de cette analyse au cours du 13 nov. 2026, comptes de stockanalysis.com (12 mois au 30 juin 2026) ; PER prévisionnel de stockanalysis.com (20 oct. 2026) ajusté au cours"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 7190,
+   "rev_growth": 1.0,
+   "op_margin": 20.0,
+   "tax_rate": 25.0,
+   "da_pct": 1.0,
+   "capex_pct": 1.5,
+   "nwc_pct": 0.0,
+   "other_pct": 2.0,
+   "wacc": 9.5,
+   "terminal_g": 1.5,
+   "rationale": "Baisse des marchés, pression sur les commissions et fin de l'accord de distribution avec UniCredit : croissance de 1 % par an et marge de 20 %."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 7190,
+   "rev_growth": 5.0,
+   "op_margin": 23.0,
+   "tax_rate": 25.0,
+   "da_pct": 1.0,
+   "capex_pct": 1.5,
+   "nwc_pct": 0.0,
+   "other_pct": 2.0,
+   "wacc": 9.0,
+   "terminal_g": 2.0,
+   "rationale": "Croissance de 5 % par an avec la collecte et les marchés, marge d'exploitation de 23 % (proche des 12 derniers mois) ; la quote-part des coentreprises est approchée par 2 % du chiffre d'affaires."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 7190,
+   "rev_growth": 7.0,
+   "op_margin": 25.0,
+   "tax_rate": 25.0,
+   "da_pct": 1.0,
+   "capex_pct": 1.5,
+   "nwc_pct": 0.0,
+   "other_pct": 2.0,
+   "wacc": 8.5,
+   "terminal_g": 2.5,
+   "rationale": "Forte collecte (ETF, Asie, services technologiques Amundi Technology) et coûts maîtrisés : croissance de 7 % par an et marge de 25 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 4,
+   "peer1": "BlackRock",
+   "peer1_score": 5,
+   "peer2": "DWS",
+   "peer2_score": 3,
+   "comment": "Premier gestionnaire européen ; marque forte en France et en Italie, moins connue ailleurs."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 3,
+   "peer1": "BlackRock",
+   "peer1_score": 3,
+   "peer2": "DWS",
+   "peer2_score": 3,
+   "comment": "Les clients des réseaux bancaires changent peu de fonds ; les institutionnels comparent davantage."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 2,
+   "peer1": "BlackRock",
+   "peer1_score": 4,
+   "peer2": "DWS",
+   "peer2_score": 2,
+   "comment": "La plateforme Amundi Technology vend ses outils à d'autres gestionnaires, sans effet de réseau comparable à Aladdin."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 2,
+   "peer1": "BlackRock",
+   "peer1_score": 3,
+   "peer2": "DWS",
+   "peer2_score": 2,
+   "comment": "Pression continue sur les frais de gestion, accentuée par les ETF."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 5,
+   "peer1": "BlackRock",
+   "peer1_score": 4,
+   "peer2": "DWS",
+   "peer2_score": 4,
+   "comment": "Accès aux réseaux de Crédit Agricole, de Société Générale et de banques partenaires en Europe et en Asie."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 3,
+   "peer1": "BlackRock",
+   "peer1_score": 4,
+   "peer2": "DWS",
+   "peer2_score": 3,
+   "comment": "Outils informatiques et gamme d'ETF ; peu de protection juridique."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 5,
+   "peer1": "BlackRock",
+   "peer1_score": 5,
+   "peer2": "DWS",
+   "peer2_score": 3,
+   "comment": "Coefficient d'exploitation d'environ 50 %, parmi les plus bas du secteur."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Le leader européen de la gestion, en forte progression, à un prix modeste",
+   "text": "Amundi gère 2 579 Md€ (+11 % sur un an). Au troisième trimestre 2026, son bénéfice ajusté a progressé de 20 %, avec des commissions de gestion en hausse de 13 % et des charges limitées à +4 %. La collecte atteint 102 Md€ sur neuf mois. Le titre a gagné environ 38 % depuis le 1er janvier mais vaut encore environ 12 fois le bénéfice attendu, avec 4,3 % de rendement du dividende. Le cours est sous le scénario central du modèle. Les incertitudes portent sur les marchés, la pression sur les frais et l'accord de distribution avec UniCredit.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des bénéfices en forte hausse",
+   "text": "Résultat net ajusté de 409 M€ (+20,2 %) et bénéfice par action ajusté de 2,04 € (+23 %) au troisième trimestre.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une collecte soutenue",
+   "text": "+45,6 Md€ au troisième trimestre hors transferts de mandats indiens peu rémunérateurs, +102 Md€ sur neuf mois.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des coûts maîtrisés",
+   "text": "Revenus nets ajustés de 908 M€ (contre 815 M€), charges +4,0 % et coefficient d'exploitation de 50 %.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation modeste",
+   "text": "Environ 15 fois le bénéfice des 12 derniers mois, 12 fois le bénéfice attendu et 4,3 % de rendement du dividende (4,25 € par action).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un bénéfice publié gonflé par une plus-value",
+   "text": "675 M€ de résultat net comptable au troisième trimestre, dont environ 300 M€ de plus-value après impôt liée à l'introduction en bourse de SBI Funds Management.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une dépendance aux marchés",
+   "text": "Les commissions suivent la valeur des encours : une baisse des marchés réduit directement les revenus.",
+   "status": "Point de vigilance",
+   "source": ""
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des transferts de mandats en Inde",
+   "text": "−39,1 Md€ de sorties au troisième trimestre, peu rémunérateurs selon la direction.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Baisse des marchés financiers",
+   "text": "Effet direct sur les encours et les commissions.",
+   "status": "Risque significatif",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Accord de distribution avec UniCredit",
+   "text": "Son renouvellement après 2027 est incertain ; les réseaux italiens apportent une part importante des encours.",
+   "status": "Risque significatif",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Pression sur les frais",
+   "text": "La progression des ETF et de la gestion passive réduit les marges du secteur.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Actionnaire majoritaire",
+   "text": "Crédit Agricole détient la majorité du capital ; les décisions stratégiques dépendent de lui.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une croissance lente mais régulière",
+   "text": "5,9 Md€ de chiffre d'affaires brut en 2021, 6,8 Md€ en 2025 et 7,2 Md€ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un dividende stable",
+   "text": "4,10 € par action de 2021 à 2023, puis 4,25 € en 2024 et 2025.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une rentabilité des fonds propres moyenne",
+   "text": "10 % à 13 % selon les années, à cause d'écarts d'acquisition importants (notamment après le rachat de Lyxor).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "L'avenir de l'accord avec UniCredit",
+   "text": "Quelle part des encours et des revenus est concernée ?",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La part des coentreprises dans le bénéfice",
+   "text": "Inde (SBI Funds Management) et Chine : contribution au résultat net.",
+   "status": "À creuser",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Cash-flow libre peu lisible",
+   "text": "Négatif en 2022 (−234 M€), puis 1,5 à 2,4 Md€ : il dépend des placements de trésorerie.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Ventes de titres par des dirigeants",
+   "text": "Cessions déclarées début août 2026, dont environ 638 000 € par la directrice générale Valérie Baudson.",
+   "status": "Fait confirmé",
+   "source": "abcbourse (déclarations des dirigeants)"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Une valorisation modeste pour un leader en croissance",
+   "text": "À environ 97 €, Amundi vaut environ 15 fois le bénéfice des 12 derniers mois et 12 fois le bénéfice attendu, avec 4,3 % de rendement du dividende. Le modèle donne environ 95 €, 130 € et 170 € par action : le cours est proche du scénario pessimiste.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "BlackRock est suivi dans ce tableau de bord, sur sa propre fiche ; DWS n'est pas suivi.",
+   "status": "Donnée partielle",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Objectif moyen d'environ 97 € ; ce sont des opinions, pas des prévisions fiables.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels 2026, début février 2027",
+   "text": "Dividende 2026 et point sur le plan stratégique.",
+   "status": "Prochaine échéance",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Décision d'UniCredit sur l'accord de distribution",
+   "text": "Un renouvellement réduirait une incertitude importante.",
+   "status": "Non intégré",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une forte baisse des marchés ou la perte de l'accord UniCredit sans compensation.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Un niveau record d'encours, une collecte élevée et un bénéfice ajusté en hausse de 20 %.",
+   "status": "",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Pas de nouvel objectif chiffré relevé dans les résumés consultés.",
+   "status": "",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "ETF, Asie, épargne retraite, Amundi Technology.",
+   "status": "",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Transferts de mandats indiens peu rémunérateurs.",
+   "status": "",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant ; lecture à partir de résumés.",
+   "status": "",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels début février 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Ventes de dirigeants",
+   "text": "Début août 2026 : cessions d'environ 638 000 € par la directrice générale, 189 000 € par un directeur général adjoint et 89 000 € par la DRH.",
+   "status": "Fait confirmé",
+   "source": "abcbourse (déclarations des dirigeants)"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Lecture",
+   "text": "Ces ventes sont modestes par rapport à la capitalisation et peuvent avoir des raisons personnelles.",
+   "status": "Donnée à relativiser",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Marchés porteurs, collecte forte et renouvellement de l'accord UniCredit.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 4 à 6 % par an et dividende en légère hausse.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Baisse des marchés et perte d'une partie des réseaux italiens.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Encours gérés",
+   "text": "2 579 Md€ au 30 septembre 2026.",
+   "status": "",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Collecte nette",
+   "text": "+102 Md€ sur neuf mois en 2026.",
+   "status": "",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Coefficient d'exploitation",
+   "text": "50,0 % au troisième trimestre.",
+   "status": "",
+   "source": "Résultats du T3 2026 (29 oct. 2026), communiqué d'Amundi ; résumés de presse"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la collecte reste forte en 2027 et si l'accord UniCredit est renouvelé.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "les commissions reculent ou si les marchés baissent durablement.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage d'échelle et de distribution",
+   "text": "Amundi dispose d'un accès privilégié aux réseaux bancaires et de coûts parmi les plus bas du secteur. Ses frais restent sous pression et l'avantage est moins fort que celui de BlackRock.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Point de départ",
+   "text": "Chiffre d'affaires brut des 12 derniers mois au 30 juin 2026 (7,2 Md€) ; un modèle d'actualisation des flux est imparfait pour un gestionnaire d'actifs.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Trésorerie nette retenue",
+   "text": "Environ 4,3 Md€ selon stockanalysis ; une partie est mobilisée pour les activités réglementées.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Lecture",
+   "text": "Le modèle donne environ 95 €, 130 € et 170 € par action. Ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

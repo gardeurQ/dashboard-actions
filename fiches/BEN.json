@@ -1,0 +1,1289 @@
+{
+ "company": {
+  "ticker": "BEN",
+  "name": "Bénéteau",
+  "initials": "BE",
+  "listing": "Euronext Paris : BEN",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "France",
+  "tag": "Éligible PEA et PEA-PME",
+  "sector": "Bateaux de plaisance",
+  "price_basis": "Historique incomplet : aucune série mensuelle complète n'était accessible. Avant octobre 2025, seuls les cours de fin d'année et une quarantaine de clôtures mensuelles relevés sur boerse.de sont disponibles ; les clôtures mensuelles d'octobre 2025 à octobre 2026 viennent de Yahoo Finance (Paris) et le dernier point est la clôture du 13 novembre 2026 (5,19 €, ABC Bourse). La tendance de long terme reste lisible, mais le RSI et le score de fenêtre d'entrée sont peu fiables pour cette valeur.",
+  "shares_m": 80.1,
+  "net_debt_m": -201.7,
+  "verdict": "Spéculatif",
+  "verdict_line": "Cyclique au plus bas avec une trésorerie solide, mais sans reprise visible",
+  "fund_note": "Exercices civils. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec les multiples recalculés au dernier cours. L'activité Habitat, cédée fin 2024, est sortie du chiffre d'affaires depuis 2023 ; le bénéfice 2024 inclut sa contribution. L'EBITDA des 12 derniers mois (83 M€) est gonflé par des dépréciations liées au retrait des États-Unis, ce qui rend le multiple d'EBITDA trompeur. La valorisation retient la trésorerie nette publiée par le groupe (201,7 M€ au 30 juin 2026) ; stockanalysis.com affiche au contraire une dette nette de 75 M€, selon une autre définition."
+ },
+ "prices": [
+  {
+   "date": "2008-06-01",
+   "close": 13.72
+  },
+  {
+   "date": "2008-09-01",
+   "close": 10.06
+  },
+  {
+   "date": "2008-10-01",
+   "close": 6.95
+  },
+  {
+   "date": "2008-12-01",
+   "close": 6.29
+  },
+  {
+   "date": "2009-04-01",
+   "close": 7.17
+  },
+  {
+   "date": "2009-05-01",
+   "close": 9.2
+  },
+  {
+   "date": "2009-06-01",
+   "close": 7.72
+  },
+  {
+   "date": "2009-07-01",
+   "close": 9.08
+  },
+  {
+   "date": "2009-12-01",
+   "close": 10.45
+  },
+  {
+   "date": "2010-01-01",
+   "close": 12.62
+  },
+  {
+   "date": "2010-05-01",
+   "close": 10.92
+  },
+  {
+   "date": "2010-08-01",
+   "close": 10.18
+  },
+  {
+   "date": "2010-09-01",
+   "close": 12.96
+  },
+  {
+   "date": "2010-10-01",
+   "close": 14.99
+  },
+  {
+   "date": "2010-12-01",
+   "close": 15.53
+  },
+  {
+   "date": "2011-07-01",
+   "close": 12.45
+  },
+  {
+   "date": "2011-11-01",
+   "close": 8.18
+  },
+  {
+   "date": "2011-12-01",
+   "close": 7.97
+  },
+  {
+   "date": "2012-02-01",
+   "close": 9.65
+  },
+  {
+   "date": "2012-12-01",
+   "close": 8.17
+  },
+  {
+   "date": "2013-07-01",
+   "close": 10.11
+  },
+  {
+   "date": "2013-09-01",
+   "close": 11.87
+  },
+  {
+   "date": "2013-12-01",
+   "close": 12.49
+  },
+  {
+   "date": "2014-12-01",
+   "close": 11.43
+  },
+  {
+   "date": "2015-08-01",
+   "close": 13.1
+  },
+  {
+   "date": "2015-12-01",
+   "close": 12.69
+  },
+  {
+   "date": "2016-04-01",
+   "close": 10.19
+  },
+  {
+   "date": "2016-06-01",
+   "close": 8.5
+  },
+  {
+   "date": "2016-10-01",
+   "close": 10.56
+  },
+  {
+   "date": "2016-11-01",
+   "close": 12.66
+  },
+  {
+   "date": "2016-12-01",
+   "close": 13.7
+  },
+  {
+   "date": "2017-01-01",
+   "close": 11.39
+  },
+  {
+   "date": "2017-05-01",
+   "close": 15.3
+  },
+  {
+   "date": "2017-11-01",
+   "close": 18.63
+  },
+  {
+   "date": "2017-12-01",
+   "close": 19.91
+  },
+  {
+   "date": "2018-12-01",
+   "close": 10.86
+  },
+  {
+   "date": "2019-02-01",
+   "close": 10.44
+  },
+  {
+   "date": "2019-10-01",
+   "close": 8.3
+  },
+  {
+   "date": "2019-11-01",
+   "close": 10.65
+  },
+  {
+   "date": "2019-12-01",
+   "close": 10.68
+  },
+  {
+   "date": "2020-02-01",
+   "close": 8.52
+  },
+  {
+   "date": "2020-03-01",
+   "close": 6.02
+  },
+  {
+   "date": "2020-08-01",
+   "close": 7.05
+  },
+  {
+   "date": "2020-12-01",
+   "close": 9.23
+  },
+  {
+   "date": "2021-01-01",
+   "close": 10.61
+  },
+  {
+   "date": "2021-02-01",
+   "close": 12.2
+  },
+  {
+   "date": "2021-04-01",
+   "close": 10.98
+  },
+  {
+   "date": "2021-05-01",
+   "close": 14.28
+  },
+  {
+   "date": "2021-12-01",
+   "close": 14.16
+  },
+  {
+   "date": "2022-04-01",
+   "close": 11.9
+  },
+  {
+   "date": "2022-06-01",
+   "close": 9.55
+  },
+  {
+   "date": "2022-07-01",
+   "close": 11.1
+  },
+  {
+   "date": "2022-11-01",
+   "close": 10.7
+  },
+  {
+   "date": "2022-12-01",
+   "close": 14.34
+  },
+  {
+   "date": "2023-09-01",
+   "close": 11.44
+  },
+  {
+   "date": "2023-12-01",
+   "close": 12.36
+  },
+  {
+   "date": "2024-05-01",
+   "close": 13.28
+  },
+  {
+   "date": "2024-06-01",
+   "close": 9.72
+  },
+  {
+   "date": "2024-10-01",
+   "close": 10.22
+  },
+  {
+   "date": "2024-11-01",
+   "close": 7.91
+  },
+  {
+   "date": "2024-12-01",
+   "close": 8.67
+  },
+  {
+   "date": "2025-02-01",
+   "close": 10.12
+  },
+  {
+   "date": "2025-03-01",
+   "close": 7.9
+  },
+  {
+   "date": "2025-10-01",
+   "close": 8.37
+  },
+  {
+   "date": "2025-11-01",
+   "close": 8.1
+  },
+  {
+   "date": "2025-12-01",
+   "close": 8.31
+  },
+  {
+   "date": "2026-01-01",
+   "close": 7.93
+  },
+  {
+   "date": "2026-02-01",
+   "close": 8.03
+  },
+  {
+   "date": "2026-03-01",
+   "close": 6.75
+  },
+  {
+   "date": "2026-04-01",
+   "close": 6.83
+  },
+  {
+   "date": "2026-05-01",
+   "close": 6.97
+  },
+  {
+   "date": "2026-06-01",
+   "close": 6.46
+  },
+  {
+   "date": "2026-07-01",
+   "close": 6.0
+  },
+  {
+   "date": "2026-08-01",
+   "close": 5.83
+  },
+  {
+   "date": "2026-09-01",
+   "close": 5.05
+  },
+  {
+   "date": "2026-10-01",
+   "close": 4.75
+  },
+  {
+   "date": "2026-11-01",
+   "close": 5.19
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 1227,
+   "gross_profit": 648.76,
+   "operating_income": 98.88,
+   "net_income": 73.42,
+   "eps": 0.89,
+   "fcf": 172.27,
+   "ocf": 226.81,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 321.73,
+   "lt_debt": 25.91,
+   "equity": 629.4,
+   "gross_margin": 52.87,
+   "op_margin": 8.06,
+   "net_margin": 5.98,
+   "fcf_margin": 14.04,
+   "pe": 15.82,
+   "ps": 0.95,
+   "ev_ebitda": 6.47,
+   "fcf_yield": 14.84,
+   "div_yield": 2.95,
+   "debt_equity": 0.38,
+   "debt_ebitda": 1.47,
+   "current_ratio": 1.27,
+   "quick_ratio": 0.79,
+   "roe": 12.42,
+   "roic": 12.97,
+   "payout": "",
+   "buyback_yield": -0.92
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 1251,
+   "gross_profit": 714.22,
+   "operating_income": 131.54,
+   "net_income": 103.14,
+   "eps": 1.25,
+   "fcf": -87.72,
+   "ocf": -24.22,
+   "dividends_paid": 24.25,
+   "buybacks": 14.25,
+   "cash": 356.2,
+   "lt_debt": 20.32,
+   "equity": 706.48,
+   "gross_margin": 57.1,
+   "op_margin": 10.52,
+   "net_margin": 8.24,
+   "fcf_margin": -7.01,
+   "pe": 11.06,
+   "ps": 0.91,
+   "ev_ebitda": 6.08,
+   "fcf_yield": -7.69,
+   "div_yield": 4.04,
+   "debt_equity": 0.58,
+   "debt_ebitda": 2.22,
+   "current_ratio": 1.26,
+   "quick_ratio": 0.78,
+   "roe": 12.93,
+   "roic": 14.51,
+   "payout": 23.51,
+   "buyback_yield": 0.16
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 1465,
+   "gross_profit": 853.05,
+   "operating_income": 206.87,
+   "net_income": 184.99,
+   "eps": 2.28,
+   "fcf": -69.12,
+   "ocf": 17.13,
+   "dividends_paid": 34.17,
+   "buybacks": 0.15,
+   "cash": 398.38,
+   "lt_debt": 15.44,
+   "equity": 856.02,
+   "gross_margin": 58.23,
+   "op_margin": 14.12,
+   "net_margin": 12.63,
+   "fcf_margin": -4.72,
+   "pe": 5.49,
+   "ps": 0.69,
+   "ev_ebitda": 4.26,
+   "fcf_yield": -6.81,
+   "div_yield": 7.74,
+   "debt_equity": 0.65,
+   "debt_ebitda": 2.12,
+   "current_ratio": 1.41,
+   "quick_ratio": 0.77,
+   "roe": 20.34,
+   "roic": 17.4,
+   "payout": 18.47,
+   "buyback_yield": 1.47
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 1034,
+   "gross_profit": 609.52,
+   "operating_income": 79.49,
+   "net_income": 92.85,
+   "eps": 1.15,
+   "fcf": 103.24,
+   "ocf": 167.88,
+   "dividends_paid": 58.95,
+   "buybacks": 4.64,
+   "cash": 455.96,
+   "lt_debt": 11.08,
+   "equity": 885.86,
+   "gross_margin": 58.93,
+   "op_margin": 7.69,
+   "net_margin": 8.98,
+   "fcf_margin": 9.98,
+   "pe": 7.66,
+   "ps": 0.69,
+   "ev_ebitda": 6.36,
+   "fcf_yield": 14.52,
+   "div_yield": 3.12,
+   "debt_equity": 0.47,
+   "debt_ebitda": 2.91,
+   "current_ratio": 1.68,
+   "quick_ratio": 1.21,
+   "roe": 3.38,
+   "roic": 4.41,
+   "payout": 63.49,
+   "buyback_yield": 0.33
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 848.62,
+   "gross_profit": 457.33,
+   "operating_income": -20.51,
+   "net_income": -42.95,
+   "eps": -0.53,
+   "fcf": 67.46,
+   "ocf": 121.28,
+   "dividends_paid": 115.1,
+   "buybacks": 2.85,
+   "cash": 292.36,
+   "lt_debt": 12.43,
+   "equity": 730.08,
+   "gross_margin": 53.89,
+   "op_margin": -2.42,
+   "net_margin": -5.06,
+   "fcf_margin": 7.95,
+   "pe": "",
+   "ps": 0.79,
+   "ev_ebitda": 14.59,
+   "fcf_yield": 10.1,
+   "div_yield": 2.48,
+   "debt_equity": 0.5,
+   "debt_ebitda": 8.87,
+   "current_ratio": 1.53,
+   "quick_ratio": 0.95,
+   "roe": -5.34,
+   "roic": -2.49,
+   "payout": "",
+   "buyback_yield": 0.14
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 894.05,
+   "gross_profit": 499.15,
+   "operating_income": -0.09,
+   "net_income": -39.54,
+   "eps": -0.49,
+   "fcf": -73.9,
+   "ocf": -17.91,
+   "dividends_paid": 15.88,
+   "buybacks": 7.95,
+   "cash": 289.61,
+   "lt_debt": 17.88,
+   "equity": 680.18,
+   "gross_margin": 55.83,
+   "op_margin": -0.01,
+   "net_margin": -4.42,
+   "fcf_margin": -8.27,
+   "pe": "",
+   "ps": 0.46,
+   "ev_ebitda": 2.57,
+   "fcf_yield": -17.78,
+   "div_yield": 3.85,
+   "debt_equity": 0.54,
+   "debt_ebitda": 4.37,
+   "current_ratio": 1.46,
+   "quick_ratio": 0.94,
+   "roe": -7.46,
+   "roic": -3.93,
+   "payout": "",
+   "buyback_yield": ""
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires du trimestre",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 146.6,
+   "prev_label": "T2 2026",
+   "prev": 282.7,
+   "yoy_label": "T3 2025",
+   "yoy": 170.7,
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires sur 9 mois",
+   "unit": "M€",
+   "q_label": "9 mois 2026",
+   "q": 595.8,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance sur 9 mois à changes constants",
+   "unit": "%",
+   "q_label": "9 mois 2026",
+   "q": 4.7,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires Moteur du trimestre",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 83.6,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 108.0,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel courant (semestre)",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": -0.2,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": -20.6,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel courant hors États-Unis arrêtés",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 9.0,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": -12.0,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net part du groupe (semestre)",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": -21.4,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": -24.8,
+   "good_when": "up"
+  },
+  {
+   "metric": "Cash-flow libre (semestre)",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": -24.3,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 14.3,
+   "good_when": "up"
+  },
+  {
+   "metric": "Trésorerie nette",
+   "unit": "M€",
+   "q_label": "30 juin 2026",
+   "q": 201.7,
+   "prev_label": "31 déc. 2025",
+   "prev": 248.0,
+   "yoy_label": "30 juin 2025",
+   "yoy": 257.9,
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Bénéteau",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": "",
+   "fwd_pe": 16.22,
+   "ps": 0.46,
+   "ev_sales": 0.24,
+   "ev_ebitda": 2.57,
+   "p_fcf": "",
+   "fcf_yield": -17.78,
+   "div_yield": 3.85,
+   "source": "calcul de cette analyse (cours du 13 nov. 2026, comptes des 12 mois à fin juin, trésorerie nette publiée) ; PER prévisionnel sur un BPA 2026 de 0,32 € (consensus relevé par ABC Bourse)"
+  },
+  {
+   "company": "Brunswick",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-01-15",
+   "pe": "",
+   "fwd_pe": 18.92,
+   "ps": 0.97,
+   "ev_sales": "",
+   "ev_ebitda": 11.86,
+   "p_fcf": 8.37,
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "stockanalysis.com (début 2026)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 894.05,
+   "rev_growth": 1.0,
+   "op_margin": 3.0,
+   "tax_rate": 27.0,
+   "da_pct": 6.5,
+   "capex_pct": 6.5,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 11.0,
+   "terminal_g": 1.5,
+   "rationale": "Pas de reprise du nautisme : croissance de 1 % par an et marge opérationnelle de 3 %, à peine au-dessus de l'équilibre actuel ; taux d'actualisation de 11 % pour une petite valeur cyclique."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 894.05,
+   "rev_growth": 5.0,
+   "op_margin": 5.5,
+   "tax_rate": 27.0,
+   "da_pct": 6.5,
+   "capex_pct": 6.5,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 10.0,
+   "terminal_g": 2.0,
+   "rationale": "Reprise progressive après le creux de 2025-2026 : croissance de 5 % par an (UBS prévoit 976 M€ de ventes en 2027) et marge opérationnelle de 5,5 %, moins de la moitié du pic de 2023 (14 %)."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 894.05,
+   "rev_growth": 8.0,
+   "op_margin": 9.0,
+   "tax_rate": 27.0,
+   "da_pct": 6.5,
+   "capex_pct": 6.5,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 9.5,
+   "terminal_g": 2.5,
+   "rationale": "Les 24 nouveautés relancent la demande et les concessionnaires reconstituent leurs stocks : croissance de 8 % par an et marge de 9 %, proche de 2021."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 4,
+   "peer1": "Brunswick",
+   "peer1_score": 4,
+   "peer2": "Ferretti",
+   "peer2_score": 4,
+   "comment": "Bénéteau, Jeanneau, Lagoon et Prestige sont des références mondiales, notamment dans la voile et les catamarans."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 1,
+   "peer1": "Brunswick",
+   "peer1_score": 2,
+   "peer2": "Ferretti",
+   "peer2_score": 1,
+   "comment": "Un acheteur de bateau peut changer de marque à chaque achat ; la fidélité tient surtout au réseau de concessionnaires."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 2,
+   "peer1": "Brunswick",
+   "peer1_score": 2,
+   "peer2": "Ferretti",
+   "peer2_score": 2,
+   "comment": "Réseau mondial de concessionnaires et marché de l'occasion dense, sans véritable effet de réseau."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 2,
+   "peer1": "Brunswick",
+   "peer1_score": 2,
+   "peer2": "Ferretti",
+   "peer2_score": 3,
+   "comment": "Faible en bas de cycle : les concessionnaires réduisent leurs stocks et réclament des remises."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 4,
+   "peer1": "Brunswick",
+   "peer1_score": 4,
+   "peer2": "Ferretti",
+   "peer2_score": 3,
+   "comment": "Le groupe se présente comme numéro un mondial de la voile et des yachts de 12 à 24 mètres, avec un réseau de concessionnaires mondial."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 2,
+   "peer1": "Brunswick",
+   "peer1_score": 3,
+   "peer2": "Ferretti",
+   "peer2_score": 2,
+   "comment": "Savoir-faire de conception et rythme élevé de nouveautés (24 lancements prévus en 2026), sans protection forte."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 3,
+   "peer1": "Brunswick",
+   "peer1_score": 3,
+   "peer2": "Ferretti",
+   "peer2_score": 3,
+   "comment": "Échelle industrielle en France et en Europe, mais une partie des usines reste sous-utilisée tant que les volumes n'ont pas rebondi."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Un pari de retournement sur un leader mondial au plus bas",
+   "text": "Bénéteau est un leader mondial du bateau de plaisance, détenu à 54 % par la famille, qui traverse le pire du cycle : ventes passées de 1,47 Md€ en 2023 à 849 M€ en 2025, pertes nettes, et un titre tombé d'environ 8,3 € fin 2025 à 5,19 €, au plus bas depuis plus de 15 ans. La société vaut à peine plus que sa trésorerie nette et une petite part de ses capitaux propres ; la question est de savoir quand la demande repartira. Le troisième trimestre 2026 (−14,1 %) montre que ce n'est pas encore le cas.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une trésorerie nette solide",
+   "text": "201,7 M€ au 30 juin 2026, soit environ la moitié de la capitalisation boursière, après 22 M€ rendus aux actionnaires sur le semestre.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un retour à l'équilibre opérationnel",
+   "text": "Résultat opérationnel courant de −0,2 M€ au 1er semestre 2026 contre −20,6 M€ un an plus tôt ; hors activités américaines arrêtées, il redevient positif à 9 M€.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des pertes américaines coupées",
+   "text": "Arrêt de l'usine de Cadillac (Michigan) et cession prévue des marques Four Winns, Glastron et Scarab Jet, qui ont perdu près de 30 M€ en 2024-2025.",
+   "status": "Fait confirmé",
+   "source": "Annonces du 15 juin 2026 ; Boat Industry, ITBoat, Marine Industry News ; Zonebourse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des ventes finales qui résistent",
+   "text": "Ventes aux clients finaux en hausse de près de 15 % au T2 2026, au-dessus du marché, et 24 nouveautés prévues sur la saison.",
+   "status": "Fait confirmé",
+   "source": "Figaro Nautisme (28 juil. 2026) ; Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation de bas de cycle",
+   "text": "Environ 0,46 fois le chiffre d'affaires et 0,6 fois les capitaux propres au cours de 5,19 €, contre 0,7 à 0,95 fois les ventes entre 2021 et 2024.",
+   "status": "Fait confirmé",
+   "source": "Calcul de cette analyse ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une demande qui rechute",
+   "text": "Chiffre d'affaires du T3 2026 en baisse de 14,1 %, à 146,6 M€, sous les 187 M€ attendus par l'analyste recensé ; le Moteur chute de 22,6 %. Le groupe invoque la baisse des commandes depuis le conflit au Moyen-Orient.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires du T3 2026 (4 nov. 2026) ; Zonebourse, Idéal Investisseur, Boursier.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des pertes nettes",
+   "text": "−43 M€ en 2025 et −21,4 M€ au 1er semestre 2026, dont 30 M€ d'éléments non récurrents liés au retrait américain.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un cash-flow redevenu négatif",
+   "text": "Cash-flow libre de −24,3 M€ au 1er semestre 2026 et d'environ −74 M€ sur 12 mois selon stockanalysis.com ; la trésorerie nette a baissé de 56 M€ en un an.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Pas de restockage visible",
+   "text": "Selon Portzamparc, le haut de la prévision 2026 supposerait un restockage des concessionnaires au T4, sans signe tangible à ce stade ; UBS a abaissé son objectif à 6,30 €.",
+   "status": "Fait confirmé",
+   "source": "Zonebourse (24-25 sept. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Cycle du nautisme",
+   "text": "Achat discrétionnaire très sensible aux taux, au moral des ménages aisés et aux crises géopolitiques ; les ventes ont baissé de plus de 40 % entre 2023 et 2025.",
+   "status": "Risque significatif",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Moyen-Orient et prix de l'énergie",
+   "text": "Le conflit déclenché en mars 2026 a freiné les commandes ; un carburant cher pèse aussi sur l'usage des bateaux à moteur.",
+   "status": "Risque significatif",
+   "source": "Chiffre d'affaires du T3 2026 (4 nov. 2026) ; Zonebourse, Idéal Investisseur, Boursier.com ; Annonces du 15 juin 2026 ; Boat Industry, ITBoat, Marine Industry News"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Concessionnaires",
+   "text": "Les distributeurs gèrent prudemment leurs stocks : la production peut rester basse même si les ventes finales tiennent.",
+   "status": "Risque modéré",
+   "source": "Fortuneo (juil. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Faible liquidité du titre",
+   "text": "Petite capitalisation (environ 410 M€) et flottant d'environ 42 % : les mouvements de cours peuvent être brutaux.",
+   "status": "Risque modéré",
+   "source": "Rapport financier annuel 2025 et rapport d'activité 2025 du Groupe Beneteau"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Change et États-Unis",
+   "text": "L'Amérique du Nord reste un débouché majeur, exposé au dollar et aux droits de douane.",
+   "status": "Risque modéré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cycle très marqué",
+   "text": "Chiffre d'affaires de 1 227 M€ en 2021, 1 465 M€ en 2023, 849 M€ en 2025 et 894 M€ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge opérationnelle effacée",
+   "text": "8,1 % en 2021, 14,1 % en 2023, −2,4 % en 2025 et environ 0 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge brute qui tient",
+   "text": "Entre 53 et 59 % sur toute la période : le problème vient des volumes et de l'absorption des coûts fixes, pas des prix.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre irrégulier",
+   "text": "172 M€ en 2021, négatif en 2022 et 2023 (hausse des stocks), 103 M€ en 2024, 67 M€ en 2025 puis négatif sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des capitaux propres en baisse",
+   "text": "886 M€ fin 2024, 730 M€ fin 2025 et 680 M€ au 30 juin 2026, après un dividende exceptionnel de 100 M€ en 2025 et les pertes.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; rapport semestriel 2025"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La définition de la trésorerie nette",
+   "text": "201,7 M€ selon le groupe, mais une dette nette de 75 M€ selon stockanalysis.com : quels passifs financiers expliquent l'écart ?",
+   "status": "À creuser",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le prix de cession des marques américaines",
+   "text": "Montant obtenu, coûts de fermeture restants et éventuelles dépréciations supplémentaires.",
+   "status": "À creuser",
+   "source": "Annonces du 15 juin 2026 ; Boat Industry, ITBoat, Marine Industry News"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les prises de commandes de la saison 2027",
+   "text": "Accueil des nouveautés présentées à Cannes et aux salons d'automne.",
+   "status": "À creuser",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les stocks des concessionnaires",
+   "text": "Niveau des stocks dans le réseau et capacité à absorber une hausse de production.",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Prévision tenue grâce au T4",
+   "text": "Atteindre 860 à 900 M€ en 2026 suppose environ 265 à 305 M€ au T4, contre 146,6 M€ au T3.",
+   "status": "Point de vigilance",
+   "source": "Calcul de cette analyse ; Chiffre d'affaires du T3 2026 (4 nov. 2026) ; Zonebourse, Idéal Investisseur, Boursier.com"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écart sur l'endettement",
+   "text": "La trésorerie nette publiée (201,7 M€) diffère fortement de la dette nette calculée par stockanalysis.com (75 M€).",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "EBITDA gonflé par des dépréciations",
+   "text": "Les 83 M€ d'EBITDA sur 12 mois intègrent des dépréciations liées aux États-Unis : le multiple de 2,5 fois l'EBITDA est trompeur.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dividende réduit",
+   "text": "0,20 € proposé au titre de 2025, contre 0,22 € au titre de 2024 (hors dividende exceptionnel de 2025).",
+   "status": "Fait confirmé",
+   "source": "Rendement Bourse ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Ventes d'initiés",
+   "text": "Les transactions des dirigeants déclarées à l'AMF n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Bon marché sur les actifs, cher sur les bénéfices",
+   "text": "Au cours de 5,19 €, Bénéteau vaut environ 410 M€, dont près de la moitié en trésorerie nette, soit 0,46 fois les ventes et 0,6 fois les capitaux propres. Mais le bénéfice attendu pour 2026 est faible (0,32 € par action selon le consensus, soit environ 16 fois). Le scénario central de cette analyse, qui suppose une reprise lente, donne environ 8 € ; sans reprise, la valeur est proche du cours.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; ABC Bourse"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Brunswick, leader américain, se payait environ 1 fois ses ventes et 19 fois ses bénéfices attendus début 2026 selon stockanalysis.com : Bénéteau est deux fois moins cher sur les ventes.",
+   "status": "Donnée partielle",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Multiples de bas de cycle",
+   "text": "Le PER et l'EBITDA ne sont pas représentatifs au creux du cycle ; le rapport cours sur capitaux propres et la trésorerie nette sont plus parlants.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Portzamparc vise 8 € (renforcer) et UBS 6,30 € (neutre) ; la moyenne relevée par Saxo est d'environ 8,2 € (juillet 2026).",
+   "status": "Donnée à relativiser",
+   "source": "Zonebourse ; Saxo"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Chiffre d'affaires annuel 2026, début février 2027",
+   "text": "Le T4 dira si la prévision de 860 à 900 M€ est tenue.",
+   "status": "Prochaine échéance",
+   "source": "Chiffre d'affaires du T3 2026 (4 nov. 2026) ; Zonebourse, Idéal Investisseur, Boursier.com"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Cession des marques américaines",
+   "text": "Une vente rapide arrêterait les pertes et pourrait rapporter un peu de cash.",
+   "status": "Prochaine échéance",
+   "source": "Annonces du 15 juin 2026 ; Boat Industry, ITBoat, Marine Industry News"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Salons d'automne et de début 2027",
+   "text": "Commandes pour la saison 2027 après les 24 nouveautés.",
+   "status": "Partiellement intégré",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Baisse des taux",
+   "text": "Le financement des bateaux devient moins cher ; un soutien possible à la demande.",
+   "status": "Partiellement intégré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une nouvelle baisse des ventes en 2027 et une trésorerie nette qui fond sous 150 M€.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Retour à un résultat opérationnel courant positif hors États-Unis, succès des nouveautés et ventes finales supérieures au marché.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "2026 : croissance des ventes de 4 à 9 % hors activités américaines arrêtées, soit 860 à 900 M€ au total, et résultat opérationnel courant positif hors États-Unis ; confirmées le 4 novembre.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com ; Chiffre d'affaires du T3 2026 (4 nov. 2026) ; Zonebourse, Idéal Investisseur, Boursier.com"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Voile et catamarans (Lagoon, Excess), 24 nouveautés, Europe (+14,5 % au 1er semestre).",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com ; Fortuneo"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Attentisme des clients depuis le conflit au Moyen-Orient, baisse des commandes et prudence des concessionnaires.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (4 nov. 2026) ; Zonebourse, Idéal Investisseur, Boursier.com"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Pas d'objectif chiffré de marge ni de prévision pour 2027.",
+   "status": "Non publié",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Combatif sur les produits, prudent sur le marché ; lecture à partir de résumés de presse.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Chiffre d'affaires annuel début février 2027, puis résultats annuels en mars.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Un contrôle familial",
+   "text": "BERI 21, holding de la famille Bénéteau, détient 54,36 % du capital ; le public 42,42 % et l'autocontrôle 3,22 %.",
+   "status": "Fait confirmé",
+   "source": "Rapport financier annuel 2025 et rapport d'activité 2025 du Groupe Beneteau"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Rachats d'actions",
+   "text": "Mandats de rachat d'avril et de juin 2026 (jusqu'à 400 000 actions) destinés surtout aux plans d'actions gratuites ; 6 M€ rachetés au 1er semestre.",
+   "status": "Routine",
+   "source": "AMF ; Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Dirigeants",
+   "text": "Les transactions individuelles déclarées à l'AMF n'ont pas été passées en revue ; le directoire a été remanié en juin 2026.",
+   "status": "Non vérifié",
+   "source": "MarketScreener"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "Avec 54 % du capital, la famille décide seule : une offre de rachat ou une augmentation de capital dépendrait de sa volonté.",
+   "status": "Hypothèse",
+   "source": "Rapport financier annuel 2025 et rapport d'activité 2025 du Groupe Beneteau"
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "La demande repart en 2027, les concessionnaires restockent et la marge revient vers 9 % : le titre pourrait retrouver 10 € ou plus.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Reprise lente à partir de 2027, marge de 5 à 6 % ; la trésorerie nette limite le risque de baisse.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Pas de reprise avant 2028, nouvelles pertes et trésorerie en baisse ; le titre resterait autour de sa valeur de trésorerie et d'actifs.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Chiffre d'affaires trimestriel",
+   "text": "146,6 M€ au T3 2026 (−14,1 %) ; le T4 doit atteindre au moins 265 M€.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (4 nov. 2026) ; Zonebourse, Idéal Investisseur, Boursier.com"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Trésorerie nette",
+   "text": "201,7 M€ au 30 juin 2026.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Résultat opérationnel courant",
+   "text": "Équilibre au 1er semestre 2026 ; positif hors États-Unis attendu sur l'année.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Activité Moteur",
+   "text": "−22,6 % au T3 2026 : premier indicateur de la demande.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (4 nov. 2026) ; Zonebourse, Idéal Investisseur, Boursier.com"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cession américaine",
+   "text": "Calendrier et prix de vente des trois marques.",
+   "status": "",
+   "source": "Annonces du 15 juin 2026 ; Boat Industry, ITBoat, Marine Industry News"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "les commandes de la saison 2027 progressent nettement et que le T4 2026 atteint le haut de la prévision : le marché anticiperait alors la reprise.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "les ventes reculent encore en 2027 et que les pertes entament la trésorerie nette.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Des marques fortes dans un métier cyclique",
+   "text": "Bénéteau dispose de marques reconnues et d'une position de premier plan dans la voile et les catamarans, mais l'achat d'un bateau reste discrétionnaire et les clients changent facilement de marque. L'avantage concurrentiel protège la part de marché, pas les marges en bas de cycle.",
+   "status": "Opinion de l'analyse",
+   "source": "Rapport financier annuel 2025 et rapport d'activité 2025 du Groupe Beneteau"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Trésorerie nette retenue",
+   "text": "201,7 M€ au 30 juin 2026, définition du groupe ; avec la dette nette de 75 M€ calculée par stockanalysis.com, chaque scénario perdrait environ 3,4 € par action.",
+   "status": "Hypothèse",
+   "source": "Résultats du 1er semestre 2026 (23 sept. 2026) ; Zonebourse, ABC Bourse, Figaro Nautisme, Boursier.com ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Valeur très sensible à la marge",
+   "text": "Un point de marge opérationnelle ou d'investissements change la valeur d'environ 1 à 1,5 € par action ; les hypothèses de reprise sont incertaines.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Résultat",
+   "text": "Environ 5 € (pessimiste), 8 € (central) et 15 € (optimiste) par action, contre 5,19 € de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

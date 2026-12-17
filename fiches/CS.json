@@ -1,0 +1,1908 @@
+{
+ "company": {
+  "ticker": "CS",
+  "name": "AXA",
+  "initials": "AX",
+  "listing": "Euronext Paris : CS",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "France",
+  "tag": "Éligible PEA",
+  "sector": "Assurance",
+  "price_basis": "Cours en euros reconstitués à partir du certificat américain AXAHY (1 certificat pour 1 action), non ajustés des dividendes, convertis au taux moyen mensuel euro-dollar, de janvier 2008 à octobre 2026 ; le dernier point est la clôture de Paris du 13 novembre 2026 (47,10 €, ABC Bourse).",
+  "shares_m": 2091,
+  "net_debt_m": 0,
+  "verdict": "Positif prudent",
+  "verdict_line": "Rendement élevé et croissance régulière, mais le cours a déjà beaucoup monté",
+  "fund_note": "Exercices civils. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec les multiples recalculés au cours de 47,10 €. Pour un assureur, marge brute, cash-flow libre, EBITDA et ratios de liquidité n'ont pas de sens : ils sont laissés vides. Le chiffre d'affaires de stockanalysis.com (revenus d'assurance selon IFRS 17, 94,7 Md€ en 2025) est inférieur aux primes brutes publiées par le groupe (115,5 Md€). Le bénéfice net 2025 inclut la plus-value de cession d'AXA IM ; le résultat opérationnel publié par le groupe (8,4 Md€ en 2025) mesure mieux la rentabilité courante. Les comptes 2021 sont antérieurs à IFRS 17 et peu comparables. Dividendes et rachats de 2025 non disponibles dans la source."
+ },
+ "prices": [
+  {
+   "date": "2008-01-01",
+   "close": 23.3
+  },
+  {
+   "date": "2008-02-01",
+   "close": 22.81
+  },
+  {
+   "date": "2008-03-01",
+   "close": 23.27
+  },
+  {
+   "date": "2008-04-01",
+   "close": 23.52
+  },
+  {
+   "date": "2008-05-01",
+   "close": 22.75
+  },
+  {
+   "date": "2008-06-01",
+   "close": 18.91
+  },
+  {
+   "date": "2008-07-01",
+   "close": 18.65
+  },
+  {
+   "date": "2008-08-01",
+   "close": 21.34
+  },
+  {
+   "date": "2008-09-01",
+   "close": 22.77
+  },
+  {
+   "date": "2008-10-01",
+   "close": 14.1
+  },
+  {
+   "date": "2008-11-01",
+   "close": 14.84
+  },
+  {
+   "date": "2008-12-01",
+   "close": 16.63
+  },
+  {
+   "date": "2009-01-01",
+   "close": 12.16
+  },
+  {
+   "date": "2009-02-01",
+   "close": 7.1
+  },
+  {
+   "date": "2009-03-01",
+   "close": 9.18
+  },
+  {
+   "date": "2009-04-01",
+   "close": 13.02
+  },
+  {
+   "date": "2009-05-01",
+   "close": 13.81
+  },
+  {
+   "date": "2009-06-01",
+   "close": 13.53
+  },
+  {
+   "date": "2009-07-01",
+   "close": 15.0
+  },
+  {
+   "date": "2009-08-01",
+   "close": 16.03
+  },
+  {
+   "date": "2009-09-01",
+   "close": 18.56
+  },
+  {
+   "date": "2009-10-01",
+   "close": 16.73
+  },
+  {
+   "date": "2009-11-01",
+   "close": 16.61
+  },
+  {
+   "date": "2009-12-01",
+   "close": 16.24
+  },
+  {
+   "date": "2010-01-01",
+   "close": 14.43
+  },
+  {
+   "date": "2010-02-01",
+   "close": 14.71
+  },
+  {
+   "date": "2010-03-01",
+   "close": 16.24
+  },
+  {
+   "date": "2010-04-01",
+   "close": 14.28
+  },
+  {
+   "date": "2010-05-01",
+   "close": 13.13
+  },
+  {
+   "date": "2010-06-01",
+   "close": 12.48
+  },
+  {
+   "date": "2010-07-01",
+   "close": 14.4
+  },
+  {
+   "date": "2010-08-01",
+   "close": 11.97
+  },
+  {
+   "date": "2010-09-01",
+   "close": 13.26
+  },
+  {
+   "date": "2010-10-01",
+   "close": 13.11
+  },
+  {
+   "date": "2010-11-01",
+   "close": 10.5
+  },
+  {
+   "date": "2010-12-01",
+   "close": 12.59
+  },
+  {
+   "date": "2011-01-01",
+   "close": 15.89
+  },
+  {
+   "date": "2011-02-01",
+   "close": 15.33
+  },
+  {
+   "date": "2011-03-01",
+   "close": 14.94
+  },
+  {
+   "date": "2011-04-01",
+   "close": 15.5
+  },
+  {
+   "date": "2011-05-01",
+   "close": 14.97
+  },
+  {
+   "date": "2011-06-01",
+   "close": 15.82
+  },
+  {
+   "date": "2011-07-01",
+   "close": 13.1
+  },
+  {
+   "date": "2011-08-01",
+   "close": 11.09
+  },
+  {
+   "date": "2011-09-01",
+   "close": 9.57
+  },
+  {
+   "date": "2011-10-01",
+   "close": 11.76
+  },
+  {
+   "date": "2011-11-01",
+   "close": 10.67
+  },
+  {
+   "date": "2011-12-01",
+   "close": 9.78
+  },
+  {
+   "date": "2012-01-01",
+   "close": 11.81
+  },
+  {
+   "date": "2012-02-01",
+   "close": 12.22
+  },
+  {
+   "date": "2012-03-01",
+   "close": 12.55
+  },
+  {
+   "date": "2012-04-01",
+   "close": 10.77
+  },
+  {
+   "date": "2012-05-01",
+   "close": 8.84
+  },
+  {
+   "date": "2012-06-01",
+   "close": 10.61
+  },
+  {
+   "date": "2012-07-01",
+   "close": 9.89
+  },
+  {
+   "date": "2012-08-01",
+   "close": 11.61
+  },
+  {
+   "date": "2012-09-01",
+   "close": 11.56
+  },
+  {
+   "date": "2012-10-01",
+   "close": 12.28
+  },
+  {
+   "date": "2012-11-01",
+   "close": 12.83
+  },
+  {
+   "date": "2012-12-01",
+   "close": 13.89
+  },
+  {
+   "date": "2013-01-01",
+   "close": 13.87
+  },
+  {
+   "date": "2013-02-01",
+   "close": 12.95
+  },
+  {
+   "date": "2013-03-01",
+   "close": 13.32
+  },
+  {
+   "date": "2013-04-01",
+   "close": 14.32
+  },
+  {
+   "date": "2013-05-01",
+   "close": 15.42
+  },
+  {
+   "date": "2013-06-01",
+   "close": 14.92
+  },
+  {
+   "date": "2013-07-01",
+   "close": 16.86
+  },
+  {
+   "date": "2013-08-01",
+   "close": 16.29
+  },
+  {
+   "date": "2013-09-01",
+   "close": 17.29
+  },
+  {
+   "date": "2013-10-01",
+   "close": 18.33
+  },
+  {
+   "date": "2013-11-01",
+   "close": 19.48
+  },
+  {
+   "date": "2013-12-01",
+   "close": 20.35
+  },
+  {
+   "date": "2014-01-01",
+   "close": 19.32
+  },
+  {
+   "date": "2014-02-01",
+   "close": 18.99
+  },
+  {
+   "date": "2014-03-01",
+   "close": 18.8
+  },
+  {
+   "date": "2014-04-01",
+   "close": 18.18
+  },
+  {
+   "date": "2014-05-01",
+   "close": 18.04
+  },
+  {
+   "date": "2014-06-01",
+   "close": 17.64
+  },
+  {
+   "date": "2014-07-01",
+   "close": 16.99
+  },
+  {
+   "date": "2014-08-01",
+   "close": 18.68
+  },
+  {
+   "date": "2014-09-01",
+   "close": 19.1
+  },
+  {
+   "date": "2014-10-01",
+   "close": 18.31
+  },
+  {
+   "date": "2014-11-01",
+   "close": 19.35
+  },
+  {
+   "date": "2014-12-01",
+   "close": 18.57
+  },
+  {
+   "date": "2015-01-01",
+   "close": 20.26
+  },
+  {
+   "date": "2015-02-01",
+   "close": 22.36
+  },
+  {
+   "date": "2015-03-01",
+   "close": 23.33
+  },
+  {
+   "date": "2015-04-01",
+   "close": 23.27
+  },
+  {
+   "date": "2015-05-01",
+   "close": 22.68
+  },
+  {
+   "date": "2015-06-01",
+   "close": 22.49
+  },
+  {
+   "date": "2015-07-01",
+   "close": 23.92
+  },
+  {
+   "date": "2015-08-01",
+   "close": 22.56
+  },
+  {
+   "date": "2015-09-01",
+   "close": 21.67
+  },
+  {
+   "date": "2015-10-01",
+   "close": 23.78
+  },
+  {
+   "date": "2015-11-01",
+   "close": 25.17
+  },
+  {
+   "date": "2015-12-01",
+   "close": 25.09
+  },
+  {
+   "date": "2016-01-01",
+   "close": 22.66
+  },
+  {
+   "date": "2016-02-01",
+   "close": 19.73
+  },
+  {
+   "date": "2016-03-01",
+   "close": 21.02
+  },
+  {
+   "date": "2016-04-01",
+   "close": 22.32
+  },
+  {
+   "date": "2016-05-01",
+   "close": 22.1
+  },
+  {
+   "date": "2016-06-01",
+   "close": 17.91
+  },
+  {
+   "date": "2016-07-01",
+   "close": 18.36
+  },
+  {
+   "date": "2016-08-01",
+   "close": 18.75
+  },
+  {
+   "date": "2016-09-01",
+   "close": 18.86
+  },
+  {
+   "date": "2016-10-01",
+   "close": 20.51
+  },
+  {
+   "date": "2016-11-01",
+   "close": 21.77
+  },
+  {
+   "date": "2016-12-01",
+   "close": 23.9
+  },
+  {
+   "date": "2017-01-01",
+   "close": 23.16
+  },
+  {
+   "date": "2017-02-01",
+   "close": 22.09
+  },
+  {
+   "date": "2017-03-01",
+   "close": 24.05
+  },
+  {
+   "date": "2017-04-01",
+   "close": 24.84
+  },
+  {
+   "date": "2017-05-01",
+   "close": 24.3
+  },
+  {
+   "date": "2017-06-01",
+   "close": 24.53
+  },
+  {
+   "date": "2017-07-01",
+   "close": 25.56
+  },
+  {
+   "date": "2017-08-01",
+   "close": 24.48
+  },
+  {
+   "date": "2017-09-01",
+   "close": 25.28
+  },
+  {
+   "date": "2017-10-01",
+   "close": 25.69
+  },
+  {
+   "date": "2017-11-01",
+   "close": 25.73
+  },
+  {
+   "date": "2017-12-01",
+   "close": 25.06
+  },
+  {
+   "date": "2018-01-01",
+   "close": 26.97
+  },
+  {
+   "date": "2018-02-01",
+   "close": 25.4
+  },
+  {
+   "date": "2018-03-01",
+   "close": 21.55
+  },
+  {
+   "date": "2018-04-01",
+   "close": 23.33
+  },
+  {
+   "date": "2018-05-01",
+   "close": 21.25
+  },
+  {
+   "date": "2018-06-01",
+   "close": 20.86
+  },
+  {
+   "date": "2018-07-01",
+   "close": 21.62
+  },
+  {
+   "date": "2018-08-01",
+   "close": 21.84
+  },
+  {
+   "date": "2018-09-01",
+   "close": 22.93
+  },
+  {
+   "date": "2018-10-01",
+   "close": 21.73
+  },
+  {
+   "date": "2018-11-01",
+   "close": 21.43
+  },
+  {
+   "date": "2018-12-01",
+   "close": 18.8
+  },
+  {
+   "date": "2019-01-01",
+   "close": 20.32
+  },
+  {
+   "date": "2019-02-01",
+   "close": 22.28
+  },
+  {
+   "date": "2019-03-01",
+   "close": 22.27
+  },
+  {
+   "date": "2019-04-01",
+   "close": 23.54
+  },
+  {
+   "date": "2019-05-01",
+   "close": 21.95
+  },
+  {
+   "date": "2019-06-01",
+   "close": 23.18
+  },
+  {
+   "date": "2019-07-01",
+   "close": 22.34
+  },
+  {
+   "date": "2019-08-01",
+   "close": 20.57
+  },
+  {
+   "date": "2019-09-01",
+   "close": 23.05
+  },
+  {
+   "date": "2019-10-01",
+   "close": 23.87
+  },
+  {
+   "date": "2019-11-01",
+   "close": 24.54
+  },
+  {
+   "date": "2019-12-01",
+   "close": 25.32
+  },
+  {
+   "date": "2020-01-01",
+   "close": 23.91
+  },
+  {
+   "date": "2020-02-01",
+   "close": 21.16
+  },
+  {
+   "date": "2020-03-01",
+   "close": 15.65
+  },
+  {
+   "date": "2020-04-01",
+   "close": 16.18
+  },
+  {
+   "date": "2020-05-01",
+   "close": 16.76
+  },
+  {
+   "date": "2020-06-01",
+   "close": 18.55
+  },
+  {
+   "date": "2020-07-01",
+   "close": 17.36
+  },
+  {
+   "date": "2020-08-01",
+   "close": 17.24
+  },
+  {
+   "date": "2020-09-01",
+   "close": 15.72
+  },
+  {
+   "date": "2020-10-01",
+   "close": 13.68
+  },
+  {
+   "date": "2020-11-01",
+   "close": 19.77
+  },
+  {
+   "date": "2020-12-01",
+   "close": 19.68
+  },
+  {
+   "date": "2021-01-01",
+   "close": 18.14
+  },
+  {
+   "date": "2021-02-01",
+   "close": 20.77
+  },
+  {
+   "date": "2021-03-01",
+   "close": 22.74
+  },
+  {
+   "date": "2021-04-01",
+   "close": 23.61
+  },
+  {
+   "date": "2021-05-01",
+   "close": 22.9
+  },
+  {
+   "date": "2021-06-01",
+   "close": 21.12
+  },
+  {
+   "date": "2021-07-01",
+   "close": 21.97
+  },
+  {
+   "date": "2021-08-01",
+   "close": 23.86
+  },
+  {
+   "date": "2021-09-01",
+   "close": 23.77
+  },
+  {
+   "date": "2021-10-01",
+   "close": 25.09
+  },
+  {
+   "date": "2021-11-01",
+   "close": 24.12
+  },
+  {
+   "date": "2021-12-01",
+   "close": 26.34
+  },
+  {
+   "date": "2022-01-01",
+   "close": 27.97
+  },
+  {
+   "date": "2022-02-01",
+   "close": 23.72
+  },
+  {
+   "date": "2022-03-01",
+   "close": 26.47
+  },
+  {
+   "date": "2022-04-01",
+   "close": 24.18
+  },
+  {
+   "date": "2022-05-01",
+   "close": 23.93
+  },
+  {
+   "date": "2022-06-01",
+   "close": 21.57
+  },
+  {
+   "date": "2022-07-01",
+   "close": 22.71
+  },
+  {
+   "date": "2022-08-01",
+   "close": 23.34
+  },
+  {
+   "date": "2022-09-01",
+   "close": 22.0
+  },
+  {
+   "date": "2022-10-01",
+   "close": 25.05
+  },
+  {
+   "date": "2022-11-01",
+   "close": 27.74
+  },
+  {
+   "date": "2022-12-01",
+   "close": 26.31
+  },
+  {
+   "date": "2023-01-01",
+   "close": 29.01
+  },
+  {
+   "date": "2023-02-01",
+   "close": 29.47
+  },
+  {
+   "date": "2023-03-01",
+   "close": 28.54
+  },
+  {
+   "date": "2023-04-01",
+   "close": 29.76
+  },
+  {
+   "date": "2023-05-01",
+   "close": 26.03
+  },
+  {
+   "date": "2023-06-01",
+   "close": 27.31
+  },
+  {
+   "date": "2023-07-01",
+   "close": 27.86
+  },
+  {
+   "date": "2023-08-01",
+   "close": 27.59
+  },
+  {
+   "date": "2023-09-01",
+   "close": 27.87
+  },
+  {
+   "date": "2023-10-01",
+   "close": 28.04
+  },
+  {
+   "date": "2023-11-01",
+   "close": 28.88
+  },
+  {
+   "date": "2023-12-01",
+   "close": 29.96
+  },
+  {
+   "date": "2024-01-01",
+   "close": 30.68
+  },
+  {
+   "date": "2024-02-01",
+   "close": 32.94
+  },
+  {
+   "date": "2024-03-01",
+   "close": 34.59
+  },
+  {
+   "date": "2024-04-01",
+   "close": 32.13
+  },
+  {
+   "date": "2024-05-01",
+   "close": 33.4
+  },
+  {
+   "date": "2024-06-01",
+   "close": 30.46
+  },
+  {
+   "date": "2024-07-01",
+   "close": 32.37
+  },
+  {
+   "date": "2024-08-01",
+   "close": 34.55
+  },
+  {
+   "date": "2024-09-01",
+   "close": 34.77
+  },
+  {
+   "date": "2024-10-01",
+   "close": 34.37
+  },
+  {
+   "date": "2024-11-01",
+   "close": 32.78
+  },
+  {
+   "date": "2024-12-01",
+   "close": 33.98
+  },
+  {
+   "date": "2025-01-01",
+   "close": 36.51
+  },
+  {
+   "date": "2025-02-01",
+   "close": 37.03
+  },
+  {
+   "date": "2025-03-01",
+   "close": 39.52
+  },
+  {
+   "date": "2025-04-01",
+   "close": 42.23
+  },
+  {
+   "date": "2025-05-01",
+   "close": 41.94
+  },
+  {
+   "date": "2025-06-01",
+   "close": 42.59
+  },
+  {
+   "date": "2025-07-01",
+   "close": 41.72
+  },
+  {
+   "date": "2025-08-01",
+   "close": 40.09
+  },
+  {
+   "date": "2025-09-01",
+   "close": 40.84
+  },
+  {
+   "date": "2025-10-01",
+   "close": 37.28
+  },
+  {
+   "date": "2025-11-01",
+   "close": 39.11
+  },
+  {
+   "date": "2025-12-01",
+   "close": 41.23
+  },
+  {
+   "date": "2026-01-01",
+   "close": 38.86
+  },
+  {
+   "date": "2026-02-01",
+   "close": 41.26
+  },
+  {
+   "date": "2026-03-01",
+   "close": 38.38
+  },
+  {
+   "date": "2026-04-01",
+   "close": 41.07
+  },
+  {
+   "date": "2026-05-01",
+   "close": 39.42
+  },
+  {
+   "date": "2026-06-01",
+   "close": 43.63
+  },
+  {
+   "date": "2026-07-01",
+   "close": 45.4
+  },
+  {
+   "date": "2026-08-01",
+   "close": 43.05
+  },
+  {
+   "date": "2026-09-01",
+   "close": 41.6
+  },
+  {
+   "date": "2026-10-01",
+   "close": 42.39
+  },
+  {
+   "date": "2026-11-01",
+   "close": 47.1
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 122171,
+   "gross_profit": "",
+   "operating_income": 9733,
+   "net_income": 7100,
+   "eps": 2.97,
+   "fcf": "",
+   "ocf": "",
+   "dividends_paid": 3754,
+   "buybacks": 1309,
+   "cash": 25051,
+   "lt_debt": "",
+   "equity": 71135,
+   "gross_margin": "",
+   "op_margin": 7.97,
+   "net_margin": 5.81,
+   "fcf_margin": "",
+   "pe": 8.87,
+   "ps": 0.51,
+   "ev_ebitda": "",
+   "fcf_yield": "",
+   "div_yield": 5.85,
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 9.98,
+   "roic": "",
+   "payout": 51.47,
+   "buyback_yield": -0.04
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 86793,
+   "gross_profit": "",
+   "operating_income": 7416,
+   "net_income": 4879,
+   "eps": 2.12,
+   "fcf": "",
+   "ocf": "",
+   "dividends_paid": 3966,
+   "buybacks": 3987,
+   "cash": 26167,
+   "lt_debt": "",
+   "equity": 46072,
+   "gross_margin": "",
+   "op_margin": 8.54,
+   "net_margin": 5.62,
+   "fcf_margin": "",
+   "pe": 12.41,
+   "ps": 0.72,
+   "ev_ebitda": "",
+   "fcf_yield": "",
+   "div_yield": 6.46,
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 10.59,
+   "roic": "",
+   "payout": 78.36,
+   "buyback_yield": 3.81
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 85717,
+   "gross_profit": "",
+   "operating_income": 8836,
+   "net_income": 7004,
+   "eps": 3.13,
+   "fcf": "",
+   "ocf": "",
+   "dividends_paid": 4184,
+   "buybacks": 2152,
+   "cash": 25384,
+   "lt_debt": "",
+   "equity": 49579,
+   "gross_margin": "",
+   "op_margin": 10.31,
+   "net_margin": 8.17,
+   "fcf_margin": "",
+   "pe": 9.57,
+   "ps": 0.75,
+   "ev_ebitda": "",
+   "fcf_yield": "",
+   "div_yield": 6.61,
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 14.13,
+   "roic": "",
+   "payout": 58.2,
+   "buyback_yield": 2.57
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 91255,
+   "gross_profit": "",
+   "operating_income": 10447,
+   "net_income": 7685,
+   "eps": 3.5,
+   "fcf": "",
+   "ocf": "",
+   "dividends_paid": 4759,
+   "buybacks": 4745,
+   "cash": 18988,
+   "lt_debt": "",
+   "equity": 49943,
+   "gross_margin": "",
+   "op_margin": 11.45,
+   "net_margin": 8.42,
+   "fcf_margin": "",
+   "pe": 9.71,
+   "ps": 0.8,
+   "ev_ebitda": "",
+   "fcf_yield": "",
+   "div_yield": 6.33,
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 15.39,
+   "roic": "",
+   "payout": 60.35,
+   "buyback_yield": 1.83
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 94691,
+   "gross_profit": "",
+   "operating_income": 10418,
+   "net_income": 9623,
+   "eps": 4.53,
+   "fcf": "",
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 22249,
+   "lt_debt": "",
+   "equity": 47171,
+   "gross_margin": "",
+   "op_margin": 11.0,
+   "net_margin": 10.16,
+   "fcf_margin": "",
+   "pe": 9.1,
+   "ps": 0.94,
+   "ev_ebitda": "",
+   "fcf_yield": "",
+   "div_yield": 5.63,
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 20.4,
+   "roic": "",
+   "payout": 51.21,
+   "buyback_yield": ""
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 96794,
+   "gross_profit": "",
+   "operating_income": 10904,
+   "net_income": 9883,
+   "eps": 4.79,
+   "fcf": "",
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 18518,
+   "lt_debt": "",
+   "equity": 44692,
+   "gross_margin": "",
+   "op_margin": 11.27,
+   "net_margin": 10.21,
+   "fcf_margin": "",
+   "pe": 9.83,
+   "ps": 1.02,
+   "ev_ebitda": "",
+   "fcf_yield": "",
+   "div_yield": 4.93,
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 22.11,
+   "roic": "",
+   "payout": 48.43,
+   "buyback_yield": ""
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Primes brutes et autres revenus sur 9 mois",
+   "unit": "Md€",
+   "q_label": "9 mois 2026",
+   "q": 92.9,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 89.4,
+   "good_when": "up"
+  },
+  {
+   "metric": "Primes brutes et autres revenus du semestre",
+   "unit": "Md€",
+   "q_label": "S1 2026",
+   "q": 66.3,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel par action",
+   "unit": "€",
+   "q_label": "S1 2026",
+   "q": 2.19,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 2.03,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel",
+   "unit": "Md€",
+   "q_label": "S1 2026",
+   "q": 4.5,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 4.33,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel dommages",
+   "unit": "Md€",
+   "q_label": "S1 2026",
+   "q": 3.2,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 3.02,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel vie et santé",
+   "unit": "Md€",
+   "q_label": "S1 2026",
+   "q": 2.0,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 1.8,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net",
+   "unit": "Md€",
+   "q_label": "S1 2026",
+   "q": 4.17,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Ratio de solvabilité II",
+   "unit": "%",
+   "q_label": "30 juin 2026",
+   "q": 218,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "AXA",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 9.83,
+   "fwd_pe": 11.4,
+   "ps": 1.02,
+   "ev_sales": "",
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": 4.93,
+   "source": "calcul de cette analyse (cours du 13 nov. 2026, comptes des 12 mois à fin juin) ; PER prévisionnel sur un résultat opérationnel par action 2026 d'environ 4,13 € déduit du consensus (PER de 10,84 à 44,76 €, Idéal Investisseur, juillet 2026)"
+  },
+  {
+   "company": "AXA",
+   "is_self": 1,
+   "basis": "Estimations 2026",
+   "as_of": "2026-11-13",
+   "pe": 11.4,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": "",
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": 4.93,
+   "source": "calcul de cette analyse (consensus de juillet 2026 ramené au cours du 13 nov.) ; rendement sur le dernier dividende de 2,32 €"
+  },
+  {
+   "company": "Allianz",
+   "is_self": 0,
+   "basis": "Estimations 2026",
+   "as_of": "2026-11-13",
+   "pe": 14.2,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": 0.92,
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": 4.21,
+   "source": "zonebourse.com (relevé le 13 nov. 2026)"
+  },
+  {
+   "company": "Zurich Insurance",
+   "is_self": 0,
+   "basis": "Estimations 2026",
+   "as_of": "2026-08-14",
+   "pe": 15.33,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": "",
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": 5.55,
+   "source": "zonebourse.com (14 août 2026)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 96794,
+   "rev_growth": 2.0,
+   "op_margin": 8.2,
+   "tax_rate": 0.0,
+   "da_pct": 0.0,
+   "capex_pct": 0.0,
+   "nwc_pct": 0.0,
+   "other_pct": -2.0,
+   "wacc": 9.5,
+   "terminal_g": 2.0,
+   "rationale": "Catastrophes naturelles plus fréquentes et baisse des taux : croissance de 2 % par an et résultat opérationnel ramené à 8,2 % des revenus ; coût des fonds propres de 9,5 %."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 96794,
+   "rev_growth": 4.5,
+   "op_margin": 9.2,
+   "tax_rate": 0.0,
+   "da_pct": 0.0,
+   "capex_pct": 0.0,
+   "nwc_pct": 0.0,
+   "other_pct": -2.3,
+   "wacc": 9.0,
+   "terminal_g": 2.5,
+   "rationale": "Le plan 2027-2029 est tenu en bas de fourchette : revenus en hausse de 4,5 % par an, résultat opérationnel de 9,2 % des revenus et environ un quart du résultat conservé pour financer la croissance (distribution de 75 %)."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 96794,
+   "rev_growth": 6.0,
+   "op_margin": 10.0,
+   "tax_rate": 0.0,
+   "da_pct": 0.0,
+   "capex_pct": 0.0,
+   "nwc_pct": 0.0,
+   "other_pct": -2.5,
+   "wacc": 8.5,
+   "terminal_g": 3.0,
+   "rationale": "Le haut du plan est atteint : croissance de 6 % par an, résultat opérationnel de 10 % des revenus et coût des fonds propres de 8,5 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 5,
+   "peer1": "Allianz",
+   "peer1_score": 5,
+   "peer2": "Generali",
+   "peer2_score": 4,
+   "comment": "AXA est l'une des marques d'assurance les plus connues au monde."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 3,
+   "peer1": "Allianz",
+   "peer1_score": 3,
+   "peer2": "Generali",
+   "peer2_score": 3,
+   "comment": "Changer d'assureur auto ou habitation est simple ; c'est plus lourd en assurance vie, en santé collective et pour les grands risques d'entreprise."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 2,
+   "peer1": "Allianz",
+   "peer1_score": 2,
+   "peer2": "Generali",
+   "peer2_score": 2,
+   "comment": "Réseaux d'agents et de courtiers, mais pas d'effet de réseau au sens strict."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 3,
+   "peer1": "Allianz",
+   "peer1_score": 3,
+   "peer2": "Generali",
+   "peer2_score": 3,
+   "comment": "Hausses de tarifs passées en dommages ces dernières années, mais concurrence plus vive en grands risques et en réassurance en 2026."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 5,
+   "peer1": "Allianz",
+   "peer1_score": 5,
+   "peer2": "Generali",
+   "peer2_score": 4,
+   "comment": "Présence mondiale et accords de distribution avec des banques, des courtiers et des agents."
+  },
+  {
+   "dimension": "Diversification",
+   "score": 4,
+   "peer1": "Allianz",
+   "peer1_score": 5,
+   "peer2": "Generali",
+   "peer2_score": 4,
+   "comment": "Dommages des particuliers, des entreprises, grands risques (AXA XL), vie et santé ; la gestion d'actifs a été cédée à BNP Paribas en 2025."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 4,
+   "peer1": "Allianz",
+   "peer1_score": 4,
+   "peer2": "Generali",
+   "peer2_score": 3,
+   "comment": "Taille et données permettent de mieux tarifer les risques ; le plan mise sur l'intelligence artificielle pour réduire les coûts."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Un assureur de rendement qui tient ses promesses",
+   "text": "AXA fait progresser son résultat opérationnel par action de 6 à 8 % par an depuis 2024, verse un dividende de 2,32 € (environ 5 % de rendement) et rachète ses actions. Le nouveau plan vise 7 à 9 % de croissance par an jusqu'en 2029. Le titre a toutefois fortement monté (environ +42 % en 2025) et touche un plus haut historique : à environ 11 fois les bénéfices attendus et 2,1 fois les capitaux propres, il n'est plus bon marché pour un assureur, même s'il reste moins cher qu'Allianz ou Zurich.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une croissance régulière des bénéfices",
+   "text": "Résultat opérationnel par action en hausse de 8 % en 2025 (3,86 €) et de 8 % au 1er semestre 2026 (2,19 €), au-dessus du consensus.",
+   "status": "Fait confirmé",
+   "source": "Résultats annuels 2025 (26 févr. 2026) ; communiqué AXA, ABC Bourse ; Résultats semestriels 2026 (31 juil. 2026) ; communiqué AXA, ABC Bourse, Fortuneo"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un retour aux actionnaires élevé",
+   "text": "Politique de distribution de 75 % du résultat opérationnel (60 % en dividendes, 15 % en rachats) ; dividende de 2,32 € au titre de 2025, en hausse de 8 %, et engagement de ne pas le baisser.",
+   "status": "Fait confirmé",
+   "source": "Résultats annuels 2025 (26 févr. 2026) ; communiqué AXA, ABC Bourse ; Plan stratégique 2027-2029 (15 sept. 2026) ; ABC Bourse, Test-Achats, Reinsurance News"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des objectifs relevés pour 2027-2029",
+   "text": "Croissance du résultat opérationnel par action de 7 à 9 % par an (contre 6 à 8 %), rentabilité des capitaux propres de 15 à 17 % et environ 25 Md€ de trésorerie remontée sur trois ans.",
+   "status": "Fait confirmé",
+   "source": "Plan stratégique 2027-2029 (15 sept. 2026) ; ABC Bourse, Test-Achats, Reinsurance News"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un bilan solide",
+   "text": "Ratio de solvabilité II de 218 % au 30 juin 2026 ; la révision de Solvabilité II doit l'améliorer d'environ 17 points début 2027.",
+   "status": "Fait confirmé",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué AXA, ABC Bourse, Fortuneo ; Résultats annuels 2025 (26 févr. 2026) ; communiqué AXA, ABC Bourse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Moins cher que ses grands concurrents",
+   "text": "Environ 11 fois les bénéfices attendus pour 2026, contre environ 14 fois pour Allianz et 15 fois pour Zurich.",
+   "status": "Fait confirmé",
+   "source": "Calcul de cette analyse ; zonebourse.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un cours au plus haut",
+   "text": "Clôture à 47,10 € le 13 novembre 2026, au plus haut historique, après +42 % en 2025 : une partie de la bonne nouvelle est déjà dans le cours, et l'objectif moyen des analystes relevé par Eulerpool (environ 45,9 €) est sous le cours.",
+   "status": "Fait confirmé",
+   "source": "Idéal Investisseur ; Eulerpool ; companiesmarketcap.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Pression sur les prix en grands risques",
+   "text": "Baisse des tarifs en assurance des entreprises et en réassurance ; le chiffre d'affaires d'AXA XL Réassurance a reculé au 1er trimestre 2026.",
+   "status": "Fait confirmé",
+   "source": "Boursorama (5 mai 2026) ; MarketScreener (31 juil. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Catastrophes naturelles",
+   "text": "Niveau élevé de catastrophes naturelles en Europe au 3e trimestre 2026 ; la croissance des revenus ralentit à 4 % sur 9 mois contre 7 % un an plus tôt.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires sur 9 mois (fin oct. 2026) ; Atlas Magazine, Option Finance, Idéal Investisseur"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Capitaux propres en baisse",
+   "text": "Les distributions (dividende de 4,7 Md€ et rachats) dépassent le résultat net : les capitaux propres part du groupe sont passés de 49,9 Md€ fin 2024 à 44,7 Md€ fin juin 2026.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Résultats semestriels 2026 (31 juil. 2026) ; communiqué AXA, ABC Bourse, Fortuneo"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Catastrophes et climat",
+   "text": "Tempêtes, inondations, incendies : une année exceptionnelle peut effacer une partie des bénéfices en dommages.",
+   "status": "Risque significatif",
+   "source": "Chiffre d'affaires sur 9 mois (fin oct. 2026) ; Atlas Magazine, Option Finance, Idéal Investisseur"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Taux d'intérêt et marchés",
+   "text": "Une baisse des taux ou un écartement des écarts de crédit souverains réduit la solvabilité et les revenus financiers.",
+   "status": "Risque modéré",
+   "source": "Allnews (oct. 2024) ; Option Finance (oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Cycle tarifaire",
+   "text": "Après plusieurs années de hausses de prix, la concurrence revient en grands risques et en réassurance.",
+   "status": "Risque modéré",
+   "source": "MarketScreener"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Change",
+   "text": "La baisse du dollar et du yen a pesé sur le résultat par action en 2025 et en 2026.",
+   "status": "Risque modéré",
+   "source": "Résultats annuels 2025 (26 févr. 2026) ; communiqué AXA, ABC Bourse ; Résultats semestriels 2026 (31 juil. 2026) ; communiqué AXA, ABC Bourse, Fortuneo"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Réglementation",
+   "text": "Solvabilité II, IFRS 17 et fiscalité de l'assurance vie peuvent modifier la capacité de distribution.",
+   "status": "Risque modéré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des bénéfices qui progressent",
+   "text": "Bénéfice par action de 2,97 € en 2021, 3,13 € en 2023, 3,50 € en 2024 et 4,53 € en 2025 (dont la plus-value AXA IM).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une rentabilité en hausse",
+   "text": "Marge opérationnelle de 8 % en 2021 à 11 % en 2025 ; rendement des capitaux propres de 14 % en 2023 à 20 % en 2025.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un dividende multiplié par 1,5 en quatre ans",
+   "text": "1,54 € au titre de 2021, 1,70 €, 1,98 €, 2,15 € puis 2,32 € au titre de 2025.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Résultats annuels 2025 (26 févr. 2026) ; communiqué AXA, ABC Bourse"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des rachats d'actions massifs",
+   "text": "4,7 Md€ de rachats en 2024, puis un programme de 3,8 Md€ lié à la cession d'AXA IM (juillet 2025 à janvier 2026) et 1,25 Md€ en 2026.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Résultats annuels 2025 (26 févr. 2026) ; communiqué AXA, ABC Bourse"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "La cession d'AXA IM",
+   "text": "Vendue à BNP Paribas pour 5,1 Md€ mi-2025 : bénéfice net gonflé en 2025, résultat opérationnel un peu réduit ensuite.",
+   "status": "Fait confirmé",
+   "source": "Résultats annuels 2025 (26 févr. 2026) ; communiqué AXA, ABC Bourse"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La baisse de solvabilité au 3e trimestre",
+   "text": "Ampleur exacte et causes (taux, marchés, catastrophes) ; impact sur les rachats de 2027.",
+   "status": "À creuser",
+   "source": "Option Finance (29 oct. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le ratio combiné en dommages",
+   "text": "Évolution par activité (particuliers, entreprises, AXA XL) et part des catastrophes naturelles.",
+   "status": "À creuser",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué AXA, ABC Bourse, Fortuneo"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La réserve de prudence",
+   "text": "La direction dit avoir renforcé la prudence de ses provisions : de combien, et que pourrait-elle libérer plus tard ?",
+   "status": "À creuser",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué AXA, ABC Bourse, Fortuneo"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les acquisitions",
+   "text": "Utilisation du produit de la cession d'AXA IM au-delà des rachats.",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Bénéfice 2025 non récurrent",
+   "text": "La plus-value de cession d'AXA IM gonfle le bénéfice net 2025 (+24 %) : le résultat opérationnel (+6 %) est la bonne référence.",
+   "status": "Point de vigilance",
+   "source": "Résultats annuels 2025 (26 févr. 2026) ; communiqué AXA, ABC Bourse"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Capitaux propres en baisse",
+   "text": "Distribuer plus que le résultat net fait baisser la valeur comptable ; le nouveau plan vise pourtant +15 % par an de valeur comptable par action, dividendes compris.",
+   "status": "Point de vigilance",
+   "source": "Plan stratégique 2027-2029 (15 sept. 2026) ; ABC Bourse, Test-Achats, Reinsurance News ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écart entre primes et revenus IFRS 17",
+   "text": "Les primes brutes publiées (115,5 Md€ en 2025) et les revenus comptables (94,7 Md€) ne se comparent pas directement.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Résultats annuels 2025 (26 févr. 2026) ; communiqué AXA, ABC Bourse"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Ratios d'endettement",
+   "text": "La dette totale de stockanalysis.com (61 Md€) inclut des passifs liés à l'activité d'assurance : elle ne mesure pas l'endettement financier du groupe.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Transactions des dirigeants",
+   "text": "Les déclarations des dirigeants à l'AMF n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Correctement valorisé, plus vraiment décoté",
+   "text": "Au cours de 47,10 €, AXA vaut environ 98 Md€, soit 9,8 fois le bénéfice des 12 derniers mois, environ 11 fois le résultat attendu pour 2026 et 2,1 fois ses capitaux propres, avec un rendement du dividende de 5 %. C'est moins qu'Allianz et Zurich, et l'écart avec eux est ancien. Le scénario central de cette analyse donne environ 55 €, au-dessus du cours, mais il suppose que le plan 2027-2029 soit tenu.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; zonebourse.com"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Historique",
+   "text": "AXA se payait entre 9 et 12 fois ses bénéfices de 2021 à 2025, avec un rendement de 5,6 à 6,6 % ; le rendement actuel de 5 % est le plus bas de la période.",
+   "status": "Fait confirmé",
+   "source": "Calcul de cette analyse ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Allianz se paie environ 14 fois ses bénéfices 2026 pour un rendement de 4,2 %, Zurich environ 15 fois pour 5,6 %.",
+   "status": "Donnée partielle",
+   "source": "zonebourse.com"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Une large majorité d'analystes recommande l'achat, mais l'objectif médian relevé par Eulerpool (environ 45,9 €) est désormais sous le cours.",
+   "status": "Donnée à relativiser",
+   "source": "Eulerpool"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels 2026, fin février 2027 (date approximative)",
+   "text": "Croissance du résultat opérationnel par action en haut de la fourchette de 6 à 8 %, dividende et nouveau programme de rachats.",
+   "status": "Prochaine échéance",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué AXA, ABC Bourse, Fortuneo"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Révision de Solvabilité II, début 2027",
+   "text": "Environ +17 points de solvabilité attendus : plus de marge pour les distributions.",
+   "status": "Prochaine échéance",
+   "source": "Résultats annuels 2025 (26 févr. 2026) ; communiqué AXA, ABC Bourse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Exécution du plan 2027-2029",
+   "text": "Conquête de clients (au moins 100 millions d'ici fin 2029) et déploiement de l'intelligence artificielle.",
+   "status": "Partiellement intégré",
+   "source": "Plan stratégique 2027-2029 (15 sept. 2026) ; ABC Bourse, Test-Achats, Reinsurance News"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Acquisitions ciblées",
+   "text": "Le produit de la cession d'AXA IM laisse de la marge pour des rachats d'entreprises.",
+   "status": "Partiellement intégré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une année de catastrophes exceptionnelles combinée à une baisse des tarifs en dommages.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Une entreprise « tout-terrain » qui tient ses objectifs, avec des provisions renforcées.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué AXA, ABC Bourse, Fortuneo"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "2026 : résultat opérationnel par action en hausse dans le haut de la fourchette de 6 à 8 % ; 2027-2029 : croissance de 7 à 9 % par an et rentabilité des capitaux propres de 15 à 17 %.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué AXA, ABC Bourse, Fortuneo ; Plan stratégique 2027-2029 (15 sept. 2026) ; ABC Bourse, Test-Achats, Reinsurance News"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Assurance vie et épargne retraite, distribution directe, assurance dommages des particuliers et des PME, santé.",
+   "status": "",
+   "source": "Plan stratégique 2027-2029 (15 sept. 2026) ; ABC Bourse, Test-Achats, Reinsurance News"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Catastrophes naturelles, guerre au Moyen-Orient et pression tarifaire en grands risques.",
+   "status": "",
+   "source": "ABC Bourse (31 juil. 2026) ; Chiffre d'affaires sur 9 mois (fin oct. 2026) ; Atlas Magazine, Option Finance, Idéal Investisseur"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Pas d'objectif de croissance des revenus par activité ni de chiffrage des acquisitions.",
+   "status": "Non publié",
+   "source": "Plan stratégique 2027-2029 (15 sept. 2026) ; ABC Bourse, Test-Achats, Reinsurance News"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant ; lecture à partir de communiqués et de résumés de presse.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels fin février 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Rachats d'actions",
+   "text": "AXA rachète ses propres actions chaque année (1,25 Md€ prévus en 2026), ce qui augmente le bénéfice par action.",
+   "status": "Fait confirmé",
+   "source": "Résultats annuels 2025 (26 févr. 2026) ; communiqué AXA, ABC Bourse"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Plans salariés",
+   "text": "Augmentations de capital réservées aux salariés chaque année (résolution à l'assemblée générale).",
+   "status": "Routine",
+   "source": "BALO (27 févr. 2026)"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Dirigeants",
+   "text": "Les transactions individuelles déclarées à l'AMF n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "Les rachats soutiennent le bénéfice par action, mais réduisent la marge de sécurité en capital si les marchés se retournent.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Le haut du plan est atteint et les taux restent porteurs : la valeur pourrait approcher 70 à 75 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 7 % par an du résultat par action et dividende en hausse régulière : environ 55 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Catastrophes et baisse des prix réduisent les bénéfices : environ 40 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Résultat opérationnel par action",
+   "text": "2,19 € au 1er semestre 2026 (+8 %).",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué AXA, ABC Bourse, Fortuneo"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Ratio de solvabilité",
+   "text": "218 % au 30 juin 2026, en baisse au 3e trimestre.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué AXA, ABC Bourse, Fortuneo ; Option Finance"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Croissance des revenus",
+   "text": "+4 % sur 9 mois 2026, à 92,9 Md€.",
+   "status": "",
+   "source": "Chiffre d'affaires sur 9 mois (fin oct. 2026) ; Atlas Magazine, Option Finance, Idéal Investisseur"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Dividende",
+   "text": "2,32 € au titre de 2025 ; politique de 60 % du résultat opérationnel.",
+   "status": "",
+   "source": "Résultats annuels 2025 (26 févr. 2026) ; communiqué AXA, ABC Bourse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Catastrophes naturelles",
+   "text": "Charge supérieure à la normale au 3e trimestre 2026 en Europe.",
+   "status": "",
+   "source": "Chiffre d'affaires sur 9 mois (fin oct. 2026) ; Atlas Magazine, Option Finance, Idéal Investisseur"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "le résultat opérationnel par action progresse de plus de 9 % en 2027 et que la solvabilité permet des rachats plus importants.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "la croissance du résultat par action passe sous 5 % ou que la solvabilité tombe sous 180 %.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un géant diversifié dans un métier banalisé",
+   "text": "AXA bénéficie de sa marque, de sa taille et de sa diversification, ce qui lui permet de mieux tarifer et d'amortir les chocs. Mais l'assurance reste un métier concurrentiel où les clients changent facilement d'assureur pour les contrats simples.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Méthode adaptée à un assureur",
+   "text": "Le modèle actualise le résultat distribuable : la « marge » est le résultat opérationnel après impôt rapporté aux revenus, et les « autres flux » (négatifs) représentent le capital conservé pour financer la croissance. Pas de dette nette déduite, car ce résultat est déjà après frais financiers.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Valeur très sensible au coût des fonds propres",
+   "text": "Un point de coût des fonds propres change la valeur d'environ 8 à 10 € par action.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Résultat",
+   "text": "Environ 39 € (pessimiste), 55 € (central) et 74 € (optimiste) par action, contre 47,10 € de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

@@ -1,0 +1,1952 @@
+{
+ "company": {
+  "ticker": "AI",
+  "name": "Air Liquide",
+  "initials": "AI",
+  "listing": "Euronext Paris : AI",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "France",
+  "tag": "Éligible PEA",
+  "sector": "Gaz industriels et médicaux",
+  "price_basis": "Cours en euros reconstitués à partir du certificat américain AIQUY (5 certificats pour 1 action), ajustés des attributions d'actions gratuites et des dividendes, convertis au taux moyen mensuel euro-dollar : les cours anciens sont donc un peu inférieurs aux cotations de l'époque. Le dernier point est la clôture de Paris du 13 novembre 2026 (193,32 €, ABC Bourse).",
+  "shares_m": 636.47,
+  "net_debt_m": 13532,
+  "verdict": "Neutre",
+  "verdict_line": "Entreprise de grande qualité, mais au plus haut historique et valorisée en conséquence",
+  "fund_note": "Exercices civils. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec les multiples recalculés au dernier cours et la dette nette au 30 septembre 2026. Le nombre d'actions intègre l'attribution gratuite d'une action pour dix de juin 2026. Les marges sont celles de stockanalysis.com (S&P Global) ; la marge opérationnelle publiée par le groupe, calculée autrement, est plus élevée (20,9 % au premier semestre 2026)."
+ },
+ "prices": [
+  {
+   "date": "2008-01-01",
+   "close": 33.0
+  },
+  {
+   "date": "2008-02-01",
+   "close": 34.01
+  },
+  {
+   "date": "2008-03-01",
+   "close": 34.66
+  },
+  {
+   "date": "2008-04-01",
+   "close": 33.36
+  },
+  {
+   "date": "2008-05-01",
+   "close": 34.3
+  },
+  {
+   "date": "2008-06-01",
+   "close": 33.54
+  },
+  {
+   "date": "2008-07-01",
+   "close": 32.87
+  },
+  {
+   "date": "2008-08-01",
+   "close": 32.26
+  },
+  {
+   "date": "2008-09-01",
+   "close": 28.97
+  },
+  {
+   "date": "2008-10-01",
+   "close": 25.52
+  },
+  {
+   "date": "2008-11-01",
+   "close": 26.44
+  },
+  {
+   "date": "2008-12-01",
+   "close": 26.87
+  },
+  {
+   "date": "2009-01-01",
+   "close": 21.71
+  },
+  {
+   "date": "2009-02-01",
+   "close": 22.82
+  },
+  {
+   "date": "2009-03-01",
+   "close": 24.52
+  },
+  {
+   "date": "2009-04-01",
+   "close": 24.32
+  },
+  {
+   "date": "2009-05-01",
+   "close": 27.7
+  },
+  {
+   "date": "2009-06-01",
+   "close": 26.62
+  },
+  {
+   "date": "2009-07-01",
+   "close": 30.23
+  },
+  {
+   "date": "2009-08-01",
+   "close": 30.49
+  },
+  {
+   "date": "2009-09-01",
+   "close": 32.08
+  },
+  {
+   "date": "2009-10-01",
+   "close": 29.92
+  },
+  {
+   "date": "2009-11-01",
+   "close": 31.8
+  },
+  {
+   "date": "2009-12-01",
+   "close": 33.47
+  },
+  {
+   "date": "2010-01-01",
+   "close": 30.28
+  },
+  {
+   "date": "2010-02-01",
+   "close": 35.64
+  },
+  {
+   "date": "2010-03-01",
+   "close": 36.26
+  },
+  {
+   "date": "2010-04-01",
+   "close": 35.51
+  },
+  {
+   "date": "2010-05-01",
+   "close": 34.71
+  },
+  {
+   "date": "2010-06-01",
+   "close": 34.89
+  },
+  {
+   "date": "2010-07-01",
+   "close": 37.16
+  },
+  {
+   "date": "2010-08-01",
+   "close": 33.87
+  },
+  {
+   "date": "2010-09-01",
+   "close": 39.34
+  },
+  {
+   "date": "2010-10-01",
+   "close": 39.17
+  },
+  {
+   "date": "2010-11-01",
+   "close": 36.29
+  },
+  {
+   "date": "2010-12-01",
+   "close": 40.69
+  },
+  {
+   "date": "2011-01-01",
+   "close": 39.41
+  },
+  {
+   "date": "2011-02-01",
+   "close": 39.87
+  },
+  {
+   "date": "2011-03-01",
+   "close": 39.94
+  },
+  {
+   "date": "2011-04-01",
+   "close": 43.15
+  },
+  {
+   "date": "2011-05-01",
+   "close": 41.79
+  },
+  {
+   "date": "2011-06-01",
+   "close": 43.05
+  },
+  {
+   "date": "2011-07-01",
+   "close": 41.89
+  },
+  {
+   "date": "2011-08-01",
+   "close": 39.07
+  },
+  {
+   "date": "2011-09-01",
+   "close": 36.63
+  },
+  {
+   "date": "2011-10-01",
+   "close": 40.42
+  },
+  {
+   "date": "2011-11-01",
+   "close": 40.2
+  },
+  {
+   "date": "2011-12-01",
+   "close": 40.29
+  },
+  {
+   "date": "2012-01-01",
+   "close": 42.06
+  },
+  {
+   "date": "2012-02-01",
+   "close": 42.26
+  },
+  {
+   "date": "2012-03-01",
+   "close": 43.57
+  },
+  {
+   "date": "2012-04-01",
+   "close": 42.1
+  },
+  {
+   "date": "2012-05-01",
+   "close": 41.58
+  },
+  {
+   "date": "2012-06-01",
+   "close": 44.14
+  },
+  {
+   "date": "2012-07-01",
+   "close": 44.14
+  },
+  {
+   "date": "2012-08-01",
+   "close": 46.11
+  },
+  {
+   "date": "2012-09-01",
+   "close": 46.88
+  },
+  {
+   "date": "2012-10-01",
+   "close": 44.2
+  },
+  {
+   "date": "2012-11-01",
+   "close": 46.47
+  },
+  {
+   "date": "2012-12-01",
+   "close": 47.22
+  },
+  {
+   "date": "2013-01-01",
+   "close": 46.6
+  },
+  {
+   "date": "2013-02-01",
+   "close": 44.32
+  },
+  {
+   "date": "2013-03-01",
+   "close": 45.86
+  },
+  {
+   "date": "2013-04-01",
+   "close": 47.29
+  },
+  {
+   "date": "2013-05-01",
+   "close": 49.26
+  },
+  {
+   "date": "2013-06-01",
+   "close": 46.87
+  },
+  {
+   "date": "2013-07-01",
+   "close": 50.47
+  },
+  {
+   "date": "2013-08-01",
+   "close": 49.12
+  },
+  {
+   "date": "2013-09-01",
+   "close": 51.97
+  },
+  {
+   "date": "2013-10-01",
+   "close": 49.79
+  },
+  {
+   "date": "2013-11-01",
+   "close": 51.63
+  },
+  {
+   "date": "2013-12-01",
+   "close": 51.72
+  },
+  {
+   "date": "2014-01-01",
+   "close": 46.12
+  },
+  {
+   "date": "2014-02-01",
+   "close": 50.2
+  },
+  {
+   "date": "2014-03-01",
+   "close": 48.89
+  },
+  {
+   "date": "2014-04-01",
+   "close": 51.77
+  },
+  {
+   "date": "2014-05-01",
+   "close": 54.04
+  },
+  {
+   "date": "2014-06-01",
+   "close": 56.01
+  },
+  {
+   "date": "2014-07-01",
+   "close": 52.72
+  },
+  {
+   "date": "2014-08-01",
+   "close": 54.11
+  },
+  {
+   "date": "2014-09-01",
+   "close": 53.15
+  },
+  {
+   "date": "2014-10-01",
+   "close": 53.52
+  },
+  {
+   "date": "2014-11-01",
+   "close": 56.72
+  },
+  {
+   "date": "2014-12-01",
+   "close": 56.33
+  },
+  {
+   "date": "2015-01-01",
+   "close": 60.96
+  },
+  {
+   "date": "2015-02-01",
+   "close": 65.37
+  },
+  {
+   "date": "2015-03-01",
+   "close": 66.92
+  },
+  {
+   "date": "2015-04-01",
+   "close": 67.96
+  },
+  {
+   "date": "2015-05-01",
+   "close": 66.58
+  },
+  {
+   "date": "2015-06-01",
+   "close": 65.16
+  },
+  {
+   "date": "2015-07-01",
+   "close": 68.25
+  },
+  {
+   "date": "2015-08-01",
+   "close": 61.96
+  },
+  {
+   "date": "2015-09-01",
+   "close": 60.6
+  },
+  {
+   "date": "2015-10-01",
+   "close": 66.62
+  },
+  {
+   "date": "2015-11-01",
+   "close": 65.44
+  },
+  {
+   "date": "2015-12-01",
+   "close": 59.33
+  },
+  {
+   "date": "2016-01-01",
+   "close": 54.72
+  },
+  {
+   "date": "2016-02-01",
+   "close": 53.91
+  },
+  {
+   "date": "2016-03-01",
+   "close": 57.84
+  },
+  {
+   "date": "2016-04-01",
+   "close": 57.69
+  },
+  {
+   "date": "2016-05-01",
+   "close": 56.14
+  },
+  {
+   "date": "2016-06-01",
+   "close": 55.47
+  },
+  {
+   "date": "2016-07-01",
+   "close": 56.94
+  },
+  {
+   "date": "2016-08-01",
+   "close": 58.04
+  },
+  {
+   "date": "2016-09-01",
+   "close": 58.17
+  },
+  {
+   "date": "2016-10-01",
+   "close": 56.2
+  },
+  {
+   "date": "2016-11-01",
+   "close": 57.26
+  },
+  {
+   "date": "2016-12-01",
+   "close": 64.3
+  },
+  {
+   "date": "2017-01-01",
+   "close": 61.92
+  },
+  {
+   "date": "2017-02-01",
+   "close": 61.78
+  },
+  {
+   "date": "2017-03-01",
+   "close": 65.1
+  },
+  {
+   "date": "2017-04-01",
+   "close": 68.6
+  },
+  {
+   "date": "2017-05-01",
+   "close": 68.96
+  },
+  {
+   "date": "2017-06-01",
+   "close": 69.13
+  },
+  {
+   "date": "2017-07-01",
+   "close": 66.26
+  },
+  {
+   "date": "2017-08-01",
+   "close": 64.51
+  },
+  {
+   "date": "2017-09-01",
+   "close": 69.84
+  },
+  {
+   "date": "2017-10-01",
+   "close": 74.35
+  },
+  {
+   "date": "2017-11-01",
+   "close": 73.11
+  },
+  {
+   "date": "2017-12-01",
+   "close": 72.87
+  },
+  {
+   "date": "2018-01-01",
+   "close": 75.84
+  },
+  {
+   "date": "2018-02-01",
+   "close": 69.85
+  },
+  {
+   "date": "2018-03-01",
+   "close": 68.35
+  },
+  {
+   "date": "2018-04-01",
+   "close": 72.58
+  },
+  {
+   "date": "2018-05-01",
+   "close": 73.71
+  },
+  {
+   "date": "2018-06-01",
+   "close": 75.35
+  },
+  {
+   "date": "2018-07-01",
+   "close": 76.77
+  },
+  {
+   "date": "2018-08-01",
+   "close": 76.47
+  },
+  {
+   "date": "2018-09-01",
+   "close": 78.94
+  },
+  {
+   "date": "2018-10-01",
+   "close": 73.77
+  },
+  {
+   "date": "2018-11-01",
+   "close": 74.89
+  },
+  {
+   "date": "2018-12-01",
+   "close": 76.23
+  },
+  {
+   "date": "2019-01-01",
+   "close": 74.79
+  },
+  {
+   "date": "2019-02-01",
+   "close": 77.06
+  },
+  {
+   "date": "2019-03-01",
+   "close": 79.01
+  },
+  {
+   "date": "2019-04-01",
+   "close": 83.36
+  },
+  {
+   "date": "2019-05-01",
+   "close": 80.0
+  },
+  {
+   "date": "2019-06-01",
+   "close": 89.07
+  },
+  {
+   "date": "2019-07-01",
+   "close": 88.62
+  },
+  {
+   "date": "2019-08-01",
+   "close": 90.3
+  },
+  {
+   "date": "2019-09-01",
+   "close": 92.95
+  },
+  {
+   "date": "2019-10-01",
+   "close": 86.54
+  },
+  {
+   "date": "2019-11-01",
+   "close": 88.23
+  },
+  {
+   "date": "2019-12-01",
+   "close": 90.88
+  },
+  {
+   "date": "2020-01-01",
+   "close": 93.67
+  },
+  {
+   "date": "2020-02-01",
+   "close": 89.77
+  },
+  {
+   "date": "2020-03-01",
+   "close": 82.65
+  },
+  {
+   "date": "2020-04-01",
+   "close": 84.21
+  },
+  {
+   "date": "2020-05-01",
+   "close": 92.33
+  },
+  {
+   "date": "2020-06-01",
+   "close": 94.5
+  },
+  {
+   "date": "2020-07-01",
+   "close": 105.5
+  },
+  {
+   "date": "2020-08-01",
+   "close": 103.71
+  },
+  {
+   "date": "2020-09-01",
+   "close": 99.53
+  },
+  {
+   "date": "2020-10-01",
+   "close": 91.9
+  },
+  {
+   "date": "2020-11-01",
+   "close": 102.44
+  },
+  {
+   "date": "2020-12-01",
+   "close": 99.69
+  },
+  {
+   "date": "2021-01-01",
+   "close": 99.07
+  },
+  {
+   "date": "2021-02-01",
+   "close": 91.62
+  },
+  {
+   "date": "2021-03-01",
+   "close": 101.24
+  },
+  {
+   "date": "2021-04-01",
+   "close": 103.76
+  },
+  {
+   "date": "2021-05-01",
+   "close": 105.06
+  },
+  {
+   "date": "2021-06-01",
+   "close": 109.73
+  },
+  {
+   "date": "2021-07-01",
+   "close": 110.65
+  },
+  {
+   "date": "2021-08-01",
+   "close": 114.56
+  },
+  {
+   "date": "2021-09-01",
+   "close": 102.76
+  },
+  {
+   "date": "2021-10-01",
+   "close": 108.36
+  },
+  {
+   "date": "2021-11-01",
+   "close": 108.97
+  },
+  {
+   "date": "2021-12-01",
+   "close": 116.05
+  },
+  {
+   "date": "2022-01-01",
+   "close": 113.37
+  },
+  {
+   "date": "2022-02-01",
+   "close": 108.82
+  },
+  {
+   "date": "2022-03-01",
+   "close": 119.34
+  },
+  {
+   "date": "2022-04-01",
+   "close": 119.97
+  },
+  {
+   "date": "2022-05-01",
+   "close": 126.72
+  },
+  {
+   "date": "2022-06-01",
+   "close": 106.98
+  },
+  {
+   "date": "2022-07-01",
+   "close": 113.99
+  },
+  {
+   "date": "2022-08-01",
+   "close": 104.45
+  },
+  {
+   "date": "2022-09-01",
+   "close": 96.88
+  },
+  {
+   "date": "2022-10-01",
+   "close": 111.95
+  },
+  {
+   "date": "2022-11-01",
+   "close": 119.8
+  },
+  {
+   "date": "2022-12-01",
+   "close": 112.69
+  },
+  {
+   "date": "2023-01-01",
+   "close": 124.48
+  },
+  {
+   "date": "2023-02-01",
+   "close": 125.26
+  },
+  {
+   "date": "2023-03-01",
+   "close": 131.69
+  },
+  {
+   "date": "2023-04-01",
+   "close": 138.39
+  },
+  {
+   "date": "2023-05-01",
+   "close": 132.56
+  },
+  {
+   "date": "2023-06-01",
+   "close": 142.39
+  },
+  {
+   "date": "2023-07-01",
+   "close": 139.38
+  },
+  {
+   "date": "2023-08-01",
+   "close": 142.48
+  },
+  {
+   "date": "2023-09-01",
+   "close": 135.59
+  },
+  {
+   "date": "2023-10-01",
+   "close": 139.19
+  },
+  {
+   "date": "2023-11-01",
+   "close": 149.74
+  },
+  {
+   "date": "2023-12-01",
+   "close": 153.41
+  },
+  {
+   "date": "2024-01-01",
+   "close": 147.31
+  },
+  {
+   "date": "2024-02-01",
+   "close": 161.77
+  },
+  {
+   "date": "2024-03-01",
+   "close": 164.81
+  },
+  {
+   "date": "2024-04-01",
+   "close": 156.56
+  },
+  {
+   "date": "2024-05-01",
+   "close": 158.83
+  },
+  {
+   "date": "2024-06-01",
+   "close": 140.62
+  },
+  {
+   "date": "2024-07-01",
+   "close": 146.86
+  },
+  {
+   "date": "2024-08-01",
+   "close": 147.82
+  },
+  {
+   "date": "2024-09-01",
+   "close": 152.11
+  },
+  {
+   "date": "2024-10-01",
+   "close": 143.55
+  },
+  {
+   "date": "2024-11-01",
+   "close": 136.8
+  },
+  {
+   "date": "2024-12-01",
+   "close": 134.6
+  },
+  {
+   "date": "2025-01-01",
+   "close": 147.31
+  },
+  {
+   "date": "2025-02-01",
+   "close": 153.94
+  },
+  {
+   "date": "2025-03-01",
+   "close": 153.66
+  },
+  {
+   "date": "2025-04-01",
+   "close": 159.23
+  },
+  {
+   "date": "2025-05-01",
+   "close": 163.38
+  },
+  {
+   "date": "2025-06-01",
+   "close": 159.35
+  },
+  {
+   "date": "2025-07-01",
+   "close": 150.2
+  },
+  {
+   "date": "2025-08-01",
+   "close": 157.94
+  },
+  {
+   "date": "2025-09-01",
+   "close": 157.04
+  },
+  {
+   "date": "2025-10-01",
+   "close": 147.8
+  },
+  {
+   "date": "2025-11-01",
+   "close": 147.34
+  },
+  {
+   "date": "2025-12-01",
+   "close": 142.74
+  },
+  {
+   "date": "2026-01-01",
+   "close": 141.69
+  },
+  {
+   "date": "2026-02-01",
+   "close": 158.07
+  },
+  {
+   "date": "2026-03-01",
+   "close": 159.77
+  },
+  {
+   "date": "2026-04-01",
+   "close": 163.97
+  },
+  {
+   "date": "2026-05-01",
+   "close": 160.9
+  },
+  {
+   "date": "2026-06-01",
+   "close": 171.41
+  },
+  {
+   "date": "2026-07-01",
+   "close": 172.28
+  },
+  {
+   "date": "2026-08-01",
+   "close": 169.48
+  },
+  {
+   "date": "2026-09-01",
+   "close": 167.14
+  },
+  {
+   "date": "2026-10-01",
+   "close": 180.26
+  },
+  {
+   "date": "2026-11-01",
+   "close": 193.32
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 23335,
+   "gross_profit": 13946,
+   "operating_income": 3927,
+   "net_income": 2572,
+   "eps": 4.07,
+   "fcf": 2654,
+   "ocf": 5571,
+   "dividends_paid": 1335,
+   "buybacks": 40.1,
+   "cash": 2247,
+   "lt_debt": 10514,
+   "equity": 21999,
+   "gross_margin": 59.77,
+   "op_margin": 16.83,
+   "net_margin": 11.02,
+   "fcf_margin": 11.37,
+   "pe": 28.17,
+   "ps": 3.11,
+   "ev_ebitda": 14.81,
+   "fcf_yield": 3.66,
+   "div_yield": 1.89,
+   "debt_equity": 0.64,
+   "debt_ebitda": 2.31,
+   "current_ratio": 0.9,
+   "quick_ratio": 0.6,
+   "roe": 13.13,
+   "roic": 9.08,
+   "payout": 51.89,
+   "buyback_yield": -0.3
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 29934,
+   "gross_profit": 16121,
+   "operating_income": 4608,
+   "net_income": 2759,
+   "eps": 4.36,
+   "fcf": 2537,
+   "ocf": 5810,
+   "dividends_paid": 1411,
+   "buybacks": 191.5,
+   "cash": 1911,
+   "lt_debt": 10198,
+   "equity": 24572,
+   "gross_margin": 53.85,
+   "op_margin": 15.39,
+   "net_margin": 9.22,
+   "fcf_margin": 8.48,
+   "pe": 25.06,
+   "ps": 2.31,
+   "ev_ebitda": 12.29,
+   "fcf_yield": 3.67,
+   "div_yield": 2.23,
+   "debt_equity": 0.55,
+   "debt_ebitda": 1.92,
+   "current_ratio": 0.92,
+   "quick_ratio": 0.58,
+   "roe": 12.47,
+   "roic": 9.81,
+   "payout": 51.13,
+   "buyback_yield": -0.15
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 27608,
+   "gross_profit": 16461,
+   "operating_income": 4799,
+   "net_income": 3078,
+   "eps": 4.85,
+   "fcf": 2870,
+   "ocf": 6263,
+   "dividends_paid": 1581,
+   "buybacks": 81.9,
+   "cash": 1625,
+   "lt_debt": 8577,
+   "equity": 25043,
+   "gross_margin": 59.62,
+   "op_margin": 17.38,
+   "net_margin": 11.15,
+   "fcf_margin": 10.39,
+   "pe": 29.89,
+   "ps": 3.33,
+   "ev_ebitda": 14.97,
+   "fcf_yield": 3.12,
+   "div_yield": 1.82,
+   "debt_equity": 0.48,
+   "debt_ebitda": 1.68,
+   "current_ratio": 0.87,
+   "quick_ratio": 0.53,
+   "roe": 12.85,
+   "roic": 10.26,
+   "payout": 51.37,
+   "buyback_yield": -0.28
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 27058,
+   "gross_profit": 17050,
+   "operating_income": 5124,
+   "net_income": 3306,
+   "eps": 5.2,
+   "fcf": 2797,
+   "ocf": 6322,
+   "dividends_paid": 1718,
+   "buybacks": 230.8,
+   "cash": 1915,
+   "lt_debt": 8406,
+   "equity": 27621,
+   "gross_margin": 63.01,
+   "op_margin": 18.94,
+   "net_margin": 12.22,
+   "fcf_margin": 10.34,
+   "pe": 27.34,
+   "ps": 3.34,
+   "ev_ebitda": 14.0,
+   "fcf_yield": 3.09,
+   "div_yield": 2.1,
+   "debt_equity": 0.45,
+   "debt_ebitda": 1.65,
+   "current_ratio": 0.88,
+   "quick_ratio": 0.53,
+   "roe": 13.06,
+   "roic": 10.57,
+   "payout": 51.97,
+   "buyback_yield": -0.05
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 26940,
+   "gross_profit": 17289,
+   "operating_income": 5201,
+   "net_income": 3518,
+   "eps": 5.53,
+   "fcf": 2675,
+   "ocf": 6518,
+   "dividends_paid": 1955,
+   "buybacks": 4,
+   "cash": 3962,
+   "lt_debt": 10044,
+   "equity": 26947,
+   "gross_margin": 64.18,
+   "op_margin": 19.3,
+   "net_margin": 13.06,
+   "fcf_margin": 9.93,
+   "pe": 26.31,
+   "ps": 3.44,
+   "ev_ebitda": 13.97,
+   "fcf_yield": 2.89,
+   "div_yield": 2.31,
+   "debt_equity": 0.51,
+   "debt_ebitda": 1.77,
+   "current_ratio": 1.17,
+   "quick_ratio": 0.78,
+   "roe": 13.36,
+   "roic": 10.4,
+   "payout": 55.57,
+   "buyback_yield": 0.01
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 27046,
+   "gross_profit": 17470,
+   "operating_income": 5322,
+   "net_income": 3539,
+   "eps": 5.56,
+   "fcf": 1660,
+   "ocf": 5496,
+   "dividends_paid": 2203,
+   "buybacks": 167.1,
+   "cash": 2061,
+   "lt_debt": 11197,
+   "equity": 27262,
+   "gross_margin": 64.59,
+   "op_margin": 19.68,
+   "net_margin": 13.09,
+   "fcf_margin": 6.14,
+   "pe": 34.77,
+   "ps": 4.55,
+   "ev_ebitda": 17.91,
+   "fcf_yield": 1.35,
+   "div_yield": 1.91,
+   "debt_equity": 0.63,
+   "debt_ebitda": 2.2,
+   "current_ratio": 0.88,
+   "quick_ratio": 0.59,
+   "roe": 13.97,
+   "roic": 9.3,
+   "payout": 62.25,
+   "buyback_yield": 0.09
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires du trimestre",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 7259,
+   "prev_label": "T2 2026",
+   "prev": 7042,
+   "yoy_label": "T3 2025",
+   "yoy": 6600,
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance comparable du trimestre",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 3.0,
+   "prev_label": "T2 2026",
+   "prev": 3.5,
+   "yoy_label": "T1 2026",
+   "yoy": 1.9,
+   "good_when": "up"
+  },
+  {
+   "metric": "Gaz & Services, croissance comparable",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 3.6,
+   "prev_label": "T2 2026",
+   "prev": 3.3,
+   "yoy_label": "T1 2026",
+   "yoy": 1.9,
+   "good_when": "up"
+  },
+  {
+   "metric": "Électronique, croissance comparable",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 12.0,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Industriel Marchand, croissance comparable",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 5.3,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Grande Industrie, croissance comparable",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": -1.9,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge opérationnelle publiée (semestre)",
+   "unit": "%",
+   "q_label": "S1 2026",
+   "q": 20.9,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 19.9,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net récurrent (semestre)",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 1923,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 1842,
+   "good_when": "up"
+  },
+  {
+   "metric": "Décisions d'investissement industriel (cumul)",
+   "unit": "M€",
+   "q_label": "9 mois 2026",
+   "q": 4016,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Investissements en cours d'exécution",
+   "unit": "Md€",
+   "q_label": "30 sept. 2026",
+   "q": 6.2,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Dette nette",
+   "unit": "M€",
+   "q_label": "30 sept. 2026",
+   "q": 13532,
+   "prev_label": "30 juin 2026",
+   "prev": 13921,
+   "yoy_label": "31 déc. 2025",
+   "yoy": 8416,
+   "good_when": "down"
+  },
+  {
+   "metric": "Gains d'efficacité (cumul)",
+   "unit": "M€",
+   "q_label": "9 mois 2026",
+   "q": 441,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Air Liquide",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 34.77,
+   "fwd_pe": 28.44,
+   "ps": 4.55,
+   "ev_sales": 5.05,
+   "ev_ebitda": 17.91,
+   "p_fcf": 74.12,
+   "fcf_yield": 1.35,
+   "div_yield": 1.91,
+   "source": "calcul de cette analyse (cours du 13 nov. 2026, comptes des 12 mois à fin juin, dette nette au 30 sept.) ; PER prévisionnel : stockanalysis.com au 19 oct., ramené au dernier cours"
+  },
+  {
+   "company": "Linde",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-07-31",
+   "pe": "",
+   "fwd_pe": "",
+   "ps": 6.83,
+   "ev_sales": 7.48,
+   "ev_ebitda": 19.07,
+   "p_fcf": 46.47,
+   "fcf_yield": 2.15,
+   "div_yield": "",
+   "source": "stockanalysis.com (été 2026)"
+  },
+  {
+   "company": "Air Products",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-07-18",
+   "pe": 23.4,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": 6.6,
+   "ev_ebitda": 15.5,
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "multiples.vc (PER relevé en avril 2026)"
+  },
+  {
+   "company": "Linde",
+   "is_self": 0,
+   "basis": "Estimations 2026",
+   "as_of": "2026-11-02",
+   "pe": 32.3,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": 7.17,
+   "ev_ebitda": 18.4,
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "marketscreener.com"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 27046,
+   "rev_growth": 3.0,
+   "op_margin": 19.0,
+   "tax_rate": 25.0,
+   "da_pct": 9.0,
+   "capex_pct": 12.5,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 7.0,
+   "terminal_g": 2.0,
+   "rationale": "Croissance limitée à 3 % par an (Europe et Grande Industrie faibles, Électronique moins dynamique) et marge d'exploitation ramenée à 19 %, son niveau de 2025."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 27046,
+   "rev_growth": 5.0,
+   "op_margin": 21.0,
+   "tax_rate": 25.0,
+   "da_pct": 9.0,
+   "capex_pct": 11.5,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 6.5,
+   "terminal_g": 2.5,
+   "rationale": "Croissance de 5 % par an (objectif du groupe, acquisitions comprises) et marge d'exploitation de 21 %, avec la hausse de 100 points de base visée en 2026 et 2027 ; investissements de 11,5 % du chiffre d'affaires en moyenne de cycle."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 27046,
+   "rev_growth": 6.5,
+   "op_margin": 22.5,
+   "tax_rate": 25.0,
+   "da_pct": 9.0,
+   "capex_pct": 11.0,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 6.0,
+   "terminal_g": 3.0,
+   "rationale": "Le plan Beyond se déroule comme prévu (bénéfice par action +10 % par an) : croissance de 6,5 % et marge d'exploitation de 22,5 %, portée par l'Électronique et les gains d'efficacité."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 3,
+   "peer1": "Linde",
+   "peer1_score": 3,
+   "peer2": "Air Products",
+   "peer2_score": 3,
+   "comment": "Peu déterminante : les clients industriels choisissent sur la fiabilité, la proximité et le prix, pas sur la marque. Elle compte davantage dans la santé à domicile."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 5,
+   "peer1": "Linde",
+   "peer1_score": 5,
+   "peer2": "Air Products",
+   "peer2_score": 5,
+   "comment": "Unités installées sur le site du client avec des contrats de 15 à 20 ans et des clauses de paiement minimal : changer de fournisseur supposerait de reconstruire l'usine."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 2,
+   "peer1": "Linde",
+   "peer1_score": 2,
+   "peer2": "Air Products",
+   "peer2_score": 2,
+   "comment": "Pas d'effet de réseau au sens strict ; les réseaux de canalisations et la densité locale d'usines créent toutefois des économies d'échelle locales."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 4,
+   "peer1": "Linde",
+   "peer1_score": 5,
+   "peer2": "Air Products",
+   "peer2_score": 3,
+   "comment": "Hausses de prix régulières dans l'Industriel Marchand (+5,3 % au T3 2026) et coûts de l'énergie répercutés aux clients ; Linde reste la référence du secteur en discipline de prix."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 5,
+   "peer1": "Linde",
+   "peer1_score": 5,
+   "peer2": "Air Products",
+   "peer2_score": 4,
+   "comment": "Présence dans environ 60 pays ; les gaz se transportent mal au-delà de quelques centaines de kilomètres, ce qui protège les positions locales déjà établies."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 3,
+   "peer1": "Linde",
+   "peer1_score": 4,
+   "peer2": "Air Products",
+   "peer2_score": 3,
+   "comment": "Savoir-faire en séparation de l'air, en hydrogène et en gaz ultra-purs pour l'électronique ; Linde dispose d'une ingénierie plus étendue."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 4,
+   "peer1": "Linde",
+   "peer1_score": 5,
+   "peer2": "Air Products",
+   "peer2_score": 3,
+   "comment": "Échelle et densité des réseaux ; Linde affiche une marge d'exploitation plus élevée (environ 28 % contre 20 % selon les données relevées)."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Une valeur de qualité défensive, payée au prix fort",
+   "text": "Air Liquide combine des contrats de 15 à 20 ans, une marge qui progresse d'environ 100 points de base par an et un bénéfice par action visé en hausse de 10 % par an jusqu'en 2030. Le titre est au plus haut historique (environ 185 €), à 33 fois les bénéfices des 12 derniers mois et environ 27 fois ceux attendus, avec seulement 1,4 % de rendement de cash-flow libre. La qualité n'est pas en cause ; la question est le prix. Le scénario central de cette analyse donne une valeur inférieure au cours : le marché paie déjà la bonne exécution du plan Beyond.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une rentabilité qui progresse chaque année",
+   "text": "Marge opérationnelle publiée de 20,9 % au premier semestre 2026, en hausse de 110 points de base hors énergie, et résultat net récurrent de 1 923 M€ (+9,9 % hors change) ; le groupe vise encore +100 points de base en 2026 et en 2027.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 1er semestre 2026 (28 juil. 2026) ; communiqué du groupe, Boursier.com, Saxo"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une croissance qui accélère",
+   "text": "Croissance comparable de 1,9 % au T1, 3,5 % au T2 et 3,0 % au T3 2026 ; Électronique +12 % et Industriel Marchand +5,3 % au troisième trimestre, avec des volumes en hausse au-delà des effets prix.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un niveau d'investissement record",
+   "text": "4,0 Md€ de décisions d'investissement industriel en neuf mois, déjà plus que sur toute l'année 2025, et 6,2 Md€ de projets en cours de construction : la croissance des prochaines années est en partie déjà contractée.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un retour aux actionnaires renforcé",
+   "text": "Programme de rachat et d'annulation de 4 Md€ d'ici fin 2028, dont une première tranche de 1 Md€ lancée le 30 octobre 2026 ; dividende de 3,70 € (+12 %) et attribution gratuite d'une action pour dix en juin 2026.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse ; ABC Bourse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un modèle très résistant",
+   "text": "Contrats long terme avec paiements minimaux et répercussion des coûts de l'énergie : le chiffre d'affaires publié varie avec l'énergie, mais pas le résultat opérationnel.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une valorisation déjà élevée",
+   "text": "33 fois les bénéfices des 12 derniers mois, contre 25 à 30 fois en fin d'exercice entre 2021 et 2025 selon stockanalysis.com, et un rendement de cash-flow libre de 1,4 % : il y a peu de marge en cas de déception.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; calcul de cette analyse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un cash-flow libre en net recul",
+   "text": "1,66 Md€ sur 12 mois contre 2,68 Md€ en 2025 : investissements record, et besoin en fonds de roulement accru par la fin des principaux programmes d'affacturage (créances de 2,9 à 4,7 Md€).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une dette qui augmente",
+   "text": "Dette nette de 13,5 Md€ au 30 septembre 2026, contre 8,4 Md€ fin 2025 (+5,1 Md€), à cause de l'acquisition de DIG Airgas en Corée du Sud, du dividende et des investissements.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une Grande Industrie et une Europe à la peine",
+   "text": "Grande Industrie −1,9 % et zone Europe, Moyen-Orient et Afrique −0,5 % en comparable au T3 ; l'Ingénierie & Technologies recule de 14,4 %.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Cycle industriel et Europe",
+   "text": "Les ventes aux grands clients (chimie, raffinage, sidérurgie) dépendent de la conjoncture industrielle, faible en Europe.",
+   "status": "Risque modéré",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Électronique et Asie",
+   "text": "L'Électronique tire la croissance (+12 %, dont +17,2 % en Asie-Pacifique) : un ralentissement des investissements dans les puces, après le repli des valeurs de l'IA en novembre, pèserait sur les volumes et les nouveaux projets.",
+   "status": "Risque modéré",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Exécution des investissements",
+   "text": "6,2 Md€ de projets en construction : retards, dépassements de coûts ou clients qui réduisent leurs volumes dégraderaient le retour sur capitaux.",
+   "status": "Risque modéré",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Change et énergie",
+   "text": "Une part importante des résultats est réalisée hors zone euro (dollar, yuan, won) ; l'énergie fait varier fortement le chiffre d'affaires publié.",
+   "status": "Risque modéré",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse ; Résultats du 1er semestre 2026 (28 juil. 2026) ; communiqué du groupe, Boursier.com, Saxo"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Valorisation",
+   "text": "Un multiple élevé peut se contracter même si les résultats sont conformes, notamment si les taux montent.",
+   "status": "Risque significatif",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires stable, des bénéfices en hausse",
+   "text": "Ventes de 23,3 Md€ en 2021, 29,9 Md€ en 2022 (effet énergie), puis environ 27 Md€ ; le bénéfice net passe de 2,57 à 3,52 Md€ (+37 % en quatre ans) grâce aux marges.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge d'exploitation de 15 % à près de 20 %",
+   "text": "15,4 % en 2022, 17,4 % en 2023, 18,9 % en 2024, 19,3 % en 2025 et 19,7 % sur 12 mois selon stockanalysis.com : la progression promise par le plan ADVANCE a été tenue.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bénéfice par action en hausse régulière",
+   "text": "4,07 € en 2021, 5,53 € en 2025 et 5,56 € sur 12 mois (ajusté des actions gratuites), soit environ +8 % par an.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre qui ne couvre plus le dividende",
+   "text": "Entre 2,5 et 2,9 Md€ par an de 2021 à 2025, puis 1,66 Md€ sur 12 mois pour 2,2 Md€ de dividendes versés : la différence est financée par la dette.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un endettement maîtrisé jusqu'en 2025",
+   "text": "Dette sur EBITDA ramenée de 2,3 en 2021 à 1,8 en 2025, puis 2,2 sur 12 mois après l'acquisition coréenne ; rentabilité des capitaux propres de 13 à 14 %.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le poids de la fin de l'affacturage",
+   "text": "Quelle part de la baisse du cash-flow libre est un effet ponctuel (fin de l'affacturage) et quelle part durable (investissements) ?",
+   "status": "À creuser",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La rentabilité de DIG Airgas",
+   "text": "Prix payé, contribution aux résultats et effet des amortissements liés à l'acquisition (PPA) sur le bénéfice publié.",
+   "status": "À creuser",
+   "source": "Résultats du 1er semestre 2026 (28 juil. 2026) ; communiqué du groupe, Boursier.com, Saxo"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les rendements des projets Électronique",
+   "text": "Durée des contrats, clients et exposition à un ralentissement des investissements dans les puces.",
+   "status": "À creuser",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les charges de restructuration récurrentes",
+   "text": "Entre 160 et 290 M€ par an depuis 2023 : sont-elles vraiment exceptionnelles ?",
+   "status": "À creuser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Cash-flow libre gonflé par l'affacturage",
+   "text": "La fin des principaux programmes d'affacturage a fait bondir les créances de 2,9 à 4,7 Md€ : les cash-flows des années précédentes étaient en partie avancés.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dividende supérieur au cash-flow libre",
+   "text": "2,2 Md€ versés pour 1,66 Md€ de cash-flow libre sur 12 mois (taux de distribution en cash-flow d'environ 130 % selon stockanalysis.com).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Charges « exceptionnelles » récurrentes",
+   "text": "Restructurations chaque année (164 à 286 M€ depuis 2023) et dépréciations d'actifs en 2022, 2023 et 2024 (216 à 475 M€).",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Liquidité courante inférieure à 1",
+   "text": "Ratio de liquidité générale de 0,88 : courant dans le secteur, mais à surveiller avec la hausse de la dette à court terme.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Ventes d'initiés",
+   "text": "Les transactions des dirigeants déclarées à l'AMF n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Chère, mais pour une raison",
+   "text": "Au cours de 193,32 €, Air Liquide vaut 35 fois le bénéfice des 12 derniers mois, 18 fois l'EBITDA et 74 fois son cash-flow libre (déprimé par les investissements). C'est plus que sa moyenne de 2021-2025 sur tous les multiples, mais moins que Linde sur les ventes et l'EBITDA. Le cours paie la croissance du plan Beyond ; une baisse d'environ 20 % le ramènerait vers ses multiples moyens.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Linde est le comparable le plus proche : plus cher sur les ventes (environ 7 fois) et l'EBITDA (18 à 19 fois), avec une marge plus élevée. Les données de Linde et d'Air Products sont de dates différentes (juillet à novembre 2026).",
+   "status": "Donnée partielle",
+   "source": "stockanalysis.com ; marketscreener.com ; multiples.vc"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "PER prévisionnel",
+   "text": "Environ 27 en le ramenant au dernier cours (25,5 au 19 octobre selon stockanalysis.com, à 173,40 €).",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Cash-flow libre déprimé",
+   "text": "Le rendement de cash-flow libre de 1,4 % reflète un pic d'investissements et l'arrêt de l'affacturage : il sous-estime la capacité normale du groupe (2,5 à 2,9 Md€ par an de 2021 à 2025).",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Rachats d'actions",
+   "text": "Première tranche de 1 Md€ d'ici fin 2026, dans un programme de 4 Md€ d'annulation d'ici fin 2028 (environ 3,4 % du capital au cours actuel).",
+   "status": "Partiellement intégré",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels 2026, en février 2027",
+   "text": "Confirmation des +100 points de base de marge et du cash-flow après la fin de l'affacturage.",
+   "status": "Prochaine échéance",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Mise en service des projets",
+   "text": "6,2 Md€ de projets en construction alimenteront la croissance de 2027 et 2028.",
+   "status": "Partiellement intégré",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Électronique et puces pour l'IA",
+   "text": "La demande de gaz ultra-purs pour les usines de semi-conducteurs, surtout en Asie, est le principal moteur de croissance.",
+   "status": "Partiellement intégré",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une marge qui cesse de progresser, des projets retardés ou un ralentissement durable de l'Électronique.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Accélération des volumes en Électronique et en Industriel Marchand au-delà des effets prix, investissements record et lancement des rachats.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Croissance du T4 proche de celle du T3 ; +100 points de base de marge en 2026 et en 2027 (560 points de base sur 2022-2027) ; plan Beyond : bénéfice par action récurrent +10 % (±2 %) par an sur 2026-2030 et plus de 40 Md€ de capital alloué.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Électronique (Asie-Pacifique +17,2 %), Industriel Marchand, acquisition de DIG Airgas en Corée, gains d'efficacité (441 M€ sur neuf mois).",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Visibilité limitée par la géopolitique ; Grande Industrie et Europe faibles ; Ingénierie en recul.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Le trimestre ne publie ni marge ni cash-flow ; la contribution de DIG Airgas n'est pas chiffrée.",
+   "status": "Non publié",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant et discipliné ; lecture à partir du communiqué et de résumés de presse.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels 2026 en février 2027.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Un actionnariat très dispersé",
+   "text": "Environ 31 % du capital détenu par des investisseurs institutionnels et 0,15 % par les dirigeants selon stockanalysis.com ; les actionnaires individuels, historiquement nombreux chez Air Liquide, détiennent une part importante du reste.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Attribution gratuite et prime de fidélité",
+   "text": "Une action gratuite pour dix en juin 2026 ; les actions au nominatif depuis plus de deux ans reçoivent une prime de fidélité (10 % de plus).",
+   "status": "Routine",
+   "source": "ABC Bourse"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Dirigeants",
+   "text": "Les transactions individuelles déclarées à l'AMF n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "La répartition exacte entre actionnaires individuels et institutionnels n'a pas été vérifiée dans le document d'enregistrement.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Le plan Beyond est tenu (bénéfice par action +10 % par an), l'Électronique reste vigoureuse et la marge dépasse 22 %.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 5 % par an et marge d'exploitation de 21 % ; le multiple reste élevé mais ne progresse plus.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Industrie européenne en récession, ralentissement de l'Électronique et retour du multiple vers 22 à 25 fois les bénéfices.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Marge opérationnelle",
+   "text": "+100 points de base visés en 2026 et 2027, hors effet énergie.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Croissance comparable",
+   "text": "3,0 % au T3 ; le T4 doit rester du même ordre.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cash-flow libre et dette nette",
+   "text": "1,66 Md€ sur 12 mois et 13,5 Md€ de dette nette : le cash-flow doit se redresser en 2027.",
+   "status": "",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Électronique",
+   "text": "+12 % au T3 ; premier indicateur d'un éventuel ralentissement lié aux puces.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Rachats d'actions",
+   "text": "1 Md€ d'ici fin 2026, 4 Md€ d'ici fin 2028.",
+   "status": "",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la croissance comparable dépasse durablement 4 %, la marge progresse plus vite que prévu et le cash-flow libre revient au-dessus de 3 Md€ : le multiple actuel serait alors justifié.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "la marge cesse de progresser, des projets sont retardés ou la dette continue de monter sans hausse du cash-flow.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage concurrentiel large et durable",
+   "text": "Les contrats sur site de 15 à 20 ans, les réseaux de canalisations et la proximité locale (les gaz se transportent mal) rendent les positions très stables : Air Liquide et Linde forment de fait un duopole mondial avec Air Products. Linde reste plus rentable, ce qui laisse de la marge de progression à Air Liquide.",
+   "status": "Opinion de l'analyse",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "13,5 Md€ au 30 septembre 2026 (dette nette publiée par le groupe). Les intérêts minoritaires (environ 0,7 Md€ de capitaux propres) ne sont pas déduits.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires du T3 2026 (29 oct. 2026) ; Idéal Investisseur, CercleFinance, ABC Bourse"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Investissements de cycle",
+   "text": "Les investissements représentent 14 % du chiffre d'affaires sur 12 mois, un pic : le modèle retient 11 à 12,5 % en moyenne de cycle. Avec 14 % de façon permanente, toutes les valeurs seraient nettement plus basses.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Taux d'actualisation",
+   "text": "6 à 7 % pour une société peu cyclique et bien notée : un point de plus ou de moins change fortement la valeur, comme le montre le tableau de sensibilité. Résultat : environ 75 € (pessimiste), 137 € (central) et 228 € (optimiste) par action, contre 193,32 € de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

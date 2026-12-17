@@ -1,0 +1,1421 @@
+{
+ "company": {
+  "ticker": "UMI",
+  "name": "Umicore",
+  "initials": "UM",
+  "listing": "Euronext Bruxelles : UMI",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "Belgique",
+  "tag": "Éligible PEA",
+  "sector": "Recyclage des métaux, catalyse et matériaux de batteries",
+  "price_basis": "Cours en euros reconstitués à partir du certificat américain UMICY (4 certificats pour 1 action), non ajustés des dividendes, convertis au taux moyen mensuel euro-dollar, d'octobre 2017 (division des actions) à octobre 2026 ; le dernier point est le dernier cours de Bruxelles relevé mi-novembre 2026 (17,33 €, digrin.com).",
+  "shares_m": 241,
+  "net_debt_m": 1500,
+  "verdict": "Neutre",
+  "verdict_line": "Recyclage très rentable porté par les métaux précieux, batteries toujours en perte",
+  "fund_note": "Exercices civils. Le chiffre d'affaires de stockanalysis.com inclut la valeur des métaux traités (24,6 Md€ sur 12 mois), ce qui écrase les marges en pourcentage ; Umicore publie un chiffre d'affaires hors métaux d'environ 3,6 Md€ en 2025, utilisé dans la valorisation. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec les multiples recalculés au cours de 17,33 €. Le bénéfice 2024 inclut une dépréciation de 1,6 Md€ dans les matériaux de batteries. Les dividendes versés sont estimés (dividende par action × 241 millions d'actions)."
+ },
+ "prices": [
+  {
+   "date": "2017-10-01",
+   "close": 38.04
+  },
+  {
+   "date": "2017-11-01",
+   "close": 39.82
+  },
+  {
+   "date": "2017-12-01",
+   "close": 40.01
+  },
+  {
+   "date": "2018-01-01",
+   "close": 43.26
+  },
+  {
+   "date": "2018-02-01",
+   "close": 45.96
+  },
+  {
+   "date": "2018-03-01",
+   "close": 42.81
+  },
+  {
+   "date": "2018-04-01",
+   "close": 45.54
+  },
+  {
+   "date": "2018-05-01",
+   "close": 47.77
+  },
+  {
+   "date": "2018-06-01",
+   "close": 49.15
+  },
+  {
+   "date": "2018-07-01",
+   "close": 50.08
+  },
+  {
+   "date": "2018-08-01",
+   "close": 48.39
+  },
+  {
+   "date": "2018-09-01",
+   "close": 47.96
+  },
+  {
+   "date": "2018-10-01",
+   "close": 41.02
+  },
+  {
+   "date": "2018-11-01",
+   "close": 38.19
+  },
+  {
+   "date": "2018-12-01",
+   "close": 35.01
+  },
+  {
+   "date": "2019-01-01",
+   "close": 37.03
+  },
+  {
+   "date": "2019-02-01",
+   "close": 38.14
+  },
+  {
+   "date": "2019-03-01",
+   "close": 39.34
+  },
+  {
+   "date": "2019-04-01",
+   "close": 34.43
+  },
+  {
+   "date": "2019-05-01",
+   "close": 26.6
+  },
+  {
+   "date": "2019-06-01",
+   "close": 28.44
+  },
+  {
+   "date": "2019-07-01",
+   "close": 28.26
+  },
+  {
+   "date": "2019-08-01",
+   "close": 28.68
+  },
+  {
+   "date": "2019-09-01",
+   "close": 34.29
+  },
+  {
+   "date": "2019-10-01",
+   "close": 37.29
+  },
+  {
+   "date": "2019-11-01",
+   "close": 38.87
+  },
+  {
+   "date": "2019-12-01",
+   "close": 43.8
+  },
+  {
+   "date": "2020-01-01",
+   "close": 41.52
+  },
+  {
+   "date": "2020-02-01",
+   "close": 38.02
+  },
+  {
+   "date": "2020-03-01",
+   "close": 31.65
+  },
+  {
+   "date": "2020-04-01",
+   "close": 39.7
+  },
+  {
+   "date": "2020-05-01",
+   "close": 40.63
+  },
+  {
+   "date": "2020-06-01",
+   "close": 41.82
+  },
+  {
+   "date": "2020-07-01",
+   "close": 41.12
+  },
+  {
+   "date": "2020-08-01",
+   "close": 38.91
+  },
+  {
+   "date": "2020-09-01",
+   "close": 35.37
+  },
+  {
+   "date": "2020-10-01",
+   "close": 32.7
+  },
+  {
+   "date": "2020-11-01",
+   "close": 38.02
+  },
+  {
+   "date": "2020-12-01",
+   "close": 39.51
+  },
+  {
+   "date": "2021-01-01",
+   "close": 46.64
+  },
+  {
+   "date": "2021-02-01",
+   "close": 48.85
+  },
+  {
+   "date": "2021-03-01",
+   "close": 44.66
+  },
+  {
+   "date": "2021-04-01",
+   "close": 50.88
+  },
+  {
+   "date": "2021-05-01",
+   "close": 49.56
+  },
+  {
+   "date": "2021-06-01",
+   "close": 50.7
+  },
+  {
+   "date": "2021-07-01",
+   "close": 52.45
+  },
+  {
+   "date": "2021-08-01",
+   "close": 55.92
+  },
+  {
+   "date": "2021-09-01",
+   "close": 50.49
+  },
+  {
+   "date": "2021-10-01",
+   "close": 49.45
+  },
+  {
+   "date": "2021-11-01",
+   "close": 42.4
+  },
+  {
+   "date": "2021-12-01",
+   "close": 35.96
+  },
+  {
+   "date": "2022-01-01",
+   "close": 33.12
+  },
+  {
+   "date": "2022-02-01",
+   "close": 36.3
+  },
+  {
+   "date": "2022-03-01",
+   "close": 39.75
+  },
+  {
+   "date": "2022-04-01",
+   "close": 36.06
+  },
+  {
+   "date": "2022-05-01",
+   "close": 41.94
+  },
+  {
+   "date": "2022-06-01",
+   "close": 32.97
+  },
+  {
+   "date": "2022-07-01",
+   "close": 35.44
+  },
+  {
+   "date": "2022-08-01",
+   "close": 31.51
+  },
+  {
+   "date": "2022-09-01",
+   "close": 29.82
+  },
+  {
+   "date": "2022-10-01",
+   "close": 33.45
+  },
+  {
+   "date": "2022-11-01",
+   "close": 34.54
+  },
+  {
+   "date": "2022-12-01",
+   "close": 34.6
+  },
+  {
+   "date": "2023-01-01",
+   "close": 34.89
+  },
+  {
+   "date": "2023-02-01",
+   "close": 31.28
+  },
+  {
+   "date": "2023-03-01",
+   "close": 31.67
+  },
+  {
+   "date": "2023-04-01",
+   "close": 29.96
+  },
+  {
+   "date": "2023-05-01",
+   "close": 25.51
+  },
+  {
+   "date": "2023-06-01",
+   "close": 25.76
+  },
+  {
+   "date": "2023-07-01",
+   "close": 26.82
+  },
+  {
+   "date": "2023-08-01",
+   "close": 24.34
+  },
+  {
+   "date": "2023-09-01",
+   "close": 22.26
+  },
+  {
+   "date": "2023-10-01",
+   "close": 22.45
+  },
+  {
+   "date": "2023-11-01",
+   "close": 24.73
+  },
+  {
+   "date": "2023-12-01",
+   "close": 25.23
+  },
+  {
+   "date": "2024-01-01",
+   "close": 21.1
+  },
+  {
+   "date": "2024-02-01",
+   "close": 19.35
+  },
+  {
+   "date": "2024-03-01",
+   "close": 19.87
+  },
+  {
+   "date": "2024-04-01",
+   "close": 20.81
+  },
+  {
+   "date": "2024-05-01",
+   "close": 18.21
+  },
+  {
+   "date": "2024-06-01",
+   "close": 13.97
+  },
+  {
+   "date": "2024-07-01",
+   "close": 12.65
+  },
+  {
+   "date": "2024-08-01",
+   "close": 11.47
+  },
+  {
+   "date": "2024-09-01",
+   "close": 11.71
+  },
+  {
+   "date": "2024-10-01",
+   "close": 10.94
+  },
+  {
+   "date": "2024-11-01",
+   "close": 10.13
+  },
+  {
+   "date": "2024-12-01",
+   "close": 9.85
+  },
+  {
+   "date": "2025-01-01",
+   "close": 9.81
+  },
+  {
+   "date": "2025-02-01",
+   "close": 8.76
+  },
+  {
+   "date": "2025-03-01",
+   "close": 9.54
+  },
+  {
+   "date": "2025-04-01",
+   "close": 8.08
+  },
+  {
+   "date": "2025-05-01",
+   "close": 9.72
+  },
+  {
+   "date": "2025-06-01",
+   "close": 12.69
+  },
+  {
+   "date": "2025-07-01",
+   "close": 13.67
+  },
+  {
+   "date": "2025-08-01",
+   "close": 13.39
+  },
+  {
+   "date": "2025-09-01",
+   "close": 15.13
+  },
+  {
+   "date": "2025-10-01",
+   "close": 16.39
+  },
+  {
+   "date": "2025-11-01",
+   "close": 15.05
+  },
+  {
+   "date": "2025-12-01",
+   "close": 17.97
+  },
+  {
+   "date": "2026-01-01",
+   "close": 20.37
+  },
+  {
+   "date": "2026-02-01",
+   "close": 18.0
+  },
+  {
+   "date": "2026-03-01",
+   "close": 16.13
+  },
+  {
+   "date": "2026-04-01",
+   "close": 17.24
+  },
+  {
+   "date": "2026-05-01",
+   "close": 24.96
+  },
+  {
+   "date": "2026-06-01",
+   "close": 19.94
+  },
+  {
+   "date": "2026-07-01",
+   "close": 21.68
+  },
+  {
+   "date": "2026-08-01",
+   "close": 23.43
+  },
+  {
+   "date": "2026-09-01",
+   "close": 20.55
+  },
+  {
+   "date": "2026-10-01",
+   "close": 17.47
+  },
+  {
+   "date": "2026-11-01",
+   "close": 17.33
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 24066,
+   "gross_profit": 1568,
+   "operating_income": 907.56,
+   "net_income": 618.96,
+   "eps": 2.56,
+   "fcf": 879.01,
+   "ocf": 1259,
+   "dividends_paid": 180,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 6.52,
+   "op_margin": 3.77,
+   "net_margin": 2.57,
+   "fcf_margin": 3.65,
+   "pe": 13.93,
+   "ps": 0.36,
+   "ev_ebitda": 8.47,
+   "fcf_yield": 10.2,
+   "div_yield": 2.23,
+   "debt_equity": 0.68,
+   "debt_ebitda": 1.84,
+   "current_ratio": 1.71,
+   "quick_ratio": 0.82,
+   "roe": 21.66,
+   "roic": 17.29,
+   "payout": 29.17,
+   "buyback_yield": -0.09
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 25449,
+   "gross_profit": 1667,
+   "operating_income": 838.18,
+   "net_income": 569.88,
+   "eps": 2.37,
+   "fcf": 175.31,
+   "ocf": 634.17,
+   "dividends_paid": 192,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 6.55,
+   "op_margin": 3.29,
+   "net_margin": 2.24,
+   "fcf_margin": 0.69,
+   "pe": 14.46,
+   "ps": 0.32,
+   "ev_ebitda": 8.51,
+   "fcf_yield": 2.13,
+   "div_yield": 2.33,
+   "debt_equity": 0.66,
+   "debt_ebitda": 2.12,
+   "current_ratio": 1.58,
+   "quick_ratio": 0.74,
+   "roe": 17.0,
+   "roic": 15.36,
+   "payout": 33.7,
+   "buyback_yield": 0.53
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 18280,
+   "gross_profit": 1520,
+   "operating_income": 633.74,
+   "net_income": 385.08,
+   "eps": 1.6,
+   "fcf": 235.18,
+   "ocf": 1043,
+   "dividends_paid": 192,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 8.31,
+   "op_margin": 3.47,
+   "net_margin": 2.11,
+   "fcf_margin": 1.29,
+   "pe": 15.55,
+   "ps": 0.33,
+   "ev_ebitda": 8.28,
+   "fcf_yield": 3.93,
+   "div_yield": 3.21,
+   "debt_equity": 0.74,
+   "debt_ebitda": 3.01,
+   "current_ratio": 1.62,
+   "quick_ratio": 0.78,
+   "roe": 10.38,
+   "roic": 10.33,
+   "payout": 49.94,
+   "buyback_yield": 0.11
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 14869,
+   "gross_profit": 1229,
+   "operating_income": 141.54,
+   "net_income": -1480,
+   "eps": -6.15,
+   "fcf": 342.64,
+   "ocf": 868.75,
+   "dividends_paid": 192,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 8.27,
+   "op_margin": 0.95,
+   "net_margin": -9.95,
+   "fcf_margin": 2.3,
+   "pe": "",
+   "ps": 0.16,
+   "ev_ebitda": 9.78,
+   "fcf_yield": 14.31,
+   "div_yield": 5.02,
+   "debt_equity": 1.79,
+   "debt_ebitda": 8.44,
+   "current_ratio": 1.29,
+   "quick_ratio": 0.73,
+   "roe": -54.49,
+   "roic": 3.42,
+   "payout": "",
+   "buyback_yield": -0.08
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 19388,
+   "gross_profit": 1708,
+   "operating_income": 1033,
+   "net_income": 384.55,
+   "eps": 1.59,
+   "fcf": 424.88,
+   "ocf": 710.71,
+   "dividends_paid": 120,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 8.81,
+   "op_margin": 5.33,
+   "net_margin": 1.98,
+   "fcf_margin": 2.19,
+   "pe": 11.2,
+   "ps": 0.22,
+   "ev_ebitda": 4.8,
+   "fcf_yield": 9.87,
+   "div_yield": 2.79,
+   "debt_equity": 1.25,
+   "debt_ebitda": 2.22,
+   "current_ratio": 1.36,
+   "quick_ratio": 0.73,
+   "roe": 18.58,
+   "roic": 15.11,
+   "payout": 15.64,
+   "buyback_yield": -0.29
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 24615,
+   "gross_profit": 1891,
+   "operating_income": 1140,
+   "net_income": 487.65,
+   "eps": 2.01,
+   "fcf": 772.08,
+   "ocf": 1079,
+   "dividends_paid": 120,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 7.68,
+   "op_margin": 4.63,
+   "net_margin": 1.98,
+   "fcf_margin": 3.14,
+   "pe": 8.62,
+   "ps": 0.17,
+   "ev_ebitda": 4.32,
+   "fcf_yield": 18.49,
+   "div_yield": 2.89,
+   "debt_equity": 1.33,
+   "debt_ebitda": 2.34,
+   "current_ratio": 1.4,
+   "quick_ratio": 0.82,
+   "roe": 22.86,
+   "roic": 16.51,
+   "payout": 24.68,
+   "buyback_yield": -0.54
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires hors métaux",
+   "unit": "Md€",
+   "q_label": "S1 2026",
+   "q": 1.9,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 1.77,
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA ajusté",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 577,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 432,
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge d'EBITDA ajusté",
+   "unit": "%",
+   "q_label": "S1 2026",
+   "q": 30.2,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "EBIT ajusté",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 442,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 301,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net ajusté",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 273,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 135,
+   "good_when": "up"
+  },
+  {
+   "metric": "Flux de trésorerie opérationnel disponible",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 295,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Rentabilité des capitaux employés (ROCE)",
+   "unit": "%",
+   "q_label": "S1 2026",
+   "q": 23.0,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Dette nette",
+   "unit": "Md€",
+   "q_label": "30 juin 2026",
+   "q": 1.5,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Dette nette / EBITDA ajusté",
+   "unit": "x",
+   "q_label": "30 juin 2026",
+   "q": 1.52,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Umicore",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 8.62,
+   "fwd_pe": 10.57,
+   "ps": 1.12,
+   "ev_sales": 1.52,
+   "ev_ebitda": 5.41,
+   "p_fcf": 5.41,
+   "fcf_yield": 18.49,
+   "div_yield": 2.89,
+   "source": "calcul de cette analyse (cours de mi-novembre 2026) ; ventes rapportées au chiffre d'affaires hors métaux (environ 3,7 Md€ sur 12 mois) et à l'EBITDA ajusté 2026 attendu (environ 1,05 Md€) ; PER prévisionnel déduit du PER 2026 de 13,5 relevé par Zonebourse (environ 1,64 € par action)"
+  },
+  {
+   "company": "Johnson Matthey",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": "",
+   "fwd_pe": 15.15,
+   "ps": 0.31,
+   "ev_sales": 0.4,
+   "ev_ebitda": 8.71,
+   "p_fcf": 14.52,
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "stockanalysis.com (ligne de Londres, relevé le 13 nov. 2026) ; ventes métaux compris"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 3730,
+   "rev_growth": 0.0,
+   "op_margin": 13.0,
+   "tax_rate": 25.0,
+   "da_pct": 7.5,
+   "capex_pct": 9.5,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 9.5,
+   "terminal_g": 1.0,
+   "rationale": "Les prix des métaux précieux redescendent et les batteries restent en perte : chiffre d'affaires hors métaux stable, marge d'EBIT de 13 % et taux d'actualisation de 9,5 %."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 3730,
+   "rev_growth": 3.0,
+   "op_margin": 16.0,
+   "tax_rate": 25.0,
+   "da_pct": 7.5,
+   "capex_pct": 9.5,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 2.0,
+   "rationale": "Le recyclage se normalise après un pic de prix, la catalyse reste stable et les batteries se redressent lentement : croissance de 3 % par an et marge d'EBIT de 16 % ; investissements de 9,5 % des ventes (1,6 Md€ prévus sur 2025-2028)."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 3730,
+   "rev_growth": 5.0,
+   "op_margin": 19.0,
+   "tax_rate": 25.0,
+   "da_pct": 7.5,
+   "capex_pct": 9.0,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 2.5,
+   "rationale": "Prix des métaux durablement élevés et retour à l'équilibre des batteries : croissance de 5 % par an et marge d'EBIT de 19 %, proche du 1er semestre 2026."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Technologie",
+   "score": 4,
+   "peer1": "Johnson Matthey",
+   "peer1_score": 4,
+   "peer2": "BASF (catalyse)",
+   "peer2_score": 4,
+   "comment": "Savoir-faire unique dans le recyclage de métaux précieux complexes à Hoboken et dans les catalyseurs automobiles."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 4,
+   "peer1": "Johnson Matthey",
+   "peer1_score": 4,
+   "peer2": "BASF (catalyse)",
+   "peer2_score": 4,
+   "comment": "Les catalyseurs et matériaux de batterie sont homologués plateforme par plateforme chez les constructeurs."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 2,
+   "peer1": "Johnson Matthey",
+   "peer1_score": 2,
+   "peer2": "BASF (catalyse)",
+   "peer2_score": 1,
+   "comment": "Réseau mondial d'approvisionnement en déchets à recycler."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 3,
+   "peer1": "Johnson Matthey",
+   "peer1_score": 3,
+   "peer2": "BASF (catalyse)",
+   "peer2_score": 3,
+   "comment": "Fort dans le recyclage complexe, faible dans les cathodes de batteries face aux producteurs asiatiques."
+  },
+  {
+   "dimension": "Échelle",
+   "score": 4,
+   "peer1": "Johnson Matthey",
+   "peer1_score": 4,
+   "peer2": "BASF (catalyse)",
+   "peer2_score": 5,
+   "comment": "Un des premiers recycleurs mondiaux de métaux précieux."
+  },
+  {
+   "dimension": "Réglementation et environnement",
+   "score": 4,
+   "peer1": "Johnson Matthey",
+   "peer1_score": 3,
+   "peer2": "BASF (catalyse)",
+   "peer2_score": 3,
+   "comment": "Les autorisations environnementales d'une usine comme Hoboken sont très difficiles à reproduire."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 3,
+   "peer1": "Johnson Matthey",
+   "peer1_score": 3,
+   "peer2": "BASF (catalyse)",
+   "peer2_score": 4,
+   "comment": "Bon dans le recyclage ; défavorable dans les cathodes face à la Chine et à la Corée."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Un recycleur de métaux précieux à la valorisation modérée",
+   "text": "Umicore a dû déprécier 1,6 Md€ dans les matériaux de batteries en 2024, puis s'est recentré sur ses activités rentables : recyclage des métaux précieux et catalyseurs. Porté par des prix des métaux élevés, l'EBITDA ajusté a bondi de 33 % au 1er semestre 2026 et devrait dépasser 1 Md€ sur l'année. Au cours de 17,33 €, l'action se paie environ 5,5 fois l'EBITDA attendu et 8,7 fois le bénéfice des 12 derniers mois. C'est peu cher, mais une partie des bénéfices dépend de prix des métaux qui peuvent redescendre.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des résultats en forte hausse",
+   "text": "EBITDA ajusté de 577 M€ au 1er semestre 2026 (+33,5 %), EBIT ajusté de 442 M€ (+46,6 %) et résultat net ajusté multiplié par deux, à 273 M€.",
+   "status": "Fait confirmé",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des prévisions relevées deux fois",
+   "text": "EBITDA ajusté 2026 attendu légèrement au-dessus de 1 Md€, contre « environ 1 Md€ » fin avril et 847 M€ en 2025.",
+   "status": "Fait confirmé",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un bilan assaini",
+   "text": "Dette nette de 1,5 Md€, soit 1,52 fois l'EBITDA, et cash-flow libre de 772 M€ sur 12 mois selon stockanalysis.com.",
+   "status": "Fait confirmé",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des investissements maîtrisés",
+   "text": "Investissements limités à 2,1 Md€ sur 2025-2028, dont moins de 500 M€ dans les cathodes de batteries.",
+   "status": "Fait confirmé",
+   "source": "Feuille de route 2028 (2025) ; communiqué Umicore"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation basse",
+   "text": "Environ 4,3 fois l'EBITDA des 12 derniers mois selon S&P, contre plus de 8 fois en 2021-2023.",
+   "status": "Fait confirmé",
+   "source": "Calcul de cette analyse ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des bénéfices liés aux prix des métaux",
+   "text": "Le recyclage représente près des trois quarts du chiffre d'affaires et profite de prix élevés des métaux précieux ; une baisse réduirait fortement les marges.",
+   "status": "Fait confirmé",
+   "source": "SMM (août 2026) ; Test-Achats"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Les batteries toujours en difficulté",
+   "text": "Activité de cathodes en perte, concurrence asiatique sur les prix et passage des constructeurs aux batteries LFP sans nickel ni cobalt.",
+   "status": "Fait confirmé",
+   "source": "Allmind (oct. 2026) ; Koalagains"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un cours retombé",
+   "text": "Le titre a perdu environ 35 % entre son plus haut de 52 semaines (26,98 €) et 17,33 € mi-novembre 2026.",
+   "status": "Fait confirmé",
+   "source": "Halo ; Investing.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un actionnaire de référence qui sort",
+   "text": "GBL a vendu la moitié de sa participation fin 2025 (de 16 % à 8 %), ce qui a pesé sur le cours.",
+   "status": "Fait confirmé",
+   "source": "Simply Wall St ; Idéal Investisseur"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Prix des métaux",
+   "text": "Platine, palladium, rhodium, cobalt et germanium : leur baisse réduirait les revenus du recyclage et de la catalyse.",
+   "status": "Risque significatif",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Véhicule électrique",
+   "text": "La demande européenne et nord-américaine de batteries reste incertaine, et le passage au LFP réduit le marché des cathodes au nickel.",
+   "status": "Risque significatif",
+   "source": "Allmind (oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Fin des moteurs thermiques",
+   "text": "À long terme, les catalyseurs automobiles disparaissent avec les moteurs thermiques ; l'assouplissement européen de 2035 retarde ce risque.",
+   "status": "Risque modéré",
+   "source": "Test-Achats (févr. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Incidents industriels",
+   "text": "Le site de Hoboken concentre une grande partie du recyclage ; un arrêt aurait un fort impact.",
+   "status": "Risque modéré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Couvertures de prix",
+   "text": "Les couvertures prises en 2025 sur 50 à 80 % de l'exposition 2026-2027 limitent aussi le gain si les prix montent encore.",
+   "status": "Risque modéré",
+   "source": "Test-Achats (févr. 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une rentabilité retrouvée",
+   "text": "Bénéfice par action de 2,56 € en 2021, perte de 6,15 € en 2024 (dépréciation), puis 1,59 € en 2025 et 2,01 € sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des chiffres gonflés par les métaux",
+   "text": "Le chiffre d'affaires comptable (24,6 Md€ sur 12 mois) inclut la valeur des métaux ; hors métaux, il est d'environ 3,7 Md€.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre en nette hausse",
+   "text": "175 M€ en 2022, 343 M€ en 2024, 425 M€ en 2025 et 772 M€ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un dividende réduit",
+   "text": "0,80 € par action de 2021 à 2023, puis 0,50 € depuis 2024.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une rentabilité des capitaux élevée",
+   "text": "ROCE de 23 % au 1er semestre 2026 ; rendement des capitaux propres de 23 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La sensibilité aux prix des métaux",
+   "text": "Quelle part de l'EBITDA 2026 viendrait d'un retour des métaux à leurs prix de 2025 ?",
+   "status": "À creuser",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le partenariat dans les batteries",
+   "text": "Avancement des discussions pour un partenaire dans les cathodes de batteries.",
+   "status": "À creuser",
+   "source": "Feuille de route 2028 (2025) ; communiqué Umicore"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La baisse d'octobre 2026",
+   "text": "Une note d'analyste plus prudente sur le cobalt et les métaux précieux semble l'avoir déclenchée ; à confirmer.",
+   "status": "À creuser",
+   "source": "Allmind (oct. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "L'extension du raffinage hydrométallurgique",
+   "text": "Décision d'investissement attendue au 2e semestre 2026 à Hoboken.",
+   "status": "À creuser",
+   "source": "chemXplore"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Résultats exceptionnellement favorables",
+   "text": "Marge d'EBITDA ajusté de 30 % au 1er semestre 2026 : un niveau élevé lié aux prix des métaux, difficile à tenir dans la durée.",
+   "status": "Point de vigilance",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dépréciation massive en 2024",
+   "text": "1,6 Md€ (6,65 € par action) dans les batteries après de mauvais choix technologiques.",
+   "status": "Fait confirmé",
+   "source": "Test-Achats (févr. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Vente d'un actionnaire de référence",
+   "text": "GBL n'est plus qu'à 8 % du capital après sa vente de fin 2025.",
+   "status": "Point de vigilance",
+   "source": "Simply Wall St"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Marges comptables trompeuses",
+   "text": "Rapportées au chiffre d'affaires métaux compris, les marges paraissent très faibles (moins de 5 %).",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Transactions des dirigeants",
+   "text": "Les déclarations des dirigeants n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Peu cher, mais sur des bénéfices de haut de cycle",
+   "text": "Au cours de 17,33 €, Umicore vaut environ 4,2 Md€, soit 5,5 fois l'EBITDA ajusté attendu pour 2026 et 8,7 fois le bénéfice des 12 derniers mois. Johnson Matthey se paie environ 8,7 fois l'EBITDA. Le scénario central de cette analyse, qui suppose une normalisation des prix des métaux, donne environ 17 €, proche du cours ; l'objectif moyen des analystes recensés par Investing.com est d'environ 25,6 €.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; stockanalysis.com ; Investing.com"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Historique",
+   "text": "Umicore se payait 8 à 10 fois l'EBITDA et 14 à 16 fois les bénéfices de 2021 à 2023 ; il est aujourd'hui bien en dessous.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Johnson Matthey : environ 15 fois les bénéfices attendus et 8,7 fois l'EBITDA.",
+   "status": "Donnée partielle",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Analystes",
+   "text": "JPMorgan et Deutsche Bank à l'achat (objectifs de 28 et 27,5 € en août) ; Berenberg est passé à « conserver » en juin.",
+   "status": "Donnée à relativiser",
+   "source": "Investing.com ; Option Finance"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels 2026, vers le 19 février 2027 (date estimée)",
+   "text": "Confirmation d'un EBITDA ajusté supérieur à 1 Md€ et prévisions 2027.",
+   "status": "Prochaine échéance",
+   "source": "Allinvestview"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Partenariat dans les batteries",
+   "text": "Un accord réduirait les pertes et les besoins d'investissement.",
+   "status": "Prochaine échéance",
+   "source": "Feuille de route 2028 (2025) ; communiqué Umicore"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Prix des métaux précieux",
+   "text": "Principal moteur des résultats du recyclage.",
+   "status": "Partiellement intégré",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Investissement à Hoboken",
+   "text": "Extension du raffinage hydrométallurgique, décision au 2e semestre 2026.",
+   "status": "Prochaine échéance",
+   "source": "chemXplore"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une chute des prix des métaux combinée à de nouvelles dépréciations dans les batteries.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Hausse des résultats dans toutes les activités, meilleure génération de cash et bilan solide.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "2026 : EBITDA ajusté légèrement supérieur à 1 Md€, en supposant des prix des métaux proches de ceux de juin et pas de dégradation macroéconomique majeure.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Recyclage (EBITDA en forte hausse), catalyse stable, matériaux spéciaux (germanium).",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Incertitudes macroéconomiques et difficultés du marché du véhicule électrique.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Pas de prévision chiffrée pour 2027 ni de calendrier pour un partenaire dans les batteries.",
+   "status": "Non publié",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant ; lecture à partir du communiqué et de résumés de presse.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels en février 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "GBL",
+   "text": "Le holding belge GBL détient environ 8 % du capital après avoir vendu la moitié de sa participation fin 2025.",
+   "status": "Fait confirmé",
+   "source": "Simply Wall St ; Idéal Investisseur"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Autres actionnaires",
+   "text": "Goldman Sachs a déclaré une participation de 5,4 % ; Silchester est passé sous 5 % fin octobre 2025.",
+   "status": "Fait confirmé",
+   "source": "Parqet ; ResearchPool"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Dirigeants",
+   "text": "Bart Sap est directeur général ; les transactions des dirigeants n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "Un actionnariat sans actionnaire de contrôle rend le titre sensible aux ventes de gros blocs.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Métaux durablement chers et batteries à l'équilibre : la valeur pourrait approcher 30 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Normalisation des prix des métaux et lente amélioration des batteries : environ 17 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Chute des métaux et nouvelles pertes dans les batteries : la valeur pourrait tomber vers 7 à 10 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "EBITDA ajusté",
+   "text": "577 M€ au 1er semestre 2026 ; plus de 1 Md€ attendu sur l'année.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Dette nette / EBITDA",
+   "text": "1,52 fois au 30 juin 2026 ; objectif sous 2 fois.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM ; chemXplore"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cathodes de batteries",
+   "text": "Pertes, volumes et éventuel partenaire.",
+   "status": "",
+   "source": "Feuille de route 2028 (2025) ; communiqué Umicore"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Prix des métaux",
+   "text": "Platine, palladium, rhodium, cobalt, germanium.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cash-flow libre",
+   "text": "772 M€ sur 12 mois à fin juin 2026.",
+   "status": "",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "les prix des métaux restent élevés en 2027 et que les batteries trouvent un partenaire : l'EBITDA pourrait rester au-dessus de 1 Md€.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "l'EBITDA ajusté retombe sous 800 M€ en 2027 avec une nouvelle dépréciation dans les batteries.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un vrai savoir-faire dans le recyclage, un métier difficile dans les batteries",
+   "text": "Le recyclage de métaux précieux complexes et les catalyseurs reposent sur une technologie et des autorisations difficiles à reproduire. Dans les cathodes de batteries, Umicore n'a pas d'avantage de coût face aux producteurs asiatiques.",
+   "status": "Opinion de l'analyse",
+   "source": "Koalagains"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Chiffre d'affaires hors métaux",
+   "text": "Le modèle part du chiffre d'affaires hors métaux (environ 3,7 Md€ sur 12 mois), plus représentatif de l'activité que le chiffre comptable de 24,6 Md€.",
+   "status": "Hypothèse",
+   "source": "Résultats semestriels 2026 (31 juil. 2026) ; communiqué Umicore, chemXplore, SMM"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Marges normalisées",
+   "text": "Le scénario central retient une marge d'EBIT de 16 %, en dessous du 1er semestre 2026 (environ 23 %), pour tenir compte d'une baisse probable des prix des métaux.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Résultat",
+   "text": "Environ 7 € (pessimiste), 17 € (central) et 30 € (optimiste) par action, contre 17,33 € de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

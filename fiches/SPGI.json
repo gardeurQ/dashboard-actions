@@ -1,0 +1,1297 @@
+{
+ "company": {
+  "ticker": "SPGI",
+  "name": "S&P Global",
+  "initials": "SP",
+  "listing": "NYSE : SPGI",
+  "currency": "USD",
+  "symbol": "$",
+  "as_of": "Novembre 2026",
+  "country": "États-Unis",
+  "tag": "Action américaine (hors PEA)",
+  "sector": "Notation financière, indices et données de marché",
+  "price_basis": "Cours en dollars : clôtures mensuelles de digrin.com (« real price ») depuis janvier 2018, non ajustées de la scission de Mobility le 1er juillet 2026 (les cours d'avant cette date incluent la valeur de Mobility). Le dernier point est le cours du 13 novembre 2026 (472,91 $).",
+  "shares_m": 289.9,
+  "net_debt_m": 11140,
+  "verdict": "Positif prudent",
+  "verdict_line": "Un actif de grande qualité, moins cher que son histoire après la peur de l'IA",
+  "fund_note": "Exercices calendaires. Les années 2021 à 2025 incluent Mobility, scindée le 1er juillet 2026 (Mobility Global, NYSE : MBGL) ; la ligne « 12 mois » (octobre 2025 à septembre 2026) l'inclut encore pour trois trimestres, avec des multiples au cours du 13 novembre 2026. La fusion avec IHS Markit (février 2022) explique la hausse du nombre d'actions et des écarts d'acquisition, donc la chute de la rentabilité des fonds propres entre 2021 et 2022. Les montants annuels de dividendes et de rachats ne sont pas détaillés ici."
+ },
+ "prices": [
+  {
+   "date": "2018-01-01",
+   "close": 181.1
+  },
+  {
+   "date": "2018-02-01",
+   "close": 191.8
+  },
+  {
+   "date": "2018-03-01",
+   "close": 191.06
+  },
+  {
+   "date": "2018-04-01",
+   "close": 188.6
+  },
+  {
+   "date": "2018-05-01",
+   "close": 197.5
+  },
+  {
+   "date": "2018-06-01",
+   "close": 203.89
+  },
+  {
+   "date": "2018-07-01",
+   "close": 200.44
+  },
+  {
+   "date": "2018-08-01",
+   "close": 207.05
+  },
+  {
+   "date": "2018-09-01",
+   "close": 195.39
+  },
+  {
+   "date": "2018-10-01",
+   "close": 182.32
+  },
+  {
+   "date": "2018-11-01",
+   "close": 182.86
+  },
+  {
+   "date": "2018-12-01",
+   "close": 169.94
+  },
+  {
+   "date": "2019-01-01",
+   "close": 191.65
+  },
+  {
+   "date": "2019-02-01",
+   "close": 200.37
+  },
+  {
+   "date": "2019-03-01",
+   "close": 210.55
+  },
+  {
+   "date": "2019-04-01",
+   "close": 220.66
+  },
+  {
+   "date": "2019-05-01",
+   "close": 213.88
+  },
+  {
+   "date": "2019-06-01",
+   "close": 227.79
+  },
+  {
+   "date": "2019-07-01",
+   "close": 244.95
+  },
+  {
+   "date": "2019-08-01",
+   "close": 260.19
+  },
+  {
+   "date": "2019-09-01",
+   "close": 244.98
+  },
+  {
+   "date": "2019-10-01",
+   "close": 257.99
+  },
+  {
+   "date": "2019-11-01",
+   "close": 264.65
+  },
+  {
+   "date": "2019-12-01",
+   "close": 273.05
+  },
+  {
+   "date": "2020-01-01",
+   "close": 293.73
+  },
+  {
+   "date": "2020-02-01",
+   "close": 265.91
+  },
+  {
+   "date": "2020-03-01",
+   "close": 245.05
+  },
+  {
+   "date": "2020-04-01",
+   "close": 292.88
+  },
+  {
+   "date": "2020-05-01",
+   "close": 325.02
+  },
+  {
+   "date": "2020-06-01",
+   "close": 329.48
+  },
+  {
+   "date": "2020-07-01",
+   "close": 350.25
+  },
+  {
+   "date": "2020-08-01",
+   "close": 366.42
+  },
+  {
+   "date": "2020-09-01",
+   "close": 360.6
+  },
+  {
+   "date": "2020-10-01",
+   "close": 322.73
+  },
+  {
+   "date": "2020-11-01",
+   "close": 351.78
+  },
+  {
+   "date": "2020-12-01",
+   "close": 328.73
+  },
+  {
+   "date": "2021-01-01",
+   "close": 317.0
+  },
+  {
+   "date": "2021-02-01",
+   "close": 329.36
+  },
+  {
+   "date": "2021-03-01",
+   "close": 352.87
+  },
+  {
+   "date": "2021-04-01",
+   "close": 390.39
+  },
+  {
+   "date": "2021-05-01",
+   "close": 379.47
+  },
+  {
+   "date": "2021-06-01",
+   "close": 410.45
+  },
+  {
+   "date": "2021-07-01",
+   "close": 428.72
+  },
+  {
+   "date": "2021-08-01",
+   "close": 443.82
+  },
+  {
+   "date": "2021-09-01",
+   "close": 424.89
+  },
+  {
+   "date": "2021-10-01",
+   "close": 474.16
+  },
+  {
+   "date": "2021-11-01",
+   "close": 455.73
+  },
+  {
+   "date": "2021-12-01",
+   "close": 471.93
+  },
+  {
+   "date": "2022-01-01",
+   "close": 415.22
+  },
+  {
+   "date": "2022-02-01",
+   "close": 375.7
+  },
+  {
+   "date": "2022-03-01",
+   "close": 410.18
+  },
+  {
+   "date": "2022-04-01",
+   "close": 376.5
+  },
+  {
+   "date": "2022-05-01",
+   "close": 349.48
+  },
+  {
+   "date": "2022-06-01",
+   "close": 337.06
+  },
+  {
+   "date": "2022-07-01",
+   "close": 376.93
+  },
+  {
+   "date": "2022-08-01",
+   "close": 352.18
+  },
+  {
+   "date": "2022-09-01",
+   "close": 305.35
+  },
+  {
+   "date": "2022-10-01",
+   "close": 321.25
+  },
+  {
+   "date": "2022-11-01",
+   "close": 352.8
+  },
+  {
+   "date": "2022-12-01",
+   "close": 334.94
+  },
+  {
+   "date": "2023-01-01",
+   "close": 374.94
+  },
+  {
+   "date": "2023-02-01",
+   "close": 341.2
+  },
+  {
+   "date": "2023-03-01",
+   "close": 344.77
+  },
+  {
+   "date": "2023-04-01",
+   "close": 362.58
+  },
+  {
+   "date": "2023-05-01",
+   "close": 367.43
+  },
+  {
+   "date": "2023-06-01",
+   "close": 400.89
+  },
+  {
+   "date": "2023-07-01",
+   "close": 394.51
+  },
+  {
+   "date": "2023-08-01",
+   "close": 390.86
+  },
+  {
+   "date": "2023-09-01",
+   "close": 365.41
+  },
+  {
+   "date": "2023-10-01",
+   "close": 349.31
+  },
+  {
+   "date": "2023-11-01",
+   "close": 415.83
+  },
+  {
+   "date": "2023-12-01",
+   "close": 440.52
+  },
+  {
+   "date": "2024-01-01",
+   "close": 448.35
+  },
+  {
+   "date": "2024-02-01",
+   "close": 428.38
+  },
+  {
+   "date": "2024-03-01",
+   "close": 425.45
+  },
+  {
+   "date": "2024-04-01",
+   "close": 415.83
+  },
+  {
+   "date": "2024-05-01",
+   "close": 427.51
+  },
+  {
+   "date": "2024-06-01",
+   "close": 446.0
+  },
+  {
+   "date": "2024-07-01",
+   "close": 484.73
+  },
+  {
+   "date": "2024-08-01",
+   "close": 513.24
+  },
+  {
+   "date": "2024-09-01",
+   "close": 516.62
+  },
+  {
+   "date": "2024-10-01",
+   "close": 480.36
+  },
+  {
+   "date": "2024-11-01",
+   "close": 522.51
+  },
+  {
+   "date": "2024-12-01",
+   "close": 498.03
+  },
+  {
+   "date": "2025-01-01",
+   "close": 521.41
+  },
+  {
+   "date": "2025-02-01",
+   "close": 533.74
+  },
+  {
+   "date": "2025-03-01",
+   "close": 508.1
+  },
+  {
+   "date": "2025-04-01",
+   "close": 500.05
+  },
+  {
+   "date": "2025-05-01",
+   "close": 512.86
+  },
+  {
+   "date": "2025-06-01",
+   "close": 527.29
+  },
+  {
+   "date": "2025-07-01",
+   "close": 551.1
+  },
+  {
+   "date": "2025-08-01",
+   "close": 548.44
+  },
+  {
+   "date": "2025-09-01",
+   "close": 486.71
+  },
+  {
+   "date": "2025-10-01",
+   "close": 487.21
+  },
+  {
+   "date": "2025-11-01",
+   "close": 498.83
+  },
+  {
+   "date": "2025-12-01",
+   "close": 522.59
+  },
+  {
+   "date": "2026-01-01",
+   "close": 527.79
+  },
+  {
+   "date": "2026-02-01",
+   "close": 441.88
+  },
+  {
+   "date": "2026-03-01",
+   "close": 425.34
+  },
+  {
+   "date": "2026-04-01",
+   "close": 431.23
+  },
+  {
+   "date": "2026-05-01",
+   "close": 424.0
+  },
+  {
+   "date": "2026-06-01",
+   "close": 407.26
+  },
+  {
+   "date": "2026-07-01",
+   "close": 411.93
+  },
+  {
+   "date": "2026-08-01",
+   "close": 435.84
+  },
+  {
+   "date": "2026-09-01",
+   "close": 394.47
+  },
+  {
+   "date": "2026-10-01",
+   "close": 466.55
+  },
+  {
+   "date": "2026-11-01",
+   "close": 472.91
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 8297,
+   "gross_profit": 6117,
+   "operating_income": 4532,
+   "net_income": 3024,
+   "eps": 12.51,
+   "fcf": 3563,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 73.73,
+   "op_margin": 54.62,
+   "net_margin": 36.45,
+   "fcf_margin": 42.94,
+   "pe": 37.59,
+   "ps": 13.7,
+   "ev_ebitda": 24.61,
+   "fcf_yield": 3.13,
+   "div_yield": 0.65,
+   "debt_equity": 0.9,
+   "debt_ebitda": 1.03,
+   "current_ratio": 2.31,
+   "quick_ratio": 2.14,
+   "roe": 73.42,
+   "roic": 88.91,
+   "payout": 24.57,
+   "buyback_yield": 0.12
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 11181,
+   "gross_profit": 7428,
+   "operating_income": 3941,
+   "net_income": 3248,
+   "eps": 10.2,
+   "fcf": 2514,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 66.43,
+   "op_margin": 35.25,
+   "net_margin": 29.05,
+   "fcf_margin": 22.48,
+   "pe": 33.6,
+   "ps": 9.76,
+   "ev_ebitda": 24.72,
+   "fcf_yield": 2.3,
+   "div_yield": 0.98,
+   "debt_equity": 0.29,
+   "debt_ebitda": 2.29,
+   "current_ratio": 0.95,
+   "quick_ratio": 0.63,
+   "roe": 15.56,
+   "roic": 10.91,
+   "payout": 31.53,
+   "buyback_yield": -31.72
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 12497,
+   "gross_profit": 8356,
+   "operating_income": 4573,
+   "net_income": 2626,
+   "eps": 8.23,
+   "fcf": 3567,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 66.86,
+   "op_margin": 36.59,
+   "net_margin": 21.01,
+   "fcf_margin": 28.54,
+   "pe": 53.14,
+   "ps": 11.17,
+   "ev_ebitda": 26.88,
+   "fcf_yield": 2.56,
+   "div_yield": 0.81,
+   "debt_equity": 0.32,
+   "debt_ebitda": 2.07,
+   "current_ratio": 0.84,
+   "quick_ratio": 0.68,
+   "roe": 7.43,
+   "roic": 7.28,
+   "payout": 43.68,
+   "buyback_yield": -0.13
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 14208,
+   "gross_profit": 9847,
+   "operating_income": 5792,
+   "net_income": 3852,
+   "eps": 12.35,
+   "fcf": 5565,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 69.31,
+   "op_margin": 40.77,
+   "net_margin": 27.11,
+   "fcf_margin": 39.17,
+   "pe": 40.08,
+   "ps": 10.87,
+   "ev_ebitda": 24.28,
+   "fcf_yield": 3.6,
+   "div_yield": 0.73,
+   "debt_equity": 0.32,
+   "debt_ebitda": 1.7,
+   "current_ratio": 0.85,
+   "quick_ratio": 0.71,
+   "roe": 11.02,
+   "roic": 9.4,
+   "payout": 29.44,
+   "buyback_yield": 2.2
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 15336,
+   "gross_profit": 10773,
+   "operating_income": 6465,
+   "net_income": 4471,
+   "eps": 14.66,
+   "fcf": 5456,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 70.25,
+   "op_margin": 42.16,
+   "net_margin": 29.15,
+   "fcf_margin": 35.58,
+   "pe": 35.39,
+   "ps": 10.32,
+   "ev_ebitda": 22.65,
+   "fcf_yield": 3.45,
+   "div_yield": 0.73,
+   "debt_equity": 0.38,
+   "debt_ebitda": 1.77,
+   "current_ratio": 0.82,
+   "quick_ratio": 0.69,
+   "roe": 13.09,
+   "roic": 10.43,
+   "payout": 26.17,
+   "buyback_yield": 2.18
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-09-30",
+   "revenue": 16290,
+   "gross_profit": 11570,
+   "operating_income": 7180,
+   "net_income": 4990,
+   "eps": 16.81,
+   "fcf": 5680,
+   "ocf": 5830,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 2440,
+   "lt_debt": "",
+   "equity": 25180,
+   "gross_margin": 71.03,
+   "op_margin": 44.08,
+   "net_margin": 30.63,
+   "fcf_margin": 34.87,
+   "pe": 28.13,
+   "ps": 8.42,
+   "ev_ebitda": 17.65,
+   "fcf_yield": 4.14,
+   "div_yield": 0.82,
+   "debt_equity": 0.54,
+   "debt_ebitda": 1.6,
+   "current_ratio": 0.74,
+   "quick_ratio": 0.64,
+   "roe": 17.88,
+   "roic": 13.03,
+   "payout": 23.08,
+   "buyback_yield": 3.29
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires (hors Mobility)",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 3680,
+   "prev_label": "Consensus",
+   "prev": 3640,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net (comptable)",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 1240,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 1176,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action dilué (comptable)",
+   "unit": "$",
+   "q_label": "T3 2026",
+   "q": 4.25,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 3.86,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action dilué (ajusté)",
+   "unit": "$",
+   "q_label": "T3 2026",
+   "q": 4.58,
+   "prev_label": "Consensus",
+   "prev": 4.42,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance du chiffre d'affaires des indices",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 20,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance du chiffre d'affaires de la notation",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 2,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Rachats d'actions du trimestre",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 2600,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Dette financière",
+   "unit": "M$",
+   "q_label": "30 sept. 2026",
+   "q": 13060,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Objectif de bénéfice par action ajusté 2026 (milieu de fourchette)",
+   "unit": "$",
+   "q_label": "Nouveau",
+   "q": 17.83,
+   "prev_label": "Précédent",
+   "prev": 17.63,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "S&P Global",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 28.13,
+   "fwd_pe": 24.33,
+   "ps": 8.42,
+   "ev_sales": 9.1,
+   "ev_ebitda": 17.65,
+   "p_fcf": 24.14,
+   "fcf_yield": 4.14,
+   "div_yield": 0.82,
+   "source": "calcul de cette analyse au cours du 13 nov. 2026, comptes de stockanalysis.com (12 mois au 30 sept. 2026)"
+  },
+  {
+   "company": "MSCI",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 34.82,
+   "fwd_pe": 30.33,
+   "ps": 13.7,
+   "ev_sales": 15.64,
+   "ev_ebitda": 26.55,
+   "p_fcf": 29.75,
+   "fcf_yield": 3.36,
+   "div_yield": 1.25,
+   "source": "calcul de cette analyse (voir la fiche MSCI)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 14600,
+   "rev_growth": 4.0,
+   "op_margin": 44.0,
+   "tax_rate": 22.0,
+   "da_pct": 7.5,
+   "capex_pct": 1.0,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 2.5,
+   "rationale": "Point de départ : chiffre d'affaires 2026 hors Mobility estimé par cette analyse (environ 14,6 Md$). L'IA grignote les données et les émissions obligataires ralentissent : croissance de 4 % par an et marge de 44 %."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 14600,
+   "rev_growth": 7.0,
+   "op_margin": 48.0,
+   "tax_rate": 22.0,
+   "da_pct": 7.5,
+   "capex_pct": 1.0,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 3.0,
+   "rationale": "Croissance proche de l'objectif interne de 2026 (7,5 à 8,5 % hors effets de change et d'acquisitions) puis un peu plus lente, marge de 48 %."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 14600,
+   "rev_growth": 9.5,
+   "op_margin": 51.0,
+   "tax_rate": 22.0,
+   "da_pct": 7.5,
+   "capex_pct": 1.0,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 8.0,
+   "terminal_g": 3.5,
+   "rationale": "Indices et notation restent dynamiques et l'IA devient un relais de revenus : croissance de 9,5 % par an et marge de 51 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 5,
+   "peer1": "Moody's",
+   "peer1_score": 5,
+   "peer2": "MSCI",
+   "peer2_score": 4,
+   "comment": "« S&P 500 » et la notation S&P sont des références mondiales ; la marque est en elle-même un gage de crédibilité pour les émetteurs."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 4,
+   "peer1": "Moody's",
+   "peer1_score": 4,
+   "peer2": "MSCI",
+   "peer2_score": 5,
+   "comment": "Les fonds indiciels sont liés contractuellement à l'indice qu'ils répliquent ; les clients de Capital IQ ont intégré les données dans leurs outils."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 4,
+   "peer1": "Moody's",
+   "peer1_score": 4,
+   "peer2": "MSCI",
+   "peer2_score": 4,
+   "comment": "Les investisseurs exigent des notes reconnues, ce qui pousse les émetteurs vers S&P et Moody's ; plus un indice est suivi, plus il attire de produits."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 5,
+   "peer1": "Moody's",
+   "peer1_score": 5,
+   "peer2": "MSCI",
+   "peer2_score": 4,
+   "comment": "Oligopole de la notation et licences d'indices proportionnelles aux encours : hausses de prix régulières."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 4,
+   "peer1": "Moody's",
+   "peer1_score": 4,
+   "peer2": "MSCI",
+   "peer2_score": 4,
+   "comment": "Présence mondiale auprès des émetteurs, des banques et des gérants."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 5,
+   "peer1": "Moody's",
+   "peer1_score": 4,
+   "peer2": "MSCI",
+   "peer2_score": 5,
+   "comment": "Indices, méthodologies de notation, bases de données historiques et données sur l'énergie (ex-Platts)."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 4,
+   "peer1": "Moody's",
+   "peer1_score": 4,
+   "peer2": "MSCI",
+   "peer2_score": 4,
+   "comment": "Coût marginal faible pour un nouveau client ou une nouvelle note ; l'échelle amortit les investissements technologiques."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Un actif d'exception que le marché a déclassé par peur de l'IA",
+   "text": "S&P Global réunit la notation financière, les indices (dont le S&P 500) et des données de marché, avec 44 % de marge d'exploitation et 5,7 Md$ de cash-flow libre. Le titre est passé de 528 $ fin janvier à 394 $ fin septembre, sous l'effet des craintes que l'IA ne fragilise les activités de données, avant de rebondir après un bon troisième trimestre. À environ 24 fois le bénéfice attendu, il cote nettement sous ses niveaux de 2021 à 2025. La thèse repose sur la résistance de la notation et des indices, et sur l'issue de la revue stratégique de Capital IQ.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un trimestre au-dessus des attentes et des objectifs relevés",
+   "text": "Bénéfice ajusté par action de 4,58 $ contre 4,42 $ attendus ; objectif annuel relevé à 17,70-17,95 $, croissance organique visée de 7,5 à 8,5 % et marge ajustée en hausse de 0,75 à 1 point.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (27 oct. 2026) ; Zacks, 24/7 Wall St., finsee.ai, RTTNews"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Les indices en forte croissance",
+   "text": "Chiffre d'affaires des indices +20 % au troisième trimestre, porté par les commissions liées aux encours des fonds indiciels.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (27 oct. 2026) ; Zacks, 24/7 Wall St., finsee.ai, RTTNews"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Plus de 7 Md$ de rachats en 2026",
+   "text": "2,6 Md$ rachetés au troisième trimestre et 4,1 Md$ depuis janvier ; la direction vise plus de 7 Md$ sur l'année, soit environ 5 % de la capitalisation.",
+   "status": "Annonce de la direction",
+   "source": "Zacks (oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation plus raisonnable que par le passé",
+   "text": "28 fois le bénéfice publié et 24 fois le bénéfice attendu, contre 34 à 53 fois en fin d'année de 2021 à 2025 ; rendement de cash-flow libre de 4,1 %.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 6 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "La notation ralentit",
+   "text": "Croissance de 2 % seulement au troisième trimestre ; selon un calcul de finsee.ai, l'objectif annuel implique un chiffre d'affaires en hausse d'environ 3 % au quatrième trimestre.",
+   "status": "Fait confirmé",
+   "source": "finsee.ai (oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "La menace de l'IA sur les données",
+   "text": "Le titre a chuté de 16 % en février 2026 ; la revue stratégique de Capital IQ et de Kensho pourrait aboutir à une séparation, sans qu'on sache à quel prix.",
+   "status": "Point de vigilance",
+   "source": "24/7 Wall St. (27 oct. 2026) ; digrin.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un bilan plus endetté",
+   "text": "Dette de 13,1 Md$ et dette nette ajustée de 2,1 fois l'EBITDA, pour financer en partie les rachats.",
+   "status": "Fait confirmé",
+   "source": "Zacks (oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Disruption par l'IA",
+   "text": "Des outils d'IA pourraient réduire la valeur des données et des analyses vendues aux banques et aux gérants (Capital IQ, recherche).",
+   "status": "Risque significatif",
+   "source": "24/7 Wall St. ; fn2.ai"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Cycle des émissions obligataires",
+   "text": "La notation dépend du volume d'émissions de dette ; une remontée des taux ou un marché du crédit fermé réduirait l'activité.",
+   "status": "Risque significatif",
+   "source": "finsee.ai (oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Retournement des marchés actions",
+   "text": "Les commissions des indices sont proportionnelles aux encours des fonds : une baisse des marchés les réduirait mécaniquement.",
+   "status": "Risque modéré",
+   "source": "Résultats du T3 2026 (27 oct. 2026) ; Zacks, 24/7 Wall St., finsee.ai, RTTNews"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Exécution des scissions",
+   "text": "Après Mobility, une éventuelle séparation de Capital IQ ajouterait des coûts et des incertitudes sur le périmètre.",
+   "status": "Risque modéré",
+   "source": "Conférence du T3 2026 (27 oct. 2026) ; Zacks"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une taille presque doublée par la fusion avec IHS Markit",
+   "text": "Chiffre d'affaires de 8,3 Md$ en 2021, 15,3 Md$ en 2025 et 16,3 Md$ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 6 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des marges qui remontent depuis la fusion",
+   "text": "Marge d'exploitation de 55 % en 2021, 35 % en 2022, puis 37 %, 41 %, 42 % et 44 % sur 12 mois, grâce aux synergies et à la baisse des amortissements.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 6 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre solide",
+   "text": "5,7 Md$ sur 12 mois, soit 114 % du bénéfice : les amortissements d'actifs acquis pèsent sur le résultat mais pas sur la trésorerie.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 6 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un nombre d'actions en baisse depuis 2023",
+   "text": "319 millions d'actions diluées en 2023 après la fusion, environ 290 millions aujourd'hui.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 6 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "L'issue de la revue de Capital IQ",
+   "text": "Vente, scission ou maintien : quel prix et quelle part du chiffre d'affaires et de la marge sont concernés ?",
+   "status": "À creuser",
+   "source": "Conférence du T3 2026 (27 oct. 2026) ; Zacks"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La monétisation de l'IA",
+   "text": "Les appels aux interfaces de programmation ont augmenté d'environ 50 %, mais le revenu correspondant n'est pas publié.",
+   "status": "À creuser",
+   "source": "Conférence du T3 2026 (27 oct. 2026) ; Zacks"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le chiffre d'affaires de référence hors Mobility",
+   "text": "Les comptes publiés mélangent encore des périodes avec et sans Mobility : la base pro forma 2025 doit être utilisée pour mesurer la croissance.",
+   "status": "À creuser",
+   "source": "Communiqué pro forma (6 juil. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écart entre bénéfice publié et ajusté",
+   "text": "4,25 $ publiés contre 4,58 $ ajustés au troisième trimestre : l'ajustement exclut surtout l'amortissement des actifs acquis.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (27 oct. 2026) ; Zacks, 24/7 Wall St., finsee.ai, RTTNews"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Liquidité courante faible",
+   "text": "Ratio de liquidité courante de 0,74 : habituel pour une société d'abonnements payés d'avance, mais à suivre avec la hausse de la dette.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com (statistiques au 6 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Historique de cours non comparable",
+   "text": "Les cours d'avant juillet 2026 incluent Mobility : les indicateurs techniques de long terme sont légèrement faussés.",
+   "status": "Point de vigilance",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Moins chère que son histoire, sans être bon marché",
+   "text": "À 472,91 $, S&P Global vaut environ 28 fois le bénéfice publié, 24 fois le bénéfice attendu, 17,7 fois l'EBITDA et 4,1 % de rendement de cash-flow libre. De 2021 à 2025, ces multiples étaient nettement plus élevés (22,7 à 26,9 fois l'EBITDA). Le scénario central du modèle d'actualisation se situe près du cours actuel : le prix intègre une croissance d'environ 7 % par an, sans grande marge de sécurité ni excès.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (statistiques au 6 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "MSCI cote plus cher (environ 30 fois le bénéfice attendu et 26,6 fois l'EBITDA), avec une croissance un peu plus rapide.",
+   "status": "Fait confirmé",
+   "source": "Calcul de cette analyse"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Objectif moyen d'environ 525 $ ; ce sont des opinions, pas des prévisions fiables.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com (statistiques au 6 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels, vers février 2027",
+   "text": "Ils donneront les premiers objectifs 2027 sur un périmètre sans Mobility.",
+   "status": "Prochaine échéance",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Conclusions de la revue de Capital IQ",
+   "text": "Une séparation à bon prix pourrait révéler de la valeur ; un abandon ou une vente à prix bas serait mal reçu.",
+   "status": "Non intégré",
+   "source": "Conférence du T3 2026 (27 oct. 2026) ; Zacks"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Émissions obligataires",
+   "text": "Une reprise des émissions relancerait la notation ; un resserrement monétaire prolongé les freinerait.",
+   "status": "Partiellement intégré",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une baisse du chiffre d'affaires des données liée à l'IA ou une chute durable des émissions de dette.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Des indices records, une notation résistante, la discipline sur les coûts et l'adoption croissante de ses outils d'IA.",
+   "status": "",
+   "source": "Conférence du T3 2026 (27 oct. 2026) ; Zacks"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Croissance organique 2026 relevée à 7,5-8,5 % (contre 6-8 %), marge ajustée en hausse de 0,75 à 1 point, bénéfice ajusté par action de 17,70 à 17,95 $ ; plus de 7 Md$ de rachats.",
+   "status": "",
+   "source": "Conférence du T3 2026 (27 oct. 2026) ; Zacks"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Indices liés aux fonds indiciels, données sur les marchés privés, outils d'IA intégrés à Capital IQ Pro.",
+   "status": "",
+   "source": "Conférence du T3 2026 (27 oct. 2026) ; Zacks"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Ralentissement de la notation et incertitude liée à la revue stratégique de Capital IQ.",
+   "status": "",
+   "source": "Conférence du T3 2026 (27 oct. 2026) ; Zacks"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant et tourné vers la transformation du portefeuille ; lecture à partir de résumés.",
+   "status": "",
+   "source": "Conférence du T3 2026 (27 oct. 2026) ; Zacks"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels vers février 2027 et premières indications 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Transactions d'initiés",
+   "text": "Les achats et ventes récents des dirigeants n'ont pas été vérifiés pour cette fiche.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Les indices et la notation accélèrent, l'IA devient un relais de revenus et la séparation de Capital IQ crée de la valeur.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 6 à 8 % par an, marges stables et rachats d'environ 5 % des actions par an.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "L'IA réduit la valeur des données, les émissions obligataires ralentissent et le multiple reste bas.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Croissance de la notation",
+   "text": "+2 % au troisième trimestre : un retour vers 5-10 % serait un signal positif.",
+   "status": "",
+   "source": "finsee.ai (oct. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Indices",
+   "text": "+20 % au troisième trimestre : très sensibles aux marchés actions.",
+   "status": "",
+   "source": "Résultats du T3 2026 (27 oct. 2026) ; Zacks, 24/7 Wall St., finsee.ai, RTTNews"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Revue de Capital IQ",
+   "text": "Annonce attendue sur l'avenir de Capital IQ et de Kensho.",
+   "status": "",
+   "source": "Conférence du T3 2026 (27 oct. 2026) ; Zacks"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Endettement",
+   "text": "Dette nette ajustée de 2,1 fois l'EBITDA : à surveiller si les rachats restent supérieurs au cash-flow libre.",
+   "status": "",
+   "source": "Zacks (oct. 2026)"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la notation réaccélère et les activités de données démontrent que l'IA augmente leurs revenus.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "les données perdent des clients au profit d'outils d'IA ou si la revue stratégique détruit de la valeur.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage large dans la notation et les indices",
+   "text": "Oligopole de la notation avec Moody's, indices de référence mondiaux et données propriétaires : l'avantage est solide. La partie la plus exposée est celle des données et de la recherche, où l'IA peut réduire les barrières.",
+   "status": "Opinion de l'analyse",
+   "source": "Conférence du T3 2026 (27 oct. 2026) ; Zacks"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Point de départ estimé",
+   "text": "Le chiffre d'affaires de départ (14,6 Md$) est une estimation de cette analyse pour 2026 hors Mobility, à partir de la base pro forma 2025 et de l'objectif de croissance ; ce n'est pas un chiffre publié.",
+   "status": "Hypothèse",
+   "source": "Communiqué pro forma (6 juil. 2026) ; Résultats du T3 2026 (27 oct. 2026) ; Zacks, 24/7 Wall St., finsee.ai, RTTNews"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "Environ 11,1 Md$ (13,6 Md$ de dette moins 2,4 Md$ de trésorerie au 30 septembre 2026).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 6 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Lecture",
+   "text": "Le modèle donne environ 307 $, 454 $ et 657 $ par action : le cours actuel est proche du scénario central. Ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

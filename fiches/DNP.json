@@ -1,0 +1,1037 @@
+{
+ "company": {
+  "ticker": "DNP",
+  "name": "Dino Polska",
+  "initials": "DI",
+  "listing": "Bourse de Varsovie : DNP",
+  "currency": "PLN",
+  "symbol": "zł",
+  "as_of": "Novembre 2026",
+  "country": "Pologne",
+  "tag": "Hors PEA (Pologne)",
+  "sector": "Supermarchés de proximité",
+  "price_basis": "Historique très incomplet, en zlotys, ajusté de la division des actions par 10 de 2025 : cours de fin d'année 2021-2025 (stockanalysis.com) et une huitaine de cours datés relevés dans la presse. Le dernier point est la clôture du 13 novembre 2026 (38,77 zł, Biznesradar). Le RSI, le MACD et le score de fenêtre d'entrée ne sont pas fiables pour cette valeur.",
+  "shares_m": 980.4,
+  "net_debt_m": 81,
+  "verdict": "Neutre",
+  "verdict_line": "Machine à ouvrir des magasins, mais des ventes à magasins comparables à l'arrêt et des marges en baisse",
+  "fund_note": "Exercices civils, montants en millions de zlotys. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec les multiples recalculés au cours de 38,77 zł. Dino ne verse pas de dividende. La dette nette retenue est celle de stockanalysis.com (81 M zł), hors dettes de location."
+ },
+ "prices": [
+  {
+   "date": "2021-12-01",
+   "close": 36.73
+  },
+  {
+   "date": "2022-12-01",
+   "close": 37.53
+  },
+  {
+   "date": "2023-12-01",
+   "close": 46.07
+  },
+  {
+   "date": "2024-12-01",
+   "close": 38.98
+  },
+  {
+   "date": "2025-05-01",
+   "close": 55.68
+  },
+  {
+   "date": "2025-07-01",
+   "close": 52.06
+  },
+  {
+   "date": "2025-10-01",
+   "close": 44.75
+  },
+  {
+   "date": "2025-11-01",
+   "close": 41.48
+  },
+  {
+   "date": "2025-12-01",
+   "close": 41.35
+  },
+  {
+   "date": "2026-01-01",
+   "close": 42.67
+  },
+  {
+   "date": "2026-04-01",
+   "close": 34.99
+  },
+  {
+   "date": "2026-07-01",
+   "close": 28.78
+  },
+  {
+   "date": "2026-10-01",
+   "close": 39.65
+  },
+  {
+   "date": "2026-11-01",
+   "close": 38.77
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 13362,
+   "gross_profit": 3324,
+   "operating_income": 1031,
+   "net_income": 805.3,
+   "eps": 0.82,
+   "fcf": -9.27,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 24.87,
+   "op_margin": 7.72,
+   "net_margin": 6.03,
+   "fcf_margin": -0.07,
+   "pe": 44.72,
+   "ps": 2.7,
+   "ev_ebitda": 29.74,
+   "fcf_yield": -0.03,
+   "div_yield": 0,
+   "debt_equity": 0.48,
+   "debt_ebitda": 1.15,
+   "current_ratio": 0.66,
+   "quick_ratio": 0.2,
+   "roe": 30.18,
+   "roic": 22.99,
+   "payout": 0,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 19802,
+   "gross_profit": 4763,
+   "operating_income": 1552,
+   "net_income": 1132,
+   "eps": 1.15,
+   "fcf": -192.48,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 24.05,
+   "op_margin": 7.84,
+   "net_margin": 5.72,
+   "fcf_margin": -0.97,
+   "pe": 32.5,
+   "ps": 1.86,
+   "ev_ebitda": 20.81,
+   "fcf_yield": -0.52,
+   "div_yield": 0,
+   "debt_equity": 0.43,
+   "debt_ebitda": 0.96,
+   "current_ratio": 0.73,
+   "quick_ratio": 0.2,
+   "roe": 31.13,
+   "roic": 25.77,
+   "payout": 0,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 25666,
+   "gross_profit": 5925,
+   "operating_income": 1882,
+   "net_income": 1405,
+   "eps": 1.43,
+   "fcf": 598.68,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 23.08,
+   "op_margin": 7.33,
+   "net_margin": 5.47,
+   "fcf_margin": 2.33,
+   "pe": 32.14,
+   "ps": 1.76,
+   "ev_ebitda": 20.8,
+   "fcf_yield": 1.32,
+   "div_yield": 0,
+   "debt_equity": 0.21,
+   "debt_ebitda": 0.52,
+   "current_ratio": 0.84,
+   "quick_ratio": 0.16,
+   "roe": 28.65,
+   "roic": 25.01,
+   "payout": 0,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 29274,
+   "gross_profit": 6811,
+   "operating_income": 1919,
+   "net_income": 1505,
+   "eps": 1.54,
+   "fcf": 995.54,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 23.27,
+   "op_margin": 6.55,
+   "net_margin": 5.14,
+   "fcf_margin": 3.4,
+   "pe": 25.39,
+   "ps": 1.31,
+   "ev_ebitda": 16.81,
+   "fcf_yield": 2.6,
+   "div_yield": 0,
+   "debt_equity": 0.15,
+   "debt_ebitda": 0.47,
+   "current_ratio": 0.83,
+   "quick_ratio": 0.25,
+   "roe": 23.7,
+   "roic": 23.25,
+   "payout": 0,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 33634,
+   "gross_profit": 7911,
+   "operating_income": 2058,
+   "net_income": 1558,
+   "eps": 1.59,
+   "fcf": 610.4,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 23.52,
+   "op_margin": 6.12,
+   "net_margin": 4.63,
+   "fcf_margin": 1.81,
+   "pe": 26.01,
+   "ps": 1.21,
+   "ev_ebitda": 16.08,
+   "fcf_yield": 1.51,
+   "div_yield": 0,
+   "debt_equity": 0.09,
+   "debt_ebitda": 0.29,
+   "current_ratio": 0.82,
+   "quick_ratio": 0.23,
+   "roe": 19.77,
+   "roic": 21.12,
+   "payout": 0,
+   "buyback_yield": ""
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 35628,
+   "gross_profit": 8356,
+   "operating_income": 2045,
+   "net_income": 1566,
+   "eps": 1.6,
+   "fcf": 669.1,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 23.45,
+   "op_margin": 5.74,
+   "net_margin": 4.39,
+   "fcf_margin": 1.88,
+   "pe": 24.23,
+   "ps": 1.07,
+   "ev_ebitda": 14.74,
+   "fcf_yield": 1.76,
+   "div_yield": 0,
+   "debt_equity": 0.09,
+   "debt_ebitda": 0.33,
+   "current_ratio": 0.8,
+   "quick_ratio": 0.23,
+   "roe": 18.2,
+   "roic": 17.85,
+   "payout": 0,
+   "buyback_yield": ""
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires du trimestre",
+   "unit": "Md zł",
+   "q_label": "T3 2026",
+   "q": 9.7,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 8.76,
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance à magasins comparables",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 0.1,
+   "prev_label": "S1 2026",
+   "prev": 2.2,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA du trimestre",
+   "unit": "M zł",
+   "q_label": "T3 2026",
+   "q": 785.5,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 750.2,
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge d'EBITDA",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 8.1,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 8.6,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net du trimestre",
+   "unit": "M zł",
+   "q_label": "T3 2026",
+   "q": 483,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 482,
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires sur 9 mois",
+   "unit": "Md zł",
+   "q_label": "9 mois 2026",
+   "q": 27.7,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 24.74,
+   "good_when": "up"
+  },
+  {
+   "metric": "Nombre de magasins",
+   "unit": "",
+   "q_label": "30 sept. 2026",
+   "q": 3283,
+   "prev_label": "30 juin 2026",
+   "prev": 3176,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Ouvertures de magasins sur 9 mois",
+   "unit": "",
+   "q_label": "9 mois 2026",
+   "q": 256,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Investissements sur 9 mois",
+   "unit": "Md zł",
+   "q_label": "9 mois 2026",
+   "q": 1.85,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 1.58,
+   "good_when": "down"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Dino Polska",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 24.23,
+   "fwd_pe": "",
+   "ps": 1.07,
+   "ev_sales": 1.07,
+   "ev_ebitda": 14.74,
+   "p_fcf": 56.81,
+   "fcf_yield": 1.76,
+   "div_yield": 0,
+   "source": "calcul de cette analyse (cours du 13 nov. 2026, comptes des 12 mois à fin juin)"
+  },
+  {
+   "company": "Jerónimo Martins (Biedronka)",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 19.57,
+   "fwd_pe": 15.72,
+   "ps": 0.35,
+   "ev_sales": 0.45,
+   "ev_ebitda": 8.19,
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "stockanalysis.com (ligne de Lisbonne, relevé le 13 nov. 2026)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 35628,
+   "rev_growth": 6.0,
+   "op_margin": 5.0,
+   "tax_rate": 19.0,
+   "da_pct": 1.5,
+   "capex_pct": 4.5,
+   "nwc_pct": -5.0,
+   "other_pct": 0.0,
+   "wacc": 10.0,
+   "terminal_g": 3.0,
+   "rationale": "Concurrence de Biedronka et déflation alimentaire durables : croissance de 6 % par an et marge opérationnelle de 5 % ; taux d'actualisation de 10 % en zlotys."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 35628,
+   "rev_growth": 9.0,
+   "op_margin": 5.8,
+   "tax_rate": 19.0,
+   "da_pct": 1.5,
+   "capex_pct": 4.0,
+   "nwc_pct": -5.0,
+   "other_pct": 0.0,
+   "wacc": 9.5,
+   "terminal_g": 3.5,
+   "rationale": "Ouvertures de magasins au rythme actuel puis ralentissement : croissance de 9 % par an et marge de 5,8 %, proche des 12 derniers mois ; investissements moyens de 4 % des ventes, moins que le rythme actuel, car l'expansion ralentit ; les fournisseurs financent le besoin en fonds de roulement."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 35628,
+   "rev_growth": 12.0,
+   "op_margin": 6.5,
+   "tax_rate": 19.0,
+   "da_pct": 1.5,
+   "capex_pct": 3.5,
+   "nwc_pct": -5.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 4.0,
+   "rationale": "Expansion soutenue et retour des marges vers 2024 : croissance de 12 % par an et marge de 6,5 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Emplacements",
+   "score": 4,
+   "peer1": "Biedronka",
+   "peer1_score": 4,
+   "peer2": "Lidl",
+   "peer2_score": 3,
+   "comment": "Supermarchés de proximité dans les petites villes et villages, souvent sans concurrent direct à proximité."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 1,
+   "peer1": "Biedronka",
+   "peer1_score": 1,
+   "peer2": "Lidl",
+   "peer2_score": 1,
+   "comment": "Le client peut changer de magasin à chaque course."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 1,
+   "peer1": "Biedronka",
+   "peer1_score": 1,
+   "peer2": "Lidl",
+   "peer2_score": 1,
+   "comment": "Aucun effet de réseau."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 2,
+   "peer1": "Biedronka",
+   "peer1_score": 3,
+   "peer2": "Lidl",
+   "peer2_score": 3,
+   "comment": "Faible : Biedronka mène une guerre des prix qui pèse sur les marges de Dino."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 4,
+   "peer1": "Biedronka",
+   "peer1_score": 5,
+   "peer2": "Lidl",
+   "peer2_score": 4,
+   "comment": "Magasins standardisés en propriété, logistique intégrée et panneaux solaires sur la quasi-totalité du réseau."
+  },
+  {
+   "dimension": "Échelle",
+   "score": 3,
+   "peer1": "Biedronka",
+   "peer1_score": 5,
+   "peer2": "Lidl",
+   "peer2_score": 4,
+   "comment": "Plus de 3 280 magasins, mais Biedronka reste le leader polonais."
+  },
+  {
+   "dimension": "Exécution",
+   "score": 5,
+   "peer1": "Biedronka",
+   "peer1_score": 4,
+   "peer2": "Lidl",
+   "peer2_score": 4,
+   "comment": "Capacité d'ouverture remarquable : plus de 300 magasins par an."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Une croissance par les ouvertures, une rentabilité qui s'effrite",
+   "text": "Dino Polska a multiplié son chiffre d'affaires par 2,7 depuis 2021 en ouvrant plus de 300 supermarchés par an dans la Pologne rurale. Mais les ventes à magasins comparables sont quasi nulles (+0,1 % au 3e trimestre 2026), la déflation alimentaire et la concurrence de Biedronka écrasent les marges, et le bénéfice stagne. Le titre a été divisé par deux depuis son pic de 2025, et se paie environ 25 fois les bénéfices. C'est raisonnable pour un champion de la croissance, cher si la croissance des bénéfices reste proche de zéro.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une expansion inégalée",
+   "text": "3 283 magasins fin septembre 2026, avec 256 ouvertures sur 9 mois et une surface de vente en hausse d'environ 12 % par an.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine ; Résultats semestriels 2026 (août 2026) ; Quartr, rapport Dino Polska"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un bilan presque sans dette",
+   "text": "Dette nette d'environ 81 M zł, soit 0,03 fois l'EBITDA hors locations ; magasins détenus en propre.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une rentabilité des capitaux encore élevée",
+   "text": "Rendement des capitaux propres de 18 % et ROIC de 18 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation revenue à des niveaux bas",
+   "text": "Environ 25 fois les bénéfices et 15 fois l'EBITDA, contre 32 à 45 fois les bénéfices en 2021-2023.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Le marché rural",
+   "text": "Les petites villes polonaises restent moins couvertes par les grandes chaînes ; potentiel de plusieurs milliers de magasins selon la société.",
+   "status": "Hypothèse",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des ventes à magasins comparables à l'arrêt",
+   "text": "+0,1 % au 3e trimestre 2026 et +2,2 % au 1er semestre, à cause de la déflation alimentaire.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine ; Résultats semestriels 2026 (août 2026) ; Quartr, rapport Dino Polska"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des marges qui baissent",
+   "text": "Marge d'EBITDA de 8,1 % au 3e trimestre 2026 contre 8,6 % ; marge opérationnelle de 7,8 % en 2022 à 5,7 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un bénéfice qui stagne",
+   "text": "Résultat net du 3e trimestre de 483 M zł, comme un an plus tôt, sous les attentes des analystes.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un titre en forte baisse",
+   "text": "De 55,68 zł fin mai 2025 à 26,89 zł au plus bas de juillet 2026, après plusieurs publications décevantes.",
+   "status": "Fait confirmé",
+   "source": "Bankier, Comparic, Tradersunion"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Guerre des prix",
+   "text": "Biedronka (Jerónimo Martins) mène une politique de prix agressive qui a pesé sur la rentabilité de Dino ; JP Morgan est passé à « sous-pondérer » fin 2025.",
+   "status": "Risque significatif",
+   "source": "Bankier"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Coûts salariaux",
+   "text": "Hausses du salaire minimum polonais et pénurie de main-d'œuvre.",
+   "status": "Risque modéré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Ralentissement de l'expansion",
+   "text": "Si le rythme d'ouverture ralentit sans retour de la croissance à magasins comparables, la croissance totale chute.",
+   "status": "Risque modéré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Change",
+   "text": "Pour un investisseur en euros, le cours dépend aussi du zloty.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Actionnaire de contrôle",
+   "text": "Le fondateur Tomasz Biernacki contrôle environ la moitié du capital.",
+   "status": "Risque modéré",
+   "source": "stockanalysis.com (initiés 51 %)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une croissance très rapide",
+   "text": "Chiffre d'affaires de 13,4 Md zł en 2021 à 33,6 Md zł en 2025 et 35,6 Md zł sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des marges en recul continu",
+   "text": "Marge opérationnelle de 7,7 % en 2021, 6,6 % en 2024, 6,1 % en 2025 et 5,7 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bénéfice par action qui ralentit",
+   "text": "0,82 zł en 2021, 1,43 zł en 2023, 1,54 zł en 2024, 1,59 zł en 2025 et 1,60 zł sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre faible",
+   "text": "Les investissements absorbent presque tout le cash : cash-flow libre de 0,6 à 1,0 Md zł par an depuis 2023.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Pas de dividende",
+   "text": "Dino réinvestit tout dans l'ouverture de magasins.",
+   "status": "Fait confirmé",
+   "source": "digrin.com"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La croissance à magasins comparables",
+   "text": "Combien de temps la déflation alimentaire durera-t-elle, et quelle part vient des baisses de prix volontaires ?",
+   "status": "À creuser",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La rentabilité des nouveaux magasins",
+   "text": "Délai pour atteindre la maturité et marge des magasins récents.",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les investissements",
+   "text": "1,85 Md zł sur 9 mois (+17 %) : nouveaux entrepôts ou magasins plus chers ?",
+   "status": "À creuser",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La vente en ligne (e-Dino)",
+   "text": "Contribution et rentabilité.",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Résultats sous les attentes",
+   "text": "Plusieurs trimestres sous le consensus depuis fin 2025, avec des chutes de cours de 7 à 16 % le jour de la publication.",
+   "status": "Point de vigilance",
+   "source": "Bankier, Comparic, Tradersunion ; Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Croissance des bénéfices proche de zéro",
+   "text": "Le bénéfice des 12 derniers mois (1,57 Md zł) est presque identique à celui de 2025 (1,56 Md zł).",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Cours de novembre manquant",
+   "text": "Le dernier cours relevé date du 23 octobre, avant la publication du 3e trimestre.",
+   "status": "Donnée à relativiser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Historique boursier incomplet",
+   "text": "Série de cours reconstituée à partir de quelques points.",
+   "status": "Donnée à relativiser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Transactions des dirigeants",
+   "text": "Les transactions des dirigeants n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Le cours suppose une reprise de la croissance des bénéfices",
+   "text": "Au cours de 38,77 zł, Dino vaut environ 38,0 Md zł, soit 24 fois les bénéfices et 15 fois l'EBITDA des 12 derniers mois, contre environ 20 fois les bénéfices et 8 fois l'EBITDA pour Jerónimo Martins. Le scénario central de cette analyse donne environ 21 zł ; le cours actuel correspond plutôt au scénario optimiste (croissance de 12 % par an et marges en hausse). L'objectif moyen des analystes était d'environ 35 zł début octobre.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; stockanalysis.com"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Historique",
+   "text": "Le PER est passé de 45 fois en 2021 à 25 fois aujourd'hui : la prime de croissance s'est fortement réduite.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Jerónimo Martins se paie environ 20 fois ses bénéfices et 16 fois ses bénéfices attendus, avec une croissance plus faible.",
+   "status": "Donnée partielle",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Analystes",
+   "text": "18 analystes, recommandation moyenne « achat » et objectif moyen de 35,14 zł au 9 octobre 2026.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Chiffre d'affaires annuel 2026, début 2027",
+   "text": "Ventes de fin d'année et premières indications sur 2027.",
+   "status": "Prochaine échéance",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Retour de l'inflation alimentaire",
+   "text": "Une légère inflation relancerait la croissance à magasins comparables.",
+   "status": "Partiellement intégré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Apaisement de la guerre des prix",
+   "text": "Une concurrence moins agressive permettrait de remonter les marges.",
+   "status": "Partiellement intégré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Rythme d'ouverture",
+   "text": "Plus de 300 magasins par an attendus.",
+   "status": "Partiellement intégré",
+   "source": "Résultats semestriels 2026 (août 2026) ; Quartr, rapport Dino Polska"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Un bénéfice 2027 en baisse malgré les ouvertures.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Poursuite de l'expansion organique du réseau.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (août 2026) ; Quartr, rapport Dino Polska"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Aucune prévision financière formelle publiée pour 2026.",
+   "status": "Non publié",
+   "source": "Résultats semestriels 2026 (août 2026) ; Quartr, rapport Dino Polska"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Nouveaux magasins, nouveaux entrepôts, vente en ligne.",
+   "status": "",
+   "source": "Résultats semestriels 2026 (août 2026) ; Quartr, rapport Dino Polska"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Déflation alimentaire et politique de prix qui pèsent sur la marge.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Pas d'objectif de marge ni de rythme d'ouvertures chiffré pour 2027.",
+   "status": "Non publié",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Factuel ; lecture à partir de résumés de presse.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels en mars 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Un fondateur majoritaire",
+   "text": "Tomasz Biernacki détient environ la moitié du capital (51 % détenus par les initiés selon stockanalysis.com).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Pas de dividende ni de rachats",
+   "text": "Tout le cash est réinvesti.",
+   "status": "Fait confirmé",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Dirigeants",
+   "text": "Les transactions des dirigeants n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "Le flottant (environ 49 %) rend le titre sensible aux ventes du fondateur.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Retour de l'inflation alimentaire et des marges : environ 40 zł, proche du cours.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 9 % par an avec des marges stables : environ 21 zł.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Guerre des prix durable : environ 8 zł.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Ventes à magasins comparables",
+   "text": "+0,1 % au 3e trimestre 2026.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Marge d'EBITDA",
+   "text": "8,1 % au 3e trimestre 2026, contre 8,6 % un an plus tôt.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Ouvertures",
+   "text": "256 magasins sur 9 mois 2026 ; 3 283 au total.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Résultat net",
+   "text": "483 M zł au 3e trimestre, stable.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Investissements",
+   "text": "1,85 Md zł sur 9 mois.",
+   "status": "",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la croissance à magasins comparables repasse au-dessus de 5 % et que la marge d'EBITDA remonte vers 9 %.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "le bénéfice baisse en 2027 malgré la hausse du nombre de magasins.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un modèle d'exécution plus qu'une forteresse",
+   "text": "Dino a un avantage de coûts réel (magasins standardisés en propriété, logistique intégrée) et une capacité d'ouverture exceptionnelle, mais les clients n'ont aucun coût de changement et Biedronka peut riposter sur les prix.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Investissements moyens",
+   "text": "Le modèle retient des investissements de 3,5 à 4,5 % des ventes en moyenne sur la période, moins que le rythme actuel (environ 7 %), car l'expansion doit ralentir ; avec le rythme actuel, toutes les valeurs seraient bien plus basses.",
+   "status": "Hypothèse",
+   "source": "Résultats du 3e trimestre 2026 (5 nov. 2026) ; Grocery Trade News, ESM Magazine"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Taux d'actualisation en zlotys",
+   "text": "9 à 10 % car les taux d'intérêt polonais sont plus élevés que ceux de la zone euro.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Résultat",
+   "text": "Environ 8 zł (pessimiste), 21 zł (central) et 40 zł (optimiste) par action, contre 38,77 zł de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

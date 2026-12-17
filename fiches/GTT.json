@@ -1,0 +1,828 @@
+{
+ "company": {
+  "ticker": "GTT",
+  "name": "GTT",
+  "initials": "GT",
+  "listing": "Euronext Paris : GTT",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "France",
+  "tag": "Éligible PEA",
+  "sector": "Technologies de confinement des méthaniers et réservoirs de gaz naturel liquéfié (licences)",
+  "price_basis": "Historique incomplet : clôtures de fin d'année 2021 à 2025 ajustées des dividendes (stockanalysis.com), puis cours réels relevés en 2026 (janvier, mars, avril, juillet à novembre) ; le dernier point est la clôture du 13 novembre 2026 (186,20 €). Les clôtures ajustées sont inférieures aux cours réels de l'époque (152,71 € contre environ 156,6 € fin 2025). Les indicateurs techniques sont donc approximatifs.",
+  "shares_m": 37.08,
+  "net_debt_m": -279.6,
+  "verdict": "Neutre",
+  "verdict_line": "Un quasi-monopole très rentable, au début d'un creux de commandes",
+  "fund_note": "Exercices calendaires, en millions d'euros. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec des multiples au cours du 13 novembre 2026. Le chiffre d'affaires suit la construction des navires commandés deux à trois ans plus tôt. Les montants annuels de dividendes et de rachats ne sont pas détaillés ici."
+ },
+ "prices": [
+  {
+   "date": "2021-12-01",
+   "close": 68.6
+  },
+  {
+   "date": "2022-12-01",
+   "close": 85.69
+  },
+  {
+   "date": "2023-12-01",
+   "close": 106.22
+  },
+  {
+   "date": "2024-12-01",
+   "close": 119.67
+  },
+  {
+   "date": "2025-12-01",
+   "close": 152.71
+  },
+  {
+   "date": "2026-01-01",
+   "close": 181.4
+  },
+  {
+   "date": "2026-03-01",
+   "close": 199.1
+  },
+  {
+   "date": "2026-04-01",
+   "close": 204.0
+  },
+  {
+   "date": "2026-07-01",
+   "close": 195.7
+  },
+  {
+   "date": "2026-08-01",
+   "close": 209.8
+  },
+  {
+   "date": "2026-09-01",
+   "close": 214.4
+  },
+  {
+   "date": "2026-10-01",
+   "close": 185.7
+  },
+  {
+   "date": "2026-11-01",
+   "close": 186.2
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 314.74,
+   "gross_profit": 302.02,
+   "operating_income": 164.59,
+   "net_income": 134.07,
+   "eps": 3.62,
+   "fcf": 196.44,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 95.96,
+   "op_margin": 52.29,
+   "net_margin": 42.6,
+   "fcf_margin": 62.41,
+   "pe": 22.6,
+   "ps": 9.63,
+   "ev_ebitda": 16.68,
+   "fcf_yield": 6.48,
+   "div_yield": 3.78,
+   "debt_equity": 0.02,
+   "debt_ebitda": 0.03,
+   "current_ratio": 2.39,
+   "quick_ratio": 2.31,
+   "roe": 54.45,
+   "roic": 169.93,
+   "payout": 86.33,
+   "buyback_yield": 0.4
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 307.29,
+   "gross_profit": 293.77,
+   "operating_income": 152.22,
+   "net_income": 128.26,
+   "eps": 3.46,
+   "fcf": 118.92,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 95.6,
+   "op_margin": 49.54,
+   "net_margin": 41.74,
+   "fcf_margin": 38.7,
+   "pe": 28.66,
+   "ps": 11.96,
+   "ev_ebitda": 21.8,
+   "fcf_yield": 3.23,
+   "div_yield": 3.11,
+   "debt_equity": 0.02,
+   "debt_ebitda": 0.03,
+   "current_ratio": 1.95,
+   "quick_ratio": 1.87,
+   "roe": 50.5,
+   "roic": 255.71,
+   "payout": 94.95,
+   "buyback_yield": 0.1
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 427.7,
+   "gross_profit": 409.94,
+   "operating_income": 232.38,
+   "net_income": 201.37,
+   "eps": 5.43,
+   "fcf": 173.03,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 95.85,
+   "op_margin": 54.33,
+   "net_margin": 47.08,
+   "fcf_margin": 40.46,
+   "pe": 22.0,
+   "ps": 10.36,
+   "ev_ebitda": 17.7,
+   "fcf_yield": 3.91,
+   "div_yield": 3.64,
+   "debt_equity": 0.02,
+   "debt_ebitda": 0.03,
+   "current_ratio": 1.93,
+   "quick_ratio": 1.85,
+   "roe": 67.55,
+   "roic": 310.84,
+   "payout": 62.39,
+   "buyback_yield": -0.15
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 641.4,
+   "gross_profit": 613.3,
+   "operating_income": 374.3,
+   "net_income": 347.8,
+   "eps": 9.37,
+   "fcf": 299.8,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 95.62,
+   "op_margin": 58.36,
+   "net_margin": 54.23,
+   "fcf_margin": 46.74,
+   "pe": 13.68,
+   "ps": 7.42,
+   "ev_ebitda": 11.61,
+   "fcf_yield": 6.3,
+   "div_yield": 5.84,
+   "debt_equity": 0.03,
+   "debt_ebitda": 0.04,
+   "current_ratio": 2.04,
+   "quick_ratio": 1.94,
+   "roe": 87.19,
+   "roic": 306.2,
+   "payout": 65.81,
+   "buyback_yield": -0.11
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 803.1,
+   "gross_profit": 782.9,
+   "operating_income": 522.5,
+   "net_income": 413.6,
+   "eps": 11.12,
+   "fcf": 382.9,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 97.48,
+   "op_margin": 65.06,
+   "net_margin": 51.5,
+   "fcf_margin": 47.68,
+   "pe": 14.03,
+   "ps": 7.23,
+   "ev_ebitda": 10.2,
+   "fcf_yield": 6.6,
+   "div_yield": 5.71,
+   "debt_equity": 0.21,
+   "debt_ebitda": 0.24,
+   "current_ratio": 2.0,
+   "quick_ratio": 1.92,
+   "roe": 78.68,
+   "roic": 179.15,
+   "payout": 70.16,
+   "buyback_yield": -0.11
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 801.7,
+   "gross_profit": 775.8,
+   "operating_income": 561.9,
+   "net_income": 444.0,
+   "eps": 11.94,
+   "fcf": 456.9,
+   "ocf": 488.8,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 381.9,
+   "lt_debt": "",
+   "equity": 615.3,
+   "gross_margin": 96.77,
+   "op_margin": 70.09,
+   "net_margin": 55.38,
+   "fcf_margin": 56.99,
+   "pe": 15.59,
+   "ps": 8.61,
+   "ev_ebitda": 12.22,
+   "fcf_yield": 6.62,
+   "div_yield": 5.31,
+   "debt_equity": 0.17,
+   "debt_ebitda": 0.19,
+   "current_ratio": 1.95,
+   "quick_ratio": 1.87,
+   "roe": 79.59,
+   "roic": 144.81,
+   "payout": 74.66,
+   "buyback_yield": ""
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires sur 9 mois",
+   "unit": "M€",
+   "q_label": "9 mois 2026",
+   "q": 570.1,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 599.6,
+   "good_when": "up"
+  },
+  {
+   "metric": "Commandes de cuves (unités)",
+   "unit": "unités",
+   "q_label": "9 mois 2026",
+   "q": 80,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "dont méthaniers",
+   "unit": "unités",
+   "q_label": "9 mois 2026",
+   "q": 71,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Carnet de commandes",
+   "unit": "unités",
+   "q_label": "30 sept. 2026",
+   "q": 299,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Carnet de commandes",
+   "unit": "M€",
+   "q_label": "30 sept. 2026",
+   "q": 1800,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires visé en 2026 (milieu)",
+   "unit": "M€",
+   "q_label": "Objectif",
+   "q": 760,
+   "prev_label": "2025 réalisé",
+   "prev": 803.1,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA visé en 2026 (milieu)",
+   "unit": "M€",
+   "q_label": "Objectif",
+   "q": 510,
+   "prev_label": "2025 réalisé",
+   "prev": 542,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "GTT",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 15.59,
+   "fwd_pe": 15.5,
+   "ps": 8.61,
+   "ev_sales": 8.26,
+   "ev_ebitda": 12.22,
+   "p_fcf": 15.11,
+   "fcf_yield": 6.62,
+   "div_yield": 5.31,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (comptes au 30 juin 2026)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 801.7,
+   "rev_growth": -4.0,
+   "op_margin": 55.0,
+   "tax_rate": 18.0,
+   "da_pct": 1.0,
+   "capex_pct": 3.0,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 10.0,
+   "terminal_g": 0.5,
+   "rationale": "Les commandes de méthaniers restent faibles plusieurs années et un concurrent coréen gagne des parts : chiffre d'affaires en baisse de 4 % par an et marge de 55 %."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 801.7,
+   "rev_growth": 2.0,
+   "op_margin": 62.0,
+   "tax_rate": 18.0,
+   "da_pct": 1.0,
+   "capex_pct": 3.0,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 1.5,
+   "rationale": "Creux en 2026 et 2027 puis reprise avec les nouveaux projets de gaz naturel liquéfié : croissance moyenne de 2 % par an et marge d'exploitation de 62 %."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 801.7,
+   "rev_growth": 5.0,
+   "op_margin": 66.0,
+   "tax_rate": 18.0,
+   "da_pct": 1.0,
+   "capex_pct": 3.0,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 2.0,
+   "rationale": "Nouvelle vague de commandes, développement des navires propulsés au GNL et des activités numériques : croissance de 5 % par an et marge de 66 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 4,
+   "peer1": "KC LNG Tech",
+   "peer1_score": 2,
+   "peer2": "Moss (sphères)",
+   "peer2_score": 3,
+   "comment": "Référence mondiale des chantiers et armateurs pour les cuves à membrane."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 5,
+   "peer1": "KC LNG Tech",
+   "peer1_score": 2,
+   "peer2": "Moss (sphères)",
+   "peer2_score": 3,
+   "comment": "Les chantiers, les sociétés de classification et les armateurs sont formés et certifiés sur la technologie GTT."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 3,
+   "peer1": "KC LNG Tech",
+   "peer1_score": 1,
+   "peer2": "Moss (sphères)",
+   "peer2_score": 2,
+   "comment": "La flotte existante et les retours d'expérience renforcent la confiance des armateurs."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 4,
+   "peer1": "KC LNG Tech",
+   "peer1_score": 2,
+   "peer2": "Moss (sphères)",
+   "peer2_score": 2,
+   "comment": "Redevances stables par navire ; marges d'exploitation de 60 à 70 %."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 4,
+   "peer1": "KC LNG Tech",
+   "peer1_score": 2,
+   "peer2": "Moss (sphères)",
+   "peer2_score": 2,
+   "comment": "Licences accordées à la quasi-totalité des grands chantiers coréens et chinois."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 5,
+   "peer1": "KC LNG Tech",
+   "peer1_score": 3,
+   "peer2": "Moss (sphères)",
+   "peer2_score": 3,
+   "comment": "Portefeuille de brevets sur les membranes Mark III et NO96."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 4,
+   "peer1": "KC LNG Tech",
+   "peer1_score": 2,
+   "peer2": "Moss (sphères)",
+   "peer2_score": 2,
+   "comment": "Modèle de licence sans usine : peu d'investissements."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Une rente technologique très rentable, entrée dans un creux de cycle",
+   "text": "GTT conçoit les cuves à membrane qui équipent la grande majorité des méthaniers et touche une redevance par navire construit. Le modèle est très rentable (marge d'exploitation d'environ 70 % sur 12 mois, rentabilité des fonds propres de 80 %) et distribue l'essentiel de ses bénéfices. Mais le chiffre d'affaires suit les commandes passées deux à trois ans plus tôt : après le pic de 2025, il recule en 2026 (−4,9 % sur neuf mois), car les commandes de 2025 ont été faibles. À environ 16 fois le bénéfice et 5,3 % de rendement du dividende, le cours est entre les scénarios central et optimiste du modèle.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une position dominante",
+   "text": "La technologie de GTT équipe la grande majorité des méthaniers ; 71 méthaniers commandés sur neuf mois en 2026.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une rentabilité et une distribution très élevées",
+   "text": "Marge d'exploitation de 70 % sur 12 mois, dividende record de 8,94 € au titre de 2025 et 5,3 % de rendement.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios) ; Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une bonne visibilité",
+   "text": "Carnet de 299 unités (environ 1,8 Md€) au 30 septembre 2026 ; objectifs 2026 confirmés.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un chiffre d'affaires en baisse",
+   "text": "570 M€ sur neuf mois (−4,9 %) et 740 à 780 M€ visés en 2026, contre 803 M€ en 2025.",
+   "status": "Fait confirmé",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un EBITDA en recul attendu",
+   "text": "490 à 530 M€ visés en 2026, contre 542 M€ en 2025.",
+   "status": "Annonce de la direction",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une activité concentrée",
+   "text": "L'essentiel du chiffre d'affaires dépend des méthaniers construits en Corée du Sud et en Chine.",
+   "status": "Point de vigilance",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Cycle des commandes de méthaniers",
+   "text": "Des commandes faibles se traduisent par un chiffre d'affaires plus bas deux à trois ans plus tard.",
+   "status": "Risque significatif",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Concurrence technologique",
+   "text": "Les chantiers coréens et chinois développent leurs propres technologies de cuves.",
+   "status": "Risque significatif",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Transition énergétique",
+   "text": "La demande de gaz naturel liquéfié à long terme dépend des politiques climatiques.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires multiplié par 2,6 depuis 2021",
+   "text": "315 M€ en 2021, 803 M€ en 2025 (+25 %) et 802 M€ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge d'exploitation en forte hausse",
+   "text": "52 % en 2021, 65 % en 2025 et 70 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une distribution élevée",
+   "text": "Taux de distribution de 62 % à 95 % du bénéfice selon les années.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les commandes de 2027",
+   "text": "Le rythme des commandes de méthaniers déterminera le chiffre d'affaires de 2028 et 2029.",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La stratégie du nouveau directeur général",
+   "text": "François Michel est en poste depuis le 5 janvier 2026 ; diversification (navires au GNL, hydrogène, numérique) à suivre.",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Aucun signal comptable majeur relevé",
+   "text": "Cash-flow libre proche du bénéfice, très peu de dette.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Taux d'impôt faible",
+   "text": "Environ 13,5 % sur 12 mois, qui pourrait remonter.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Une valorisation modérée pour une activité en creux",
+   "text": "À 186 €, GTT vaut 16 fois le bénéfice des 12 derniers mois, 12 fois l'EBITDA et 6,6 % de rendement de cash-flow libre. Le modèle donne environ 90 €, 155 € et 210 € par action : le cours est entre les scénarios central et optimiste.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "GTT n'a pas de concurrent coté comparable : la comparaison chiffrée avec les pairs n'est pas disponible.",
+   "status": "Donnée partielle",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Objectif moyen d'environ 234 € ; ce sont des opinions, pas des prévisions fiables.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels 2026, en février 2027",
+   "text": "Dividende et objectifs 2027.",
+   "status": "Prochaine échéance",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Décisions d'investissement dans de nouveaux projets de GNL",
+   "text": "Elles entraînent des commandes de méthaniers.",
+   "status": "Non intégré",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Des commandes durablement faibles ou une perte de parts au profit d'une technologie concurrente.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Des commandes solides sur neuf mois et un carnet de 299 unités.",
+   "status": "",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "2026 : chiffre d'affaires de 740 à 780 M€ et EBITDA de 490 à 530 M€, confirmés.",
+   "status": "",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Méthaniers, navires propulsés au GNL, réservoirs terrestres, services numériques.",
+   "status": "",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Moins de méthaniers en construction en 2026 après les faibles commandes de 2025.",
+   "status": "",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Serein ; lecture à partir de résumés.",
+   "status": "",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels en février 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Transactions d'initiés",
+   "text": "Les achats et ventes récents des dirigeants n'ont pas été vérifiés pour cette fiche.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Nouvelle vague de projets de GNL et de commandes de méthaniers à partir de 2027.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Creux en 2026 et 2027, puis retour vers les niveaux de 2025.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Commandes faibles durables et concurrence coréenne ou chinoise.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Commandes de méthaniers",
+   "text": "71 sur neuf mois en 2026.",
+   "status": "",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Carnet de commandes",
+   "text": "299 unités au 30 septembre 2026.",
+   "status": "",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Dividende",
+   "text": "8,94 € au titre de 2025.",
+   "status": "",
+   "source": "Chiffre d'affaires des 9 mois 2026 (23 oct. 2026), communiqué de GTT ; résumés de presse"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "les commandes de 2026 et 2027 dépassent 80 méthaniers par an.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "un chantier majeur adopte une technologie concurrente à grande échelle.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un quasi-monopole technologique, exposé à un cycle",
+   "text": "Brevets, certification et formation des chantiers rendent GTT difficile à remplacer. L'avantage est solide, mais la société dépend d'un seul type de navire et de quelques chantiers asiatiques.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Point de départ",
+   "text": "Chiffre d'affaires des 12 derniers mois au 30 juin 2026 (802 M€), supérieur à l'objectif 2026 (740 à 780 M€).",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Trésorerie nette retenue",
+   "text": "Environ 280 M€ (382 M€ de trésorerie moins 102 M€ de dette).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Lecture",
+   "text": "Le modèle donne environ 90 €, 155 € et 210 € par action. Ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

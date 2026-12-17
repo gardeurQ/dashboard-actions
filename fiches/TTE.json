@@ -1,0 +1,2153 @@
+{
+ "company": {
+  "ticker": "TTE",
+  "name": "TotalEnergies",
+  "initials": "TE",
+  "listing": "NYSE : TTE · Euronext Paris : TTE",
+  "currency": "USD",
+  "symbol": "$",
+  "as_of": "Novembre 2026",
+  "country": "France",
+  "tag": "Éligible PEA",
+  "sector": "Pétrole et gaz intégré",
+  "price_basis": "Cours de la ligne NYSE en dollars, clôtures mensuelles (novembre 2026 : dernier cours relevé mi-novembre, 90,54 $, digrin.com).",
+  "shares_m": 2202,
+  "net_debt_m": 31200,
+  "verdict": "Neutre",
+  "verdict_line": "Société de qualité, point d'entrée peu favorable",
+  "fund_note": "Le chiffre d'affaires est net des droits d'accise."
+ },
+ "prices": [
+  {
+   "date": "2006-05-01",
+   "close": 65.21
+  },
+  {
+   "date": "2006-06-01",
+   "close": 65.52
+  },
+  {
+   "date": "2006-07-01",
+   "close": 68.23
+  },
+  {
+   "date": "2006-08-01",
+   "close": 67.43
+  },
+  {
+   "date": "2006-09-01",
+   "close": 65.94
+  },
+  {
+   "date": "2006-10-01",
+   "close": 68.14
+  },
+  {
+   "date": "2006-11-01",
+   "close": 71.46
+  },
+  {
+   "date": "2006-12-01",
+   "close": 71.92
+  },
+  {
+   "date": "2007-01-01",
+   "close": 68.05
+  },
+  {
+   "date": "2007-02-01",
+   "close": 67.32
+  },
+  {
+   "date": "2007-03-01",
+   "close": 69.78
+  },
+  {
+   "date": "2007-04-01",
+   "close": 73.69
+  },
+  {
+   "date": "2007-05-01",
+   "close": 75.45
+  },
+  {
+   "date": "2007-06-01",
+   "close": 80.98
+  },
+  {
+   "date": "2007-07-01",
+   "close": 78.61
+  },
+  {
+   "date": "2007-08-01",
+   "close": 75.09
+  },
+  {
+   "date": "2007-09-01",
+   "close": 81.03
+  },
+  {
+   "date": "2007-10-01",
+   "close": 80.61
+  },
+  {
+   "date": "2007-11-01",
+   "close": 80.92
+  },
+  {
+   "date": "2007-12-01",
+   "close": 82.6
+  },
+  {
+   "date": "2008-01-01",
+   "close": 72.78
+  },
+  {
+   "date": "2008-02-01",
+   "close": 75.39
+  },
+  {
+   "date": "2008-03-01",
+   "close": 74.01
+  },
+  {
+   "date": "2008-04-01",
+   "close": 84.0
+  },
+  {
+   "date": "2008-05-01",
+   "close": 87.26
+  },
+  {
+   "date": "2008-06-01",
+   "close": 85.27
+  },
+  {
+   "date": "2008-07-01",
+   "close": 76.5
+  },
+  {
+   "date": "2008-08-01",
+   "close": 71.88
+  },
+  {
+   "date": "2008-09-01",
+   "close": 60.68
+  },
+  {
+   "date": "2008-10-01",
+   "close": 55.44
+  },
+  {
+   "date": "2008-11-01",
+   "close": 52.75
+  },
+  {
+   "date": "2008-12-01",
+   "close": 55.3
+  },
+  {
+   "date": "2009-01-01",
+   "close": 49.78
+  },
+  {
+   "date": "2009-02-01",
+   "close": 47.2
+  },
+  {
+   "date": "2009-03-01",
+   "close": 49.06
+  },
+  {
+   "date": "2009-04-01",
+   "close": 49.72
+  },
+  {
+   "date": "2009-05-01",
+   "close": 57.65
+  },
+  {
+   "date": "2009-06-01",
+   "close": 54.23
+  },
+  {
+   "date": "2009-07-01",
+   "close": 55.65
+  },
+  {
+   "date": "2009-08-01",
+   "close": 57.27
+  },
+  {
+   "date": "2009-09-01",
+   "close": 59.26
+  },
+  {
+   "date": "2009-10-01",
+   "close": 60.07
+  },
+  {
+   "date": "2009-11-01",
+   "close": 62.19
+  },
+  {
+   "date": "2009-12-01",
+   "close": 64.04
+  },
+  {
+   "date": "2010-01-01",
+   "close": 57.59
+  },
+  {
+   "date": "2010-02-01",
+   "close": 55.66
+  },
+  {
+   "date": "2010-03-01",
+   "close": 58.02
+  },
+  {
+   "date": "2010-04-01",
+   "close": 54.38
+  },
+  {
+   "date": "2010-05-01",
+   "close": 46.63
+  },
+  {
+   "date": "2010-06-01",
+   "close": 44.64
+  },
+  {
+   "date": "2010-07-01",
+   "close": 50.63
+  },
+  {
+   "date": "2010-08-01",
+   "close": 46.65
+  },
+  {
+   "date": "2010-09-01",
+   "close": 51.6
+  },
+  {
+   "date": "2010-10-01",
+   "close": 54.48
+  },
+  {
+   "date": "2010-11-01",
+   "close": 48.77
+  },
+  {
+   "date": "2010-12-01",
+   "close": 53.48
+  },
+  {
+   "date": "2011-01-01",
+   "close": 58.77
+  },
+  {
+   "date": "2011-02-01",
+   "close": 61.3
+  },
+  {
+   "date": "2011-03-01",
+   "close": 60.97
+  },
+  {
+   "date": "2011-04-01",
+   "close": 64.23
+  },
+  {
+   "date": "2011-05-01",
+   "close": 57.59
+  },
+  {
+   "date": "2011-06-01",
+   "close": 57.84
+  },
+  {
+   "date": "2011-07-01",
+   "close": 54.07
+  },
+  {
+   "date": "2011-08-01",
+   "close": 49.04
+  },
+  {
+   "date": "2011-09-01",
+   "close": 43.87
+  },
+  {
+   "date": "2011-10-01",
+   "close": 52.3
+  },
+  {
+   "date": "2011-11-01",
+   "close": 51.74
+  },
+  {
+   "date": "2011-12-01",
+   "close": 51.11
+  },
+  {
+   "date": "2012-01-01",
+   "close": 52.97
+  },
+  {
+   "date": "2012-02-01",
+   "close": 56.07
+  },
+  {
+   "date": "2012-03-01",
+   "close": 51.12
+  },
+  {
+   "date": "2012-04-01",
+   "close": 48.11
+  },
+  {
+   "date": "2012-05-01",
+   "close": 43.07
+  },
+  {
+   "date": "2012-06-01",
+   "close": 44.95
+  },
+  {
+   "date": "2012-07-01",
+   "close": 45.95
+  },
+  {
+   "date": "2012-08-01",
+   "close": 49.86
+  },
+  {
+   "date": "2012-09-01",
+   "close": 50.1
+  },
+  {
+   "date": "2012-10-01",
+   "close": 50.4
+  },
+  {
+   "date": "2012-11-01",
+   "close": 50.16
+  },
+  {
+   "date": "2012-12-01",
+   "close": 52.01
+  },
+  {
+   "date": "2013-01-01",
+   "close": 54.29
+  },
+  {
+   "date": "2013-02-01",
+   "close": 50.02
+  },
+  {
+   "date": "2013-03-01",
+   "close": 47.98
+  },
+  {
+   "date": "2013-04-01",
+   "close": 50.24
+  },
+  {
+   "date": "2013-05-01",
+   "close": 49.85
+  },
+  {
+   "date": "2013-06-01",
+   "close": 48.7
+  },
+  {
+   "date": "2013-07-01",
+   "close": 53.05
+  },
+  {
+   "date": "2013-08-01",
+   "close": 55.31
+  },
+  {
+   "date": "2013-09-01",
+   "close": 57.92
+  },
+  {
+   "date": "2013-10-01",
+   "close": 61.18
+  },
+  {
+   "date": "2013-11-01",
+   "close": 60.32
+  },
+  {
+   "date": "2013-12-01",
+   "close": 61.27
+  },
+  {
+   "date": "2014-01-01",
+   "close": 57.17
+  },
+  {
+   "date": "2014-02-01",
+   "close": 64.9
+  },
+  {
+   "date": "2014-03-01",
+   "close": 65.6
+  },
+  {
+   "date": "2014-04-01",
+   "close": 71.24
+  },
+  {
+   "date": "2014-05-01",
+   "close": 69.45
+  },
+  {
+   "date": "2014-06-01",
+   "close": 72.2
+  },
+  {
+   "date": "2014-07-01",
+   "close": 64.5
+  },
+  {
+   "date": "2014-08-01",
+   "close": 65.96
+  },
+  {
+   "date": "2014-09-01",
+   "close": 64.45
+  },
+  {
+   "date": "2014-10-01",
+   "close": 59.89
+  },
+  {
+   "date": "2014-11-01",
+   "close": 55.63
+  },
+  {
+   "date": "2014-12-01",
+   "close": 51.2
+  },
+  {
+   "date": "2015-01-01",
+   "close": 51.51
+  },
+  {
+   "date": "2015-02-01",
+   "close": 53.63
+  },
+  {
+   "date": "2015-03-01",
+   "close": 49.66
+  },
+  {
+   "date": "2015-04-01",
+   "close": 54.1
+  },
+  {
+   "date": "2015-05-01",
+   "close": 50.49
+  },
+  {
+   "date": "2015-06-01",
+   "close": 49.17
+  },
+  {
+   "date": "2015-07-01",
+   "close": 49.29
+  },
+  {
+   "date": "2015-08-01",
+   "close": 46.4
+  },
+  {
+   "date": "2015-09-01",
+   "close": 44.71
+  },
+  {
+   "date": "2015-10-01",
+   "close": 48.23
+  },
+  {
+   "date": "2015-11-01",
+   "close": 49.45
+  },
+  {
+   "date": "2015-12-01",
+   "close": 44.95
+  },
+  {
+   "date": "2016-01-01",
+   "close": 44.32
+  },
+  {
+   "date": "2016-02-01",
+   "close": 44.71
+  },
+  {
+   "date": "2016-03-01",
+   "close": 45.42
+  },
+  {
+   "date": "2016-04-01",
+   "close": 50.75
+  },
+  {
+   "date": "2016-05-01",
+   "close": 48.52
+  },
+  {
+   "date": "2016-06-01",
+   "close": 48.1
+  },
+  {
+   "date": "2016-07-01",
+   "close": 48.1
+  },
+  {
+   "date": "2016-08-01",
+   "close": 47.75
+  },
+  {
+   "date": "2016-09-01",
+   "close": 47.7
+  },
+  {
+   "date": "2016-10-01",
+   "close": 47.74
+  },
+  {
+   "date": "2016-11-01",
+   "close": 47.66
+  },
+  {
+   "date": "2016-12-01",
+   "close": 50.97
+  },
+  {
+   "date": "2017-01-01",
+   "close": 50.56
+  },
+  {
+   "date": "2017-02-01",
+   "close": 49.97
+  },
+  {
+   "date": "2017-03-01",
+   "close": 50.42
+  },
+  {
+   "date": "2017-04-01",
+   "close": 51.17
+  },
+  {
+   "date": "2017-05-01",
+   "close": 52.3
+  },
+  {
+   "date": "2017-06-01",
+   "close": 49.59
+  },
+  {
+   "date": "2017-07-01",
+   "close": 50.67
+  },
+  {
+   "date": "2017-08-01",
+   "close": 52.04
+  },
+  {
+   "date": "2017-09-01",
+   "close": 53.52
+  },
+  {
+   "date": "2017-10-01",
+   "close": 55.72
+  },
+  {
+   "date": "2017-11-01",
+   "close": 56.55
+  },
+  {
+   "date": "2017-12-01",
+   "close": 55.28
+  },
+  {
+   "date": "2018-01-01",
+   "close": 58.06
+  },
+  {
+   "date": "2018-02-01",
+   "close": 56.69
+  },
+  {
+   "date": "2018-03-01",
+   "close": 57.69
+  },
+  {
+   "date": "2018-04-01",
+   "close": 62.61
+  },
+  {
+   "date": "2018-05-01",
+   "close": 60.65
+  },
+  {
+   "date": "2018-06-01",
+   "close": 60.56
+  },
+  {
+   "date": "2018-07-01",
+   "close": 65.25
+  },
+  {
+   "date": "2018-08-01",
+   "close": 62.74
+  },
+  {
+   "date": "2018-09-01",
+   "close": 64.39
+  },
+  {
+   "date": "2018-10-01",
+   "close": 58.6
+  },
+  {
+   "date": "2018-11-01",
+   "close": 55.61
+  },
+  {
+   "date": "2018-12-01",
+   "close": 52.18
+  },
+  {
+   "date": "2019-01-01",
+   "close": 54.73
+  },
+  {
+   "date": "2019-02-01",
+   "close": 56.91
+  },
+  {
+   "date": "2019-03-01",
+   "close": 55.65
+  },
+  {
+   "date": "2019-04-01",
+   "close": 55.67
+  },
+  {
+   "date": "2019-05-01",
+   "close": 51.5
+  },
+  {
+   "date": "2019-06-01",
+   "close": 55.79
+  },
+  {
+   "date": "2019-07-01",
+   "close": 51.74
+  },
+  {
+   "date": "2019-08-01",
+   "close": 49.92
+  },
+  {
+   "date": "2019-09-01",
+   "close": 52.0
+  },
+  {
+   "date": "2019-10-01",
+   "close": 52.63
+  },
+  {
+   "date": "2019-11-01",
+   "close": 52.54
+  },
+  {
+   "date": "2019-12-01",
+   "close": 55.3
+  },
+  {
+   "date": "2020-01-01",
+   "close": 48.59
+  },
+  {
+   "date": "2020-02-01",
+   "close": 43.14
+  },
+  {
+   "date": "2020-03-01",
+   "close": 37.24
+  },
+  {
+   "date": "2020-04-01",
+   "close": 35.15
+  },
+  {
+   "date": "2020-05-01",
+   "close": 37.58
+  },
+  {
+   "date": "2020-06-01",
+   "close": 38.46
+  },
+  {
+   "date": "2020-07-01",
+   "close": 37.66
+  },
+  {
+   "date": "2020-08-01",
+   "close": 39.57
+  },
+  {
+   "date": "2020-09-01",
+   "close": 34.3
+  },
+  {
+   "date": "2020-10-01",
+   "close": 30.33
+  },
+  {
+   "date": "2020-11-01",
+   "close": 42.14
+  },
+  {
+   "date": "2020-12-01",
+   "close": 41.91
+  },
+  {
+   "date": "2021-01-01",
+   "close": 42.08
+  },
+  {
+   "date": "2021-02-01",
+   "close": 46.4
+  },
+  {
+   "date": "2021-03-01",
+   "close": 46.54
+  },
+  {
+   "date": "2021-04-01",
+   "close": 44.28
+  },
+  {
+   "date": "2021-05-01",
+   "close": 46.69
+  },
+  {
+   "date": "2021-06-01",
+   "close": 45.26
+  },
+  {
+   "date": "2021-07-01",
+   "close": 43.63
+  },
+  {
+   "date": "2021-08-01",
+   "close": 44.29
+  },
+  {
+   "date": "2021-09-01",
+   "close": 47.93
+  },
+  {
+   "date": "2021-10-01",
+   "close": 50.11
+  },
+  {
+   "date": "2021-11-01",
+   "close": 45.99
+  },
+  {
+   "date": "2021-12-01",
+   "close": 49.46
+  },
+  {
+   "date": "2022-01-01",
+   "close": 56.8
+  },
+  {
+   "date": "2022-02-01",
+   "close": 50.53
+  },
+  {
+   "date": "2022-03-01",
+   "close": 50.54
+  },
+  {
+   "date": "2022-04-01",
+   "close": 48.71
+  },
+  {
+   "date": "2022-05-01",
+   "close": 58.8
+  },
+  {
+   "date": "2022-06-01",
+   "close": 52.64
+  },
+  {
+   "date": "2022-07-01",
+   "close": 51.06
+  },
+  {
+   "date": "2022-08-01",
+   "close": 50.51
+  },
+  {
+   "date": "2022-09-01",
+   "close": 46.52
+  },
+  {
+   "date": "2022-10-01",
+   "close": 54.77
+  },
+  {
+   "date": "2022-11-01",
+   "close": 62.42
+  },
+  {
+   "date": "2022-12-01",
+   "close": 62.08
+  },
+  {
+   "date": "2023-01-01",
+   "close": 62.04
+  },
+  {
+   "date": "2023-02-01",
+   "close": 61.91
+  },
+  {
+   "date": "2023-03-01",
+   "close": 59.05
+  },
+  {
+   "date": "2023-04-01",
+   "close": 63.93
+  },
+  {
+   "date": "2023-05-01",
+   "close": 56.3
+  },
+  {
+   "date": "2023-06-01",
+   "close": 57.64
+  },
+  {
+   "date": "2023-07-01",
+   "close": 60.85
+  },
+  {
+   "date": "2023-08-01",
+   "close": 62.91
+  },
+  {
+   "date": "2023-09-01",
+   "close": 65.76
+  },
+  {
+   "date": "2023-10-01",
+   "close": 66.6
+  },
+  {
+   "date": "2023-11-01",
+   "close": 68.05
+  },
+  {
+   "date": "2023-12-01",
+   "close": 67.38
+  },
+  {
+   "date": "2024-01-01",
+   "close": 65.18
+  },
+  {
+   "date": "2024-02-01",
+   "close": 64.07
+  },
+  {
+   "date": "2024-03-01",
+   "close": 68.83
+  },
+  {
+   "date": "2024-04-01",
+   "close": 72.47
+  },
+  {
+   "date": "2024-05-01",
+   "close": 73.12
+  },
+  {
+   "date": "2024-06-01",
+   "close": 66.68
+  },
+  {
+   "date": "2024-07-01",
+   "close": 67.78
+  },
+  {
+   "date": "2024-08-01",
+   "close": 69.0
+  },
+  {
+   "date": "2024-09-01",
+   "close": 64.62
+  },
+  {
+   "date": "2024-10-01",
+   "close": 62.56
+  },
+  {
+   "date": "2024-11-01",
+   "close": 57.99
+  },
+  {
+   "date": "2024-12-01",
+   "close": 54.5
+  },
+  {
+   "date": "2025-01-01",
+   "close": 58.03
+  },
+  {
+   "date": "2025-02-01",
+   "close": 60.23
+  },
+  {
+   "date": "2025-03-01",
+   "close": 64.69
+  },
+  {
+   "date": "2025-04-01",
+   "close": 56.85
+  },
+  {
+   "date": "2025-05-01",
+   "close": 58.68
+  },
+  {
+   "date": "2025-06-01",
+   "close": 61.39
+  },
+  {
+   "date": "2025-07-01",
+   "close": 59.55
+  },
+  {
+   "date": "2025-08-01",
+   "close": 62.75
+  },
+  {
+   "date": "2025-09-01",
+   "close": 59.69
+  },
+  {
+   "date": "2025-10-01",
+   "close": 62.24
+  },
+  {
+   "date": "2025-11-01",
+   "close": 65.7
+  },
+  {
+   "date": "2025-12-01",
+   "close": 65.42
+  },
+  {
+   "date": "2026-01-01",
+   "close": 72.4
+  },
+  {
+   "date": "2026-02-01",
+   "close": 80.34
+  },
+  {
+   "date": "2026-03-01",
+   "close": 90.98
+  },
+  {
+   "date": "2026-04-01",
+   "close": 92.71
+  },
+  {
+   "date": "2026-05-01",
+   "close": 87.32
+  },
+  {
+   "date": "2026-06-01",
+   "close": 77.76
+  },
+  {
+   "date": "2026-07-01",
+   "close": 87.86
+  },
+  {
+   "date": "2026-08-01",
+   "close": 88.31
+  },
+  {
+   "date": "2026-09-01",
+   "close": 85.5
+  },
+  {
+   "date": "2026-10-01",
+   "close": 95.33
+  },
+  {
+   "date": "2026-11-01",
+   "close": 90.54
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 184634,
+   "gross_profit": 66012,
+   "operating_income": 24241,
+   "net_income": 16032,
+   "eps": 5.92,
+   "fcf": 18067,
+   "ocf": 30400,
+   "dividends_paid": 8230,
+   "buybacks": 1820,
+   "cash": 21300,
+   "lt_debt": 49500,
+   "equity": 112000,
+   "gross_margin": 35.75,
+   "op_margin": 13.13,
+   "net_margin": 8.68,
+   "fcf_margin": 9.79,
+   "pe": 8.26,
+   "ps": 0.72,
+   "ev_ebitda": 4.49,
+   "fcf_yield": 13.64,
+   "div_yield": 5.91,
+   "debt_equity": 0.56,
+   "debt_ebitda": 1.72,
+   "current_ratio": 1.17,
+   "quick_ratio": 0.93,
+   "roe": 14.8,
+   "roic": 10.39,
+   "payout": 53.27,
+   "buyback_yield": -1.75
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 263310,
+   "gross_profit": 93862,
+   "operating_income": 46408,
+   "net_income": 20526,
+   "eps": 7.85,
+   "fcf": 33668,
+   "ocf": 47400,
+   "dividends_paid": 9990,
+   "buybacks": 7710,
+   "cash": 33000,
+   "lt_debt": 45300,
+   "equity": 112000,
+   "gross_margin": 35.65,
+   "op_margin": 17.63,
+   "net_margin": 7.8,
+   "fcf_margin": 12.79,
+   "pe": 7.59,
+   "ps": 0.59,
+   "ev_ebitda": 2.92,
+   "fcf_yield": 21.63,
+   "div_yield": 4.79,
+   "debt_equity": 0.54,
+   "debt_ebitda": 1.02,
+   "current_ratio": 1.15,
+   "quick_ratio": 0.92,
+   "roe": 18.33,
+   "roic": 16.08,
+   "payout": 37.05,
+   "buyback_yield": 2.84
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 218945,
+   "gross_profit": 75904,
+   "operating_income": 31216,
+   "net_income": 21384,
+   "eps": 8.67,
+   "fcf": 24201,
+   "ocf": 40700,
+   "dividends_paid": 7520,
+   "buybacks": 9170,
+   "cash": 27300,
+   "lt_debt": 40500,
+   "equity": 117000,
+   "gross_margin": 34.67,
+   "op_margin": 14.26,
+   "net_margin": 9.77,
+   "fcf_margin": 11.05,
+   "pe": 7.49,
+   "ps": 0.73,
+   "ev_ebitda": 4.35,
+   "fcf_yield": 15.11,
+   "div_yield": 4.89,
+   "debt_equity": 0.42,
+   "debt_ebitda": 1.15,
+   "current_ratio": 1.12,
+   "quick_ratio": 0.86,
+   "roe": 18.38,
+   "roic": 14.25,
+   "payout": 36.62,
+   "buyback_yield": 5.38
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 195610,
+   "gross_profit": 67946,
+   "operating_income": 24662,
+   "net_income": 15758,
+   "eps": 6.69,
+   "fcf": 17383,
+   "ocf": 30900,
+   "dividends_paid": 7720,
+   "buybacks": 8000,
+   "cash": 25800,
+   "lt_debt": 43500,
+   "equity": 118000,
+   "gross_margin": 34.73,
+   "op_margin": 12.61,
+   "net_margin": 8.06,
+   "fcf_margin": 8.89,
+   "pe": 7.9,
+   "ps": 0.64,
+   "ev_ebitda": 4.14,
+   "fcf_yield": 13.96,
+   "div_yield": 6.02,
+   "debt_equity": 0.45,
+   "debt_ebitda": 1.47,
+   "current_ratio": 1.1,
+   "quick_ratio": 0.83,
+   "roe": 13.38,
+   "roic": 10.59,
+   "payout": 50.97,
+   "buyback_yield": 4.9
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 182344,
+   "gross_profit": 65604,
+   "operating_income": 19733,
+   "net_income": 13127,
+   "eps": 5.78,
+   "fcf": 11587,
+   "ocf": 27300,
+   "dividends_paid": 8120,
+   "buybacks": 7530,
+   "cash": 26200,
+   "lt_debt": 49000,
+   "equity": 115000,
+   "gross_margin": 35.98,
+   "op_margin": 10.82,
+   "net_margin": 7.2,
+   "fcf_margin": 6.35,
+   "pe": 10.66,
+   "ps": 0.77,
+   "ev_ebitda": 5.43,
+   "fcf_yield": 8.28,
+   "div_yield": 6.11,
+   "debt_equity": 0.52,
+   "debt_ebitda": 1.87,
+   "current_ratio": 0.97,
+   "quick_ratio": 0.71,
+   "roe": 11.24,
+   "roic": 8.05,
+   "payout": 64.17,
+   "buyback_yield": 4.33
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 196382,
+   "gross_profit": 74000,
+   "operating_income": 26752,
+   "net_income": 17837,
+   "eps": 8.02,
+   "fcf": 17418,
+   "ocf": 33040,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 31720,
+   "lt_debt": "",
+   "equity": 130950,
+   "gross_margin": 37.68,
+   "op_margin": 13.62,
+   "net_margin": 9.08,
+   "fcf_margin": 8.87,
+   "pe": 11.29,
+   "ps": 1.0,
+   "ev_ebitda": 5.82,
+   "fcf_yield": 8.85,
+   "div_yield": 4.55,
+   "debt_equity": 0.48,
+   "debt_ebitda": 1.59,
+   "current_ratio": 1.06,
+   "quick_ratio": 0.53,
+   "roe": 14.48,
+   "roic": 10.27,
+   "payout": 50.54,
+   "buyback_yield": 4.09
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Résultat net ajusté",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 9097,
+   "prev_label": "T2 2026",
+   "prev": 6027,
+   "yoy_label": "T3 2025",
+   "yoy": 3980,
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA ajusté",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 17809,
+   "prev_label": "T2 2026",
+   "prev": 13179,
+   "yoy_label": "T3 2025",
+   "yoy": 10295,
+   "good_when": "up"
+  },
+  {
+   "metric": "Cash-flow (CFFO)",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 12255,
+   "prev_label": "T2 2026",
+   "prev": 9804,
+   "yoy_label": "T3 2025",
+   "yoy": 7061,
+   "good_when": "up"
+  },
+  {
+   "metric": "BPA ajusté dilué",
+   "unit": "$",
+   "q_label": "T3 2026",
+   "q": 4.03,
+   "prev_label": "T2 2026",
+   "prev": 2.68,
+   "yoy_label": "T3 2025",
+   "yoy": 1.77,
+   "good_when": "up"
+  },
+  {
+   "metric": "Production",
+   "unit": "kbep/j",
+   "q_label": "T3 2026",
+   "q": 2474,
+   "prev_label": "T2 2026",
+   "prev": 2395,
+   "yoy_label": "T3 2025",
+   "yoy": 2508,
+   "good_when": "up"
+  },
+  {
+   "metric": "Brent",
+   "unit": "$/b",
+   "q_label": "T3 2026",
+   "q": 97.0,
+   "prev_label": "T2 2026",
+   "prev": 103.8,
+   "yoy_label": "T3 2025",
+   "yoy": 69.1,
+   "good_when": "up"
+  },
+  {
+   "metric": "Prix moyen du GNL",
+   "unit": "$/Mbtu",
+   "q_label": "T3 2026",
+   "q": 12.28,
+   "prev_label": "T2 2026",
+   "prev": 10.2,
+   "yoy_label": "T3 2025",
+   "yoy": 8.91,
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge de raffinage Europe",
+   "unit": "$/b",
+   "q_label": "T3 2026",
+   "q": 33.2,
+   "prev_label": "T2 2026",
+   "prev": 13.5,
+   "yoy_label": "T3 2025",
+   "yoy": 8.4,
+   "good_when": "up"
+  },
+  {
+   "metric": "Dette nette",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 13792,
+   "prev_label": "T2 2026",
+   "prev": 19710,
+   "yoy_label": "T3 2025",
+   "yoy": 24553,
+   "good_when": "down"
+  },
+  {
+   "metric": "Gearing",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 9.1,
+   "prev_label": "T2 2026",
+   "prev": 13.1,
+   "yoy_label": "T3 2025",
+   "yoy": 17.3,
+   "good_when": "down"
+  },
+  {
+   "metric": "ROE sur 12 mois",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 19.6,
+   "prev_label": "T2 2026",
+   "prev": 15.9,
+   "yoy_label": "T3 2025",
+   "yoy": 14.2,
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "TotalEnergies",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 11.29,
+   "fwd_pe": 6.87,
+   "ps": 1.0,
+   "ev_sales": 1.17,
+   "ev_ebitda": 5.82,
+   "p_fcf": 11.3,
+   "fcf_yield": 8.85,
+   "div_yield": 4.49,
+   "source": "multiples de stockanalysis.com du 26 oct. 2026 ramenés au cours de mi-novembre 2026 (90,54 $) par cette analyse"
+  },
+  {
+   "company": "Shell",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-10-26",
+   "pe": 11.81,
+   "fwd_pe": 8.46,
+   "ps": 1.03,
+   "ev_sales": 1.17,
+   "ev_ebitda": 6.04,
+   "p_fcf": 9.66,
+   "fcf_yield": 10.35,
+   "div_yield": 2.83,
+   "source": "stockanalysis.com"
+  },
+  {
+   "company": "TotalEnergies",
+   "is_self": 1,
+   "basis": "Estimations 2026",
+   "as_of": "2026-10-09",
+   "pe": 7.28,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": 1.01,
+   "ev_ebitda": 4.15,
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": 4.64,
+   "source": "marketscreener.com"
+  },
+  {
+   "company": "Shell",
+   "is_self": 0,
+   "basis": "Estimations 2026",
+   "as_of": "2026-10-09",
+   "pe": 7.97,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": 0.93,
+   "ev_ebitda": 4.13,
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": 3.1,
+   "source": "marketscreener.com"
+  },
+  {
+   "company": "Chevron",
+   "is_self": 0,
+   "basis": "Estimations 2026",
+   "as_of": "2026-10-09",
+   "pe": 12.29,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": 1.82,
+   "ev_ebitda": 5.83,
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": 3.37,
+   "source": "marketscreener.com"
+  },
+  {
+   "company": "Eni",
+   "is_self": 0,
+   "basis": "Estimations 2026",
+   "as_of": "2026-10-09",
+   "pe": 8.5,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": 0.86,
+   "ev_ebitda": 4.24,
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": 4.7,
+   "source": "marketscreener.com"
+  },
+  {
+   "company": "Equinor",
+   "is_self": 0,
+   "basis": "Estimations 2026",
+   "as_of": "2026-10-09",
+   "pe": 7.63,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": 0.84,
+   "ev_ebitda": 1.98,
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": 3.6,
+   "source": "marketscreener.com"
+  },
+  {
+   "company": "Moyenne de 9 majors",
+   "is_self": 0,
+   "basis": "Estimations 2026",
+   "as_of": "2026-10-09",
+   "pe": 8.41,
+   "fwd_pe": "",
+   "ps": "",
+   "ev_sales": 1.44,
+   "ev_ebitda": 4.12,
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": 5.09,
+   "source": "marketscreener.com"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 196382,
+   "rev_growth": -3.0,
+   "op_margin": 10.5,
+   "tax_rate": 39.0,
+   "da_pct": 6.6,
+   "capex_pct": 8.0,
+   "nwc_pct": 5.0,
+   "other_pct": 1.5,
+   "wacc": 8.5,
+   "terminal_g": 0.5,
+   "rationale": "Retour rapide des prix vers leurs niveaux de 2025 : marge opérationnelle proche du point bas de 2025 (10,8 %)."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 196382,
+   "rev_growth": -1.0,
+   "op_margin": 12.0,
+   "tax_rate": 39.0,
+   "da_pct": 6.6,
+   "capex_pct": 8.0,
+   "nwc_pct": 5.0,
+   "other_pct": 2.0,
+   "wacc": 8.0,
+   "terminal_g": 1.0,
+   "rationale": "Normalisation progressive : marge proche de celle de 2024 (12,6 %), entre le creux de 2025 et le niveau actuel."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 196382,
+   "rev_growth": 2.0,
+   "op_margin": 14.0,
+   "tax_rate": 39.0,
+   "da_pct": 6.6,
+   "capex_pct": 8.0,
+   "nwc_pct": 5.0,
+   "other_pct": 2.0,
+   "wacc": 7.5,
+   "terminal_g": 1.5,
+   "rationale": "Prix durablement élevés et croissance des volumes de 3 % par an : marge proche de 2023 (14,3 %)."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 3,
+   "peer1": "Shell",
+   "peer1_score": 4,
+   "peer2": "Chevron",
+   "peer2_score": 3,
+   "comment": "Compte surtout dans les stations-service et les lubrifiants ; l'essentiel de l'activité vend des matières premières sans marque."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 2,
+   "peer1": "Shell",
+   "peer1_score": 2,
+   "peer2": "Chevron",
+   "peer2_score": 2,
+   "comment": "Faibles : un baril ou une cargaison se remplace. Seuls les contrats GNL de long terme fidélisent les clients."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 1,
+   "peer1": "Shell",
+   "peer1_score": 1,
+   "peer2": "Chevron",
+   "peer2_score": 1,
+   "comment": "Aucun effet de réseau au sens strict ; la taille du portefeuille GNL et du négoce apporte de l'échelle, pas un réseau."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 1,
+   "peer1": "Shell",
+   "peer1_score": 1,
+   "peer2": "Chevron",
+   "peer2_score": 1,
+   "comment": "Preneur de prix : les résultats suivent le Brent, le gaz et les marges de raffinage."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 4,
+   "peer1": "Shell",
+   "peer1_score": 5,
+   "peer2": "Chevron",
+   "peer2_score": 3,
+   "comment": "Portefeuille mondial de GNL, négoce intégré et réseau de stations en Europe et en Afrique ; Shell reste devant en GNL."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 3,
+   "peer1": "Shell",
+   "peer1_score": 3,
+   "peer2": "Chevron",
+   "peer2_score": 3,
+   "comment": "Savoir-faire en offshore profond et en GNL, utile mais partagé par les autres majors."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 4,
+   "peer1": "Shell",
+   "peer1_score": 3,
+   "peer2": "Chevron",
+   "peer2_score": 4,
+   "comment": "Coûts de production de 4,7 $ par baril au T3 2026, sous l'objectif de 5 $ : c'est le cœur de l'avantage."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Une major de qualité, valorisée sur des conditions de marché exceptionnelles",
+   "text": "TotalEnergies combine un bilan désendetté, des coûts de production bas et un portefeuille GNL de premier plan. Mais le cours intègre déjà un Brent proche de 100 $ et des marges de raffinage record liés au conflit au Moyen-Orient, et il se situe nettement au-dessus de sa tendance de long terme. La marge de sécurité est donc faible : le dossier mérite d'être suivi, mais un point d'entrée plus sûr suppose un retour vers la tendance ou une preuve que les résultats tiennent avec des prix normalisés.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une machine à cash dans le cycle actuel",
+   "text": "Cash-flow de 30,6 Md$ sur neuf mois (+48 % sur un an) ; la direction vise désormais 42 à 43 Md$ sur l'année. ROE de 19,6 % sur douze mois.",
+   "status": "Fait confirmé",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026) ; Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un bilan désendetté",
+   "text": "Gearing de 9,1 % au 30 septembre 2026, contre 17,3 % un an plus tôt ; dette nette ramenée à 13,8 Md$.",
+   "status": "Fait confirmé",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une croissance visible jusqu'en 2030",
+   "text": "Objectif de production en hausse de plus de 3 % par an ; selon la direction, tous les projets nécessaires sont en exécution. Quatre décisions d'investissement au T3 (Cronos, Ima, Umm Shaif Gas Cap, Absheron 2).",
+   "status": "Objectif de la direction",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un retour à l'actionnaire lisible",
+   "text": "Acompte de 0,90 € par action (+5,9 %), rachats de 2,5 Md$ autorisés au T4 2026 puis au T1 2027, cible de 40 % du cash-flow redistribué.",
+   "status": "Fait confirmé",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un modèle intégré qui capte la volatilité",
+   "text": "Le raffinage-chimie a dégagé 3,6 Md$ de résultat opérationnel net ajusté au T3 et le GNL 1,9 Md$, quand l'amont souffrait du recul du Brent d'un trimestre à l'autre.",
+   "status": "Fait confirmé",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des résultats portés par des prix hors norme",
+   "text": "Brent à 97 $ au T3 2026 contre 69 $ un an plus tôt ; marge de raffinage européenne à 33,2 $ par baril contre 8,4 $. Selon les sensibilités publiées, 10 $ de moins sur le baril retirent environ 2,8 Md$ de cash-flow annuel.",
+   "status": "Fait confirmé",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une valorisation au-dessus de ses propres moyennes",
+   "text": "Le PER et l'EV/EBITDA dépassent leur moyenne des cinq derniers exercices, et le rendement du cash-flow libre est nettement inférieur (voir l'onglet Valorisation).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des rachats prudents malgré un cash record",
+   "text": "1,5 Md$ de rachats au T3 2026 ; le taux de distribution n'atteint que 33 % sur neuf mois, sous la cible de 40 %. La direction écarte un dividende exceptionnel.",
+   "status": "Fait confirmé",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026) ; Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une exposition géopolitique directe",
+   "text": "Les flux de GNL par le détroit d'Ormuz ne représentent qu'environ 25 % de leur niveau d'avant-guerre ; Yamal LNG perd l'accès au marché européen en janvier 2027, ce qui met en jeu 3 à 4 Mt d'enlèvements.",
+   "status": "Fait rapporté par la direction",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un risque fiscal et politique en France",
+   "text": "Le débat sur une taxation exceptionnelle des pétroliers est ouvert et rien n'est acté. La direction met en avant une contribution d'environ 1 Md€ via le plafonnement des prix à la pompe, sans répondre sur le risque d'une nouvelle taxe.",
+   "status": "Point de vigilance",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026) ; finance-et-compagnies.com (24 juil. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Retournement des matières premières",
+   "text": "Un cessez-le-feu durable ramènerait le Brent et les marges de raffinage vers leurs niveaux de 2025 : c'est le premier facteur de baisse des résultats.",
+   "status": "Risque majeur",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Géopolitique et sanctions",
+   "text": "Ormuz, Yamal LNG et, plus largement, des actifs situés dans des zones instables.",
+   "status": "Risque majeur",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Fiscalité et régulation",
+   "text": "Taxe exceptionnelle en France, contribution au plafonnement des prix, interdiction européenne du GNL russe.",
+   "status": "Risque significatif",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Exécution des projets",
+   "text": "Le démarrage de Kingfisher et de l'oléoduc EACOP a glissé d'environ six mois, au premier semestre 2027.",
+   "status": "Risque significatif",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Rentabilité des activités bas carbone",
+   "text": "Des dépréciations ont été passées sur l'éolien en mer allemand ; l'électricité intégrée doit encore prouver qu'elle génère du cash net en 2027.",
+   "status": "Risque modéré",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Le chiffre d'affaires suit les prix, pas les volumes",
+   "text": "Il a culminé à 263 Md$ en 2022 puis reculé trois années de suite jusqu'à 182 Md$ en 2025 (−31 %), avant de remonter à 196 Md$ sur douze mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des marges comprimées de 2022 à 2025, en rebond depuis",
+   "text": "La marge opérationnelle est passée de 17,6 % à 10,8 %, puis remonte à 13,6 % sur douze mois avec la hausse des prix.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une qualité des résultats qui s'est dégradée en 2025",
+   "text": "Le cash-flow libre dépassait le résultat net de 2021 à 2024 ; en 2025, il lui est inférieur (11,6 Md$ contre 13,1 Md$).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "En 2025, les distributions ont dépassé le cash-flow libre",
+   "text": "Dividendes et rachats ont totalisé 15,7 Md$ pour 11,6 Md$ de cash-flow libre ; l'écart a été financé par la dette et les cessions.",
+   "status": "Fait confirmé",
+   "source": "chartrow.com, états financiers (dépôts SEC) ; stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une dette qui avait remonté avant de refluer",
+   "text": "Dette/EBITDA de 1,87x fin 2025, le plus haut de la période, puis 1,59x mi-2026 ; le gearing publié est revenu à 9,1 % fin septembre 2026.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios ; Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Pas de dilution",
+   "text": "Le nombre d'actions baisse d'environ 4 % par an grâce aux rachats, malgré l'augmentation de capital annuelle réservée aux salariés.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "L'écart entre le cash-flow publié et le flux IFRS",
+   "text": "Le CFFO exclut la variation du besoin en fonds de roulement : sur neuf mois, le flux d'exploitation IFRS (29,6 Md$) reste inférieur au CFFO (30,6 Md$).",
+   "status": "À creuser",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les résultats à prix normalisés",
+   "text": "Que donnerait le T3 2026 avec un Brent à 70 $ et une marge de raffinage à 8 $ ? Les sensibilités publiées permettent une première estimation.",
+   "status": "À creuser",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La liquidité à court terme",
+   "text": "Le ratio de liquidité immédiate est tombé à 0,53 mi-2026, contre 0,93 fin 2021 : il faut regarder la composition du passif courant.",
+   "status": "À creuser",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les titres hybrides",
+   "text": "Une tranche de 1,5 Md€ a été rappelée et le refinancement n'est pas décidé ; leur traitement modifie le gearing affiché.",
+   "status": "À creuser",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les éléments d'ajustement",
+   "text": "Le résultat net ajusté dépasse le résultat publié d'environ 1 Md$ sur neuf mois (20,5 Md$ contre 19,5 Md$) : effets de stock, dépréciations et juste valeur.",
+   "status": "À creuser",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Baisse du cash-flow",
+   "text": "Le flux d'exploitation a reculé trois années de suite, de 47,4 Md$ en 2022 à 27,3 Md$ en 2025, avant de rebondir en 2026 (29,6 Md$ sur neuf mois).",
+   "status": "Fait confirmé",
+   "source": "chartrow.com, états financiers (dépôts SEC) ; Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Hausse de la dette",
+   "text": "La dette à long terme est passée de 40,5 Md$ fin 2023 à 49,0 Md$ fin 2025. Le gearing est redescendu depuis à 9,1 %.",
+   "status": "Fait confirmé",
+   "source": "chartrow.com, états financiers (dépôts SEC) ; Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Distributions supérieures au cash-flow libre en 2025",
+   "text": "15,7 Md$ versés aux actionnaires pour 11,6 Md$ de cash-flow libre.",
+   "status": "Fait confirmé",
+   "source": "chartrow.com, états financiers (dépôts SEC) ; stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Affaiblissement des marges",
+   "text": "Marge opérationnelle en baisse continue de 2022 à 2025 (17,6 % à 10,8 %) ; le rebond de 2026 tient aux prix.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Indicateurs « ajustés »",
+   "text": "La communication repose sur des mesures ajustées qui excluent effets de stock et éléments non récurrents. Rien n'indique une comptabilité agressive dans les sources consultées, mais l'écart avec le résultat publié est à suivre.",
+   "status": "Point de vigilance",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Liquidité immédiate en baisse",
+   "text": "Ratio de 0,53 mi-2026 contre 0,71 fin 2025.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Créances clients inhabituelles",
+   "text": "Non examiné : le détail des créances n'était pas disponible dans les sources consultées.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Ventes d'initiés",
+   "text": "Non examiné : les déclarations individuelles des dirigeants à l'AMF n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dilution",
+   "text": "Aucune : le nombre d'actions recule de 4,1 % sur un an.",
+   "status": "Pas de signal",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Chère par rapport à son historique, en ligne avec ses pairs",
+   "text": "Sur douze mois, les multiples dépassent nettement leur moyenne 2021–2025, à un niveau comparable à Shell. Sur les bénéfices attendus pour 2026, l'action paraît bon marché, mais ces bénéfices reposent sur des prix exceptionnels. Verdict : correctement valorisée si les prix actuels durent, chère s'ils se normalisent.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com, états financiers et ratios ; marketscreener.com"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Hypothèses de lecture",
+   "text": "Les moyennes historiques portent sur les exercices 2021 à 2025, une période qui inclut le pic de 2022. Sur dix ans, le PER moyen est de 11,9x selon fullratio.com, proche du niveau actuel. Le PEG n'est pas publié par les sources consultées et a peu de sens pour une valeur cyclique dont les bénéfices ne croissent pas de façon régulière.",
+   "status": "Hypothèse",
+   "source": "fullratio.com (3 nov. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Prix du GNL au T4",
+   "text": "La direction attend un prix de vente moyen supérieur à 14 $/Mbtu, contre 12,3 $ au T3.",
+   "status": "Largement intégré dans les attentes",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Marges de raffinage élevées jusqu'à mi-2027",
+   "text": "C'est le scénario de la direction ; le marché l'a déjà en grande partie intégré après un T3 record.",
+   "status": "Largement intégré dans les attentes",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Montée en puissance des projets amont",
+   "text": "Ratawi en Irak (objectif 110 000 barils par jour), Brésil, États-Unis ; quatre décisions d'investissement pour des démarrages à partir de 2028 ; entrée opérée à 40 % sur la découverte Mopane en Namibie.",
+   "status": "Partiellement intégré",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026) ; Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Électricité intégrée",
+   "text": "Plus de 60 TWh produits en 2026 et un flux de trésorerie net positif visé en 2027 ; rachat d'un portefeuille de 4 GW de renouvelables terrestres à Shell.",
+   "status": "Partiellement intégré",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026) ; Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Complément de dividende en février 2027",
+   "text": "Le conseil pourrait relever le solde du dividende pour atteindre 40 % de distribution.",
+   "status": "Peu intégré",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Acquisition dans le gaz américain",
+   "text": "La direction évoque une approche « contracyclique » et promet des nouvelles sous deux mois ; l'effet sur le cours dépendra du prix payé.",
+   "status": "Incertain",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario de croissance",
+   "text": "Un retour du Brent vers 70 $ et de la marge de raffinage sous 10 $, de nouveaux retards de projets, ou une taxe exceptionnelle en France.",
+   "status": "Invalidation",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Résultat net ajusté de 9,1 Md$ (+51 % sur le trimestre), cash-flow de 12,3 Md$, marge de raffinage d'environ 33 $ par baril, coûts de production de 4,7 $ par baril et gearing passé sous 10 %.",
+   "status": "",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Cash-flow 2026 de 42 à 43 Md$ ; investissements nets de 15 Md$ ; production en hausse de plus de 3 % par an jusqu'en 2030 ; rachats de 2,5 Md$ au T4 2026 et au T1 2027 ; aucun chiffre d'investissement pour 2027.",
+   "status": "",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Montées en puissance en Irak, au Brésil et aux États-Unis, diversification du GNL (coentreprise de commercialisation en Papouasie-Nouvelle-Guinée), exploration dans le golfe du Mexique avec Chevron.",
+   "status": "",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Flux de GNL par Ormuz à environ 25 % du niveau d'avant-guerre, perte de l'accès européen pour Yamal LNG en 2027, retard de Kingfisher, coûts de fret proches de 25 $ par baril, dépréciations dans l'éolien en mer allemand.",
+   "status": "",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui a été esquivé",
+   "text": "Le risque d'une nouvelle taxe en France (réponse centrée sur la contribution déjà versée), les acquisitions dans le schiste américain (réponse vague), le refinancement des hybrides (renvoyé au directeur financier) et la croissance après 2030.",
+   "status": "",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Changement de ton",
+   "text": "Plus confiant : la direction relève sa prévision de cash-flow et admet que l'objectif de 40 Md$ donné aux investisseurs était prudent, tout en répétant qu'elle ne dépensera pas davantage parce que les prix sont hauts.",
+   "status": "",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller au prochain trimestre",
+   "text": "Le besoin en fonds de roulement du T4, le prix du GNL réalisé face aux 14 $ annoncés, les flux par Ormuz, la décision sur le solde du dividende, le budget d'investissement 2027 et l'achèvement de la phase 1 de Ratawi.",
+   "status": "",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Actionnariat salarié : opération annuelle de routine",
+   "text": "59 366 salariés ont souscrit 310,5 M€ à l'augmentation de capital 2026, la dixième consécutive ; ils détiennent environ 7,6 % du capital. Une nouvelle opération avec 20 % de décote a été annoncée avec le T3.",
+   "status": "Routine",
+   "source": "TotalEnergies, communiqué du 26 juin 2026 ; Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Rachats d'actions par la société : rythme ralenti",
+   "text": "43,8 millions d'actions rachetées pour 3,7 Md$ sur neuf mois en 2026, contre 7,5 Md$ sur l'ensemble de 2025. Ralentir les rachats quand le cours monte est cohérent avec une gestion prudente.",
+   "status": "Potentiellement significatif",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026) ; chartrow.com, états financiers (dépôts SEC)"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Institutionnels : 43,6 % du capital",
+   "text": "Amundi apparaît autour de 8 %, mais gère surtout les fonds d'épargne salariale : ce n'est pas un pari actif.",
+   "status": "Routine, donnée indicative",
+   "source": "stockanalysis.com ; ideal-investisseur.fr (31 mars 2026)"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Dirigeants : 0,03 % du capital",
+   "text": "Les transactions individuelles déclarées à l'AMF n'ont pas été passées en revue ici.",
+   "status": "Non vérifié",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Pourquoi ces signaux ne suffisent pas",
+   "text": "Les dirigeants vendent pour des raisons personnelles ou fiscales et les fonds indiciels achètent mécaniquement : ni les uns ni les autres ne prédisent le cours. Ces mouvements se lisent en complément des fondamentaux, jamais seuls.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Les tensions durent, le Brent reste au-dessus de 90 $ en 2027, les rachats réaccélèrent et la production progresse de 3 % par an.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Les prix se normalisent progressivement, les marges reviennent vers leur niveau de 2024 et le bilan désendetté protège le dividende.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Détente rapide au Moyen-Orient, Brent proche de 70 $, marges de raffinage divisées par trois et taxe exceptionnelle en France.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Brent et marge de raffinage européenne",
+   "text": "Les deux premiers déterminants des résultats.",
+   "status": "",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Gearing",
+   "text": "Doit rester sous 10 % fin 2026 selon la direction.",
+   "status": "",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Taux de distribution",
+   "text": "33 % sur neuf mois, pour une cible de 40 %.",
+   "status": "",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Production hors effet du conflit",
+   "text": "Objectif : plus de 3 % de croissance sur un an.",
+   "status": "",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Prix du GNL réalisé",
+   "text": "Plus de 14 $/Mbtu attendus au T4 2026.",
+   "status": "",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Investissements 2027",
+   "text": "Annonce attendue avec les résultats annuels, le 10 février 2027.",
+   "status": "",
+   "source": "Conférence téléphonique du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "les prix restent élevés durablement et que le cash excédentaire revient aux actionnaires : des rachats nettement supérieurs à 2,5 Md$ par trimestre ou un solde de dividende relevé justifieraient une valorisation plus haute.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "le gearing repasse au-dessus de 15 % alors que les prix baissent, si les projets clés glissent encore, ou si une taxe exceptionnelle ampute durablement le cash-flow.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage étroit, fondé sur les coûts et l'échelle",
+   "text": "TotalEnergies n'a ni pouvoir de prix ni effet de réseau : son avantage tient à des coûts de production bas, à la taille de son portefeuille GNL et à l'intégration du négoce. Il paraît durable tant que la discipline d'investissement tient, mais il protège la rentabilité relative face aux concurrents, pas les résultats face à une baisse des prix.",
+   "status": "Opinion de l'analyse",
+   "source": "Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "31,2 Md$ au 30 juin 2026, dette financière totale moins trésorerie selon stockanalysis.com. La dette nette publiée par la société, de périmètre plus étroit, était de 13,8 Md$ au 30 septembre 2026 : la retenir ajouterait environ 8 $ par action.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com ; Communiqué des résultats du T3 2026 (29 oct. 2026)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Autres flux",
+   "text": "Les « autres flux » couvrent surtout les dividendes des sociétés mises en équivalence. Leur niveau central (2 % du chiffre d'affaires) est calé sur l'écart entre le cash-flow libre publié sur douze mois et celui que donne le modèle.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Ce que le modèle ignore",
+   "text": "Les intérêts minoritaires et les titres hybrides ne sont pas déduits, et un seul taux de croissance s'applique aux cinq années. Les valeurs sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Limite",
+   "source": ""
+  }
+ ]
+}

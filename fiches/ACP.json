@@ -1,0 +1,1003 @@
+{
+ "company": {
+  "ticker": "ACP",
+  "name": "Asseco Poland",
+  "initials": "AS",
+  "listing": "Bourse de Varsovie : ACP",
+  "currency": "PLN",
+  "symbol": "zł",
+  "as_of": "Novembre 2026",
+  "country": "Pologne",
+  "tag": "Hors PEA (Pologne)",
+  "sector": "Logiciels et services informatiques (holding)",
+  "price_basis": "Historique très incomplet, en zlotys : cours de fin d'année 2021-2025 et une demi-douzaine de cours datés relevés sur stockanalysis.com. Le dernier point est la clôture du 13 novembre 2026 (233,90 zł, Biznesradar). Le RSI, le MACD et le score de fenêtre d'entrée ne sont pas fiables pour cette valeur.",
+  "shares_m": 80.51,
+  "net_debt_m": 0,
+  "verdict": "Neutre",
+  "verdict_line": "Groupe solide et dividende élevé, mais un cours qui a déjà plus que doublé",
+  "fund_note": "Montants en millions de zlotys. Asseco Poland est une holding : le chiffre d'affaires et le cash-flow libre consolidés incluent des filiales cotées détenues en partie (Formula Systems, Asseco South Eastern Europe…), alors que le bénéfice ne revient qu'en partie aux actionnaires d'Asseco. Le bénéfice 2025 et des 12 derniers mois inclut la plus-value de cession de Sapiens ; stockanalysis.com affiche un PER d'environ 22 hors éléments exceptionnels, contre 13,5 en le calculant sur le bénéfice publié. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec des multiples au cours de 233,90 zł. Les dividendes versés en montant total ne sont pas disponibles."
+ },
+ "prices": [
+  {
+   "date": "2021-12-01",
+   "close": 68.94
+  },
+  {
+   "date": "2022-12-01",
+   "close": 60.64
+  },
+  {
+   "date": "2023-12-01",
+   "close": 63.72
+  },
+  {
+   "date": "2024-12-01",
+   "close": 87.72
+  },
+  {
+   "date": "2025-01-01",
+   "close": 96.65
+  },
+  {
+   "date": "2025-12-01",
+   "close": 212.75
+  },
+  {
+   "date": "2026-02-01",
+   "close": 180.0
+  },
+  {
+   "date": "2026-03-01",
+   "close": 175.0
+  },
+  {
+   "date": "2026-09-01",
+   "close": 226.2
+  },
+  {
+   "date": "2026-10-01",
+   "close": 224.5
+  },
+  {
+   "date": "2026-11-01",
+   "close": 233.9
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 14498,
+   "gross_profit": 3243,
+   "operating_income": 1454,
+   "net_income": 467.6,
+   "eps": 5.63,
+   "fcf": 1438,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 22.37,
+   "op_margin": 10.03,
+   "net_margin": 3.23,
+   "fcf_margin": 9.92,
+   "pe": 15.35,
+   "ps": 0.5,
+   "ev_ebitda": 5.8,
+   "fcf_yield": 20.04,
+   "div_yield": 4.87,
+   "debt_equity": 0.36,
+   "debt_ebitda": 1.61,
+   "current_ratio": 1.48,
+   "quick_ratio": 1.36,
+   "roe": 11.23,
+   "roic": 11.93,
+   "payout": 55.2,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 17370,
+   "gross_profit": 3784,
+   "operating_income": 1575,
+   "net_income": 502.3,
+   "eps": 6.05,
+   "fcf": 1606,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 21.78,
+   "op_margin": 9.07,
+   "net_margin": 2.89,
+   "fcf_margin": 9.25,
+   "pe": 12.0,
+   "ps": 0.35,
+   "ev_ebitda": 5.28,
+   "fcf_yield": 26.66,
+   "div_yield": 5.77,
+   "debt_equity": 0.39,
+   "debt_ebitda": 1.69,
+   "current_ratio": 1.49,
+   "quick_ratio": 1.38,
+   "roe": 13.68,
+   "roic": 12.01,
+   "payout": 55.53,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 16897,
+   "gross_profit": 3726,
+   "operating_income": 1626,
+   "net_income": 482.7,
+   "eps": 6.12,
+   "fcf": 2282,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 22.05,
+   "op_margin": 9.62,
+   "net_margin": 2.86,
+   "fcf_margin": 13.51,
+   "pe": 10.33,
+   "ps": 0.3,
+   "ev_ebitda": 5.12,
+   "fcf_yield": 45.77,
+   "div_yield": 5.74,
+   "debt_equity": 0.45,
+   "debt_ebitda": 1.72,
+   "current_ratio": 1.43,
+   "quick_ratio": 1.32,
+   "roe": 12.57,
+   "roic": 12.7,
+   "payout": 60.18,
+   "buyback_yield": 4.99
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 15020,
+   "gross_profit": 3209,
+   "operating_income": 1440,
+   "net_income": 519.9,
+   "eps": 7.62,
+   "fcf": 2127,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 21.37,
+   "op_margin": 9.59,
+   "net_margin": 3.46,
+   "fcf_margin": 14.16,
+   "pe": 12.62,
+   "ps": 0.44,
+   "ev_ebitda": 6.36,
+   "fcf_yield": 32.42,
+   "div_yield": 4.49,
+   "debt_equity": 0.41,
+   "debt_ebitda": 1.91,
+   "current_ratio": 1.36,
+   "quick_ratio": 1.24,
+   "roe": 11.32,
+   "roic": 11.4,
+   "payout": 48.01,
+   "buyback_yield": 13.53
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 16780,
+   "gross_profit": 3618,
+   "operating_income": 1813,
+   "net_income": 1139,
+   "eps": 15.97,
+   "fcf": 2680,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 21.56,
+   "op_margin": 10.8,
+   "net_margin": 6.79,
+   "fcf_margin": 15.97,
+   "pe": 13.68,
+   "ps": 0.93,
+   "ev_ebitda": 9.44,
+   "fcf_yield": 17.21,
+   "div_yield": 6.13,
+   "debt_equity": 0.26,
+   "debt_ebitda": 1.35,
+   "current_ratio": 1.75,
+   "quick_ratio": 1.65,
+   "roe": 10.31,
+   "roic": 15.15,
+   "payout": 23.6,
+   "buyback_yield": -4.55
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 18043,
+   "gross_profit": 4045,
+   "operating_income": 2122,
+   "net_income": 1286,
+   "eps": 16.61,
+   "fcf": 2070,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 22.42,
+   "op_margin": 11.76,
+   "net_margin": 7.13,
+   "fcf_margin": 11.47,
+   "pe": 14.08,
+   "ps": 1.04,
+   "ev_ebitda": 7.47,
+   "fcf_yield": 10.99,
+   "div_yield": 5.58,
+   "debt_equity": 0.3,
+   "debt_ebitda": 1.31,
+   "current_ratio": 1.57,
+   "quick_ratio": 1.45,
+   "roe": 14.02,
+   "roic": 15.97,
+   "payout": 78.58,
+   "buyback_yield": -13.59
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires du semestre",
+   "unit": "Md zł",
+   "q_label": "S1 2026",
+   "q": 9.25,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 7.97,
+   "good_when": "up"
+  },
+  {
+   "metric": "dont logiciels et services propres",
+   "unit": "Md zł",
+   "q_label": "S1 2026",
+   "q": 7.1,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel du semestre",
+   "unit": "Md zł",
+   "q_label": "S1 2026",
+   "q": 1.08,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 0.78,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net part du groupe du semestre",
+   "unit": "M zł",
+   "q_label": "S1 2026",
+   "q": 430,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 283,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net part du groupe du trimestre",
+   "unit": "M zł",
+   "q_label": "T2 2026",
+   "q": 201.2,
+   "prev_label": "T1 2026",
+   "prev": 228,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA du trimestre",
+   "unit": "M zł",
+   "q_label": "T2 2026",
+   "q": 769.9,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Carnet de commandes pour 2026",
+   "unit": "Md zł",
+   "q_label": "S1 2026",
+   "q": 13.4,
+   "prev_label": "T1 2026",
+   "prev": 10.8,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Asseco Poland",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 14.08,
+   "fwd_pe": 22.15,
+   "ps": 1.04,
+   "ev_sales": 1.19,
+   "ev_ebitda": 7.47,
+   "p_fcf": 9.1,
+   "fcf_yield": 10.99,
+   "div_yield": 5.58,
+   "source": "calcul de cette analyse sur le bénéfice publié (plus-value Sapiens incluse) ; PER prévisionnel, valeur d'entreprise sur ventes et sur EBITDA de stockanalysis.com au 15 oct. 2026 (PER prévisionnel ramené au cours du 13 nov.)"
+  },
+  {
+   "company": "Sygnity",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 20.11,
+   "fwd_pe": "",
+   "ps": 4.75,
+   "ev_sales": 4.26,
+   "ev_ebitda": 15.98,
+   "p_fcf": 16.79,
+   "fcf_yield": 5.95,
+   "div_yield": 0,
+   "source": "calcul de cette analyse (voir la fiche Sygnity)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 7580,
+   "rev_growth": 3.0,
+   "op_margin": 10.5,
+   "tax_rate": 21.0,
+   "da_pct": 3.0,
+   "capex_pct": 2.5,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 10.0,
+   "terminal_g": 2.5,
+   "rationale": "Part proportionnelle d'Asseco (environ 42 % du chiffre d'affaires consolidé) : croissance de 3 % par an et marge opérationnelle de 10,5 % ; taux d'actualisation de 10 %."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 7580,
+   "rev_growth": 6.0,
+   "op_margin": 11.8,
+   "tax_rate": 21.0,
+   "da_pct": 3.0,
+   "capex_pct": 2.5,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 9.5,
+   "terminal_g": 3.0,
+   "rationale": "Croissance de 6 % par an portée par le carnet de commandes (+19 %) et les acquisitions, marge de 11,8 % comme sur 12 mois."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 7580,
+   "rev_growth": 9.0,
+   "op_margin": 13.0,
+   "tax_rate": 21.0,
+   "da_pct": 3.0,
+   "capex_pct": 2.5,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 3.5,
+   "rationale": "Accélération grâce au partenariat avec le groupe Constellation et aux acquisitions : croissance de 9 % par an et marge de 13 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Coûts de changement",
+   "score": 5,
+   "peer1": "Comarch",
+   "peer1_score": 4,
+   "peer2": "Constellation Software",
+   "peer2_score": 5,
+   "comment": "Logiciels de cœur de métier pour banques, assurances, administrations et santé, très difficiles à remplacer."
+  },
+  {
+   "dimension": "Diversification",
+   "score": 5,
+   "peer1": "Comarch",
+   "peer1_score": 3,
+   "peer2": "Constellation Software",
+   "peer2_score": 5,
+   "comment": "Présence dans plus de 50 pays via Formula Systems (Israël) et Asseco International."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 1,
+   "peer1": "Comarch",
+   "peer1_score": 1,
+   "peer2": "Constellation Software",
+   "peer2_score": 1,
+   "comment": "Aucun effet de réseau."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 3,
+   "peer1": "Comarch",
+   "peer1_score": 3,
+   "peer2": "Constellation Software",
+   "peer2_score": 4,
+   "comment": "Contrats de maintenance indexés, mais appels d'offres publics concurrentiels."
+  },
+  {
+   "dimension": "Échelle",
+   "score": 4,
+   "peer1": "Comarch",
+   "peer1_score": 3,
+   "peer2": "Constellation Software",
+   "peer2_score": 5,
+   "comment": "Premier éditeur de logiciels d'Europe centrale."
+  },
+  {
+   "dimension": "Allocation du capital",
+   "score": 3,
+   "peer1": "Comarch",
+   "peer1_score": 3,
+   "peer2": "Constellation Software",
+   "peer2_score": 5,
+   "comment": "Modèle d'acquisitions de petites sociétés ; l'arrivée de TSS (Constellation) doit renforcer cette discipline."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 3,
+   "peer1": "Comarch",
+   "peer1_score": 3,
+   "peer2": "Constellation Software",
+   "peer2_score": 4,
+   "comment": "Coûts d'ingénieurs polonais et israéliens compétitifs."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Un éditeur paneuropéen réveillé par Constellation",
+   "text": "Asseco Poland, premier éditeur de logiciels d'Europe centrale, a vu son cours plus que doubler en 2025 après l'entrée de TSS Europe (groupe Constellation Software) à hauteur de 24,8 % et la vente de Sapiens. Les résultats suivent : bénéfice net part du groupe en hausse de 52 % au 1er semestre 2026 et carnet de commandes record. Au cours de 233,90 zł, le titre se paie environ 22 fois les bénéfices attendus, avec un dividende de 13,05 zł (5,6 %) gonflé par une distribution exceptionnelle. Les analystes recensés sont nettement plus prudents que le marché.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des résultats en forte hausse",
+   "text": "Chiffre d'affaires de 9,25 Md zł au 1er semestre 2026 (+16 %), résultat opérationnel de 1,08 Md zł (+38 %) et résultat net part du groupe de 430 M zł (+52 %), au-dessus du consensus.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 1er semestre 2026 (août 2026) ; ITwiz, XYZ, communiqué Asseco"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un carnet de commandes record",
+   "text": "13,4 Md zł de commandes pour 2026 en logiciels et services propres.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 1er semestre 2026 (août 2026) ; ITwiz, XYZ, communiqué Asseco"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un actionnaire industriel de référence",
+   "text": "TSS Europe (Topicus, groupe Constellation Software) détient 24,8 % et a signé un pacte avec la fondation d'Adam Góral ; succession prévue au profit de Rafał Kozłowski.",
+   "status": "Fait confirmé",
+   "source": "Entrée de TSS Europe (2025) ; Strefa Inwestorów, communiqué Asseco, Parkiet, Bankier"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un dividende record",
+   "text": "13,05 zł par action au titre de 2025, contre 3,94 zł l'année précédente, grâce au produit de la vente des actions auto-détenues.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Parkiet"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une trésorerie nette",
+   "text": "Environ 1,7 Md zł de trésorerie nette consolidée selon stockanalysis.com.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un cours qui a plus que doublé",
+   "text": "De 87,72 zł fin 2024 à 233,90 zł en octobre 2026 ; TSS avait acheté ses actions à 85 zł.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Parkiet"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des analystes très prudents",
+   "text": "Six analystes recensés par stockanalysis.com, avec un objectif moyen d'environ 157 zł, soit 30 % sous le cours.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un dividende exceptionnel",
+   "text": "Le dividende de 13,05 zł inclut la distribution du produit de cession des actions auto-détenues ; il ne se répétera pas à ce niveau.",
+   "status": "Fait confirmé",
+   "source": "Parkiet"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une structure de holding",
+   "text": "Une grande partie des bénéfices revient aux actionnaires minoritaires des filiales cotées (Formula Systems, Asseco SEE).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Structure de groupe complexe",
+   "text": "Les filiales cotées et les intérêts minoritaires rendent la lecture des comptes et de la valeur difficile.",
+   "status": "Risque modéré",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Israël",
+   "text": "Formula Systems est basé en Israël : le contexte géopolitique pèse sur une partie importante de l'activité.",
+   "status": "Risque modéré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Change",
+   "text": "Plus de 80 % des ventes sont réalisées hors de Pologne ; le cours est aussi exposé au zloty.",
+   "status": "Risque modéré",
+   "source": "Biznesradar"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Valorisation",
+   "text": "Après un tel parcours, une déception sur les résultats pourrait entraîner une forte baisse.",
+   "status": "Risque significatif",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Succession",
+   "text": "Le départ progressif d'Adam Góral, fondateur, vers le conseil de surveillance.",
+   "status": "Risque modéré",
+   "source": "Entrée de TSS Europe (2025) ; Strefa Inwestorów, communiqué Asseco, Parkiet, Bankier"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires stable puis en hausse",
+   "text": "14,5 Md zł en 2021, 17,4 Md zł en 2022, 15,0 Md zł en 2024 (hors Sapiens) et 18,0 Md zł sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge opérationnelle en amélioration",
+   "text": "De 9,1 % en 2022 à 11,8 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bénéfice par action multiplié par trois",
+   "text": "5,63 zł en 2021, 7,62 zł en 2024, puis 15,97 zł en 2025 avec la plus-value de Sapiens.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre consolidé élevé",
+   "text": "1,4 à 2,7 Md zł par an, dont une partie revient aux minoritaires des filiales.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une dette modérée",
+   "text": "Dette sur EBITDA de 1,3 fois et trésorerie nette consolidée.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le bénéfice récurrent",
+   "text": "Bénéfice net part du groupe hors plus-value de Sapiens, pour juger le vrai PER.",
+   "status": "À creuser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le dividende 2026",
+   "text": "Montant ordinaire après l'exceptionnel de 2025, et acomptes possibles.",
+   "status": "À creuser",
+   "source": "Parkiet"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les intentions de TSS",
+   "text": "Renforcement au capital, offre publique ou coopération industrielle seulement ?",
+   "status": "À creuser",
+   "source": "Entrée de TSS Europe (2025) ; Strefa Inwestorów, communiqué Asseco, Parkiet, Bankier"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La valeur des filiales cotées",
+   "text": "Somme des parties : valeur boursière de Formula Systems et Asseco SEE détenue par Asseco.",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Bénéfice 2025 non récurrent",
+   "text": "La plus-value de Sapiens a doublé le bénéfice : le PER publié (13,5) sous-estime la cherté réelle (environ 21 à 22 hors exceptionnel).",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; stockanalysis.com"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écart avec les analystes",
+   "text": "Consensus « vente forte » et objectif bien inférieur au cours selon stockanalysis.com.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dilution par la vente d'actions",
+   "text": "La revente des actions auto-détenues à TSS a augmenté le nombre d'actions en circulation.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Historique boursier incomplet",
+   "text": "Série de cours reconstituée à partir de quelques points.",
+   "status": "Donnée à relativiser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Cours de novembre manquant",
+   "text": "Le dernier cours relevé est la clôture du 13 novembre 2026.",
+   "status": "Donnée à relativiser",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Le cours intègre déjà beaucoup d'optimisme",
+   "text": "Au cours de 233,90 zł, Asseco vaut environ 19 Md zł, soit environ 22 fois les bénéfices attendus et 7,5 fois l'EBITDA consolidé. Le scénario central de cette analyse, qui ne retient que la part des résultats revenant à Asseco, donne environ 157 zł, comme l'objectif moyen des analystes ; il faut l'hypothèse optimiste (9 % de croissance par an) pour justifier le cours.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; stockanalysis.com"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Historique",
+   "text": "Asseco se payait 10 à 15 fois ses bénéfices et 5 à 6 fois l'EBITDA de 2021 à 2024 ; la revalorisation est forte.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Sygnity, plus petit et plus rentable, se paie environ 23 fois ses bénéfices.",
+   "status": "Donnée partielle",
+   "source": "Calcul de cette analyse"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Rendement",
+   "text": "Rendement de 5,8 % sur le dividende 2025, mais une partie est exceptionnelle.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com ; Parkiet"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats du 3e trimestre 2026, 27 novembre 2026",
+   "text": "Confirmation de la croissance des marges.",
+   "status": "Prochaine échéance",
+   "source": "Quartr"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Dividende 2026",
+   "text": "Niveau du dividende ordinaire et éventuels acomptes.",
+   "status": "Prochaine échéance",
+   "source": "Parkiet"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Acquisitions",
+   "text": "Le groupe a annoncé des acquisitions dans le cloud, la cybersécurité, l'IA et la défense.",
+   "status": "Partiellement intégré",
+   "source": "Strefa Inwestorów (déc. 2025)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Mouvements de TSS",
+   "text": "Un renforcement au capital ou une offre soutiendrait le cours.",
+   "status": "Prochaine échéance",
+   "source": "Entrée de TSS Europe (2025) ; Strefa Inwestorów, communiqué Asseco, Parkiet, Bankier"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Un ralentissement net de la croissance du bénéfice récurrent en 2027.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Hausse de l'échelle et plus encore de la rentabilité, carnet de commandes record.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (août 2026) ; ITwiz, XYZ, communiqué Asseco"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Pas de prévision chiffrée ; le carnet de commandes sert d'indicateur.",
+   "status": "Non publié",
+   "source": "Résultats du 1er semestre 2026 (août 2026) ; ITwiz, XYZ, communiqué Asseco"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Logiciels propres, acquisitions, nouveaux marchés (stations-service), cloud et cybersécurité.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (août 2026) ; ITwiz, XYZ, communiqué Asseco"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Environnement géopolitique incertain.",
+   "status": "",
+   "source": "Quartr"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Pas d'objectif de marge à moyen terme.",
+   "status": "Non publié",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant ; lecture à partir de résumés de presse.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats du 3e trimestre le 27 novembre 2026.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "TSS Europe et Adam Góral",
+   "text": "TSS Europe détient 24,8 % ; la fondation d'Adam Góral environ 10 % ; un pacte d'actionnaires les lie depuis octobre 2025.",
+   "status": "Fait confirmé",
+   "source": "Entrée de TSS Europe (2025) ; Strefa Inwestorów, communiqué Asseco, Parkiet, Bankier"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Plan d'intéressement",
+   "text": "TSS a proposé 3 % du capital pour Adam Góral (sous condition de succession réussie) et 1,5 % pour les cadres dirigeants.",
+   "status": "Fait confirmé",
+   "source": "Bankier"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Achats d'Adam Góral",
+   "text": "Le fondateur a exercé une option d'achat et déclare ne pas vouloir vendre.",
+   "status": "Fait confirmé",
+   "source": "PAP Biznes"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "Le pacte d'actionnaires donne à TSS et à la fondation un contrôle de fait sans offre aux minoritaires.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Croissance de 9 % par an et marges en hausse : environ 223 zł, proche du cours.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 6 % par an et marge stable : environ 157 zł.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Croissance de 3 % par an : environ 112 zł.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Résultat net part du groupe",
+   "text": "430 M zł au 1er semestre 2026 (+52 %).",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (août 2026) ; ITwiz, XYZ, communiqué Asseco"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Carnet de commandes",
+   "text": "13,4 Md zł pour 2026.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (août 2026) ; ITwiz, XYZ, communiqué Asseco"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Marge opérationnelle",
+   "text": "11,8 % sur 12 mois.",
+   "status": "",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Dividende",
+   "text": "13,05 zł au titre de 2025, dont une part exceptionnelle.",
+   "status": "",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Participation de TSS",
+   "text": "24,8 % du capital.",
+   "status": "",
+   "source": "Entrée de TSS Europe (2025) ; Strefa Inwestorów, communiqué Asseco, Parkiet, Bankier"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "le bénéfice récurrent progresse de plus de 15 % par an et que TSS lance une offre.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "la croissance du bénéfice récurrent retombe sous 5 % en 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un portefeuille de niches solides",
+   "text": "Asseco possède de nombreux logiciels de cœur de métier aux coûts de changement très élevés, répartis dans plus de 50 pays. L'arrivée de Constellation Software, référence mondiale de ce modèle, renforce la discipline d'allocation du capital.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Approche proportionnelle",
+   "text": "Le modèle part d'environ 42 % du chiffre d'affaires consolidé (7,6 Md zł), pour ne valoriser que la part des résultats revenant aux actionnaires d'Asseco ; la trésorerie nette n'est pas ajoutée. C'est une approximation.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Taux en zlotys",
+   "text": "Taux d'actualisation de 9 à 10 %.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Résultat",
+   "text": "Environ 112 zł (pessimiste), 157 zł (central) et 223 zł (optimiste) par action, contre 233,90 zł de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

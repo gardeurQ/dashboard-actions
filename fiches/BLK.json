@@ -1,0 +1,1274 @@
+{
+ "company": {
+  "ticker": "BLK",
+  "name": "BlackRock",
+  "initials": "BR",
+  "listing": "NYSE : BLK",
+  "currency": "USD",
+  "symbol": "$",
+  "as_of": "Novembre 2026",
+  "country": "États-Unis",
+  "tag": "Action américaine (hors PEA)",
+  "sector": "Gestion d'actifs (iShares, Aladdin, marchés privés)",
+  "price_basis": "Cours en dollars : clôtures mensuelles de digrin.com (« real price », non ajustées des dividendes) depuis janvier 2018 ; le dernier point est le cours du 13 novembre 2026 (1 216,83 $).",
+  "shares_m": 162.21,
+  "net_debt_m": 1130,
+  "verdict": "Positif prudent",
+  "verdict_line": "Une croissance des encours rare pour sa taille, mais des résultats liés aux marchés",
+  "fund_note": "Exercices calendaires. La ligne « 12 mois » couvre octobre 2025 à septembre 2026, avec des multiples au cours du 13 novembre 2026. Le résultat d'exploitation suit la définition de stockanalysis.com (marge de 36,7 % sur 12 mois) ; au troisième trimestre 2026, la marge publiée était d'environ 30 % et la marge ajustée de la société de 47,8 %. La marge brute n'est pas pertinente pour un gestionnaire d'actifs et n'est pas affichée. Le cash-flow libre est faible par rapport au bénéfice, ce que les sources consultées n'expliquent pas ; les multiples de cash-flow sont donc peu parlants. Plusieurs ratios annuels ne sont pas disponibles."
+ },
+ "prices": [
+  {
+   "date": "2018-01-01",
+   "close": 561.8
+  },
+  {
+   "date": "2018-02-01",
+   "close": 549.43
+  },
+  {
+   "date": "2018-03-01",
+   "close": 541.72
+  },
+  {
+   "date": "2018-04-01",
+   "close": 521.5
+  },
+  {
+   "date": "2018-05-01",
+   "close": 534.23
+  },
+  {
+   "date": "2018-06-01",
+   "close": 499.04
+  },
+  {
+   "date": "2018-07-01",
+   "close": 502.76
+  },
+  {
+   "date": "2018-08-01",
+   "close": 479.06
+  },
+  {
+   "date": "2018-09-01",
+   "close": 471.33
+  },
+  {
+   "date": "2018-10-01",
+   "close": 411.42
+  },
+  {
+   "date": "2018-11-01",
+   "close": 428.01
+  },
+  {
+   "date": "2018-12-01",
+   "close": 392.82
+  },
+  {
+   "date": "2019-01-01",
+   "close": 415.08
+  },
+  {
+   "date": "2019-02-01",
+   "close": 443.22
+  },
+  {
+   "date": "2019-03-01",
+   "close": 427.37
+  },
+  {
+   "date": "2019-04-01",
+   "close": 485.24
+  },
+  {
+   "date": "2019-05-01",
+   "close": 415.56
+  },
+  {
+   "date": "2019-06-01",
+   "close": 469.3
+  },
+  {
+   "date": "2019-07-01",
+   "close": 467.68
+  },
+  {
+   "date": "2019-08-01",
+   "close": 422.56
+  },
+  {
+   "date": "2019-09-01",
+   "close": 445.64
+  },
+  {
+   "date": "2019-10-01",
+   "close": 461.7
+  },
+  {
+   "date": "2019-11-01",
+   "close": 494.91
+  },
+  {
+   "date": "2019-12-01",
+   "close": 502.7
+  },
+  {
+   "date": "2020-01-01",
+   "close": 527.35
+  },
+  {
+   "date": "2020-02-01",
+   "close": 463.01
+  },
+  {
+   "date": "2020-03-01",
+   "close": 439.97
+  },
+  {
+   "date": "2020-04-01",
+   "close": 502.04
+  },
+  {
+   "date": "2020-05-01",
+   "close": 528.64
+  },
+  {
+   "date": "2020-06-01",
+   "close": 544.09
+  },
+  {
+   "date": "2020-07-01",
+   "close": 575.01
+  },
+  {
+   "date": "2020-08-01",
+   "close": 594.19
+  },
+  {
+   "date": "2020-09-01",
+   "close": 563.55
+  },
+  {
+   "date": "2020-10-01",
+   "close": 599.21
+  },
+  {
+   "date": "2020-11-01",
+   "close": 698.35
+  },
+  {
+   "date": "2020-12-01",
+   "close": 721.54
+  },
+  {
+   "date": "2021-01-01",
+   "close": 701.26
+  },
+  {
+   "date": "2021-02-01",
+   "close": 694.5
+  },
+  {
+   "date": "2021-03-01",
+   "close": 753.96
+  },
+  {
+   "date": "2021-04-01",
+   "close": 819.3
+  },
+  {
+   "date": "2021-05-01",
+   "close": 877.04
+  },
+  {
+   "date": "2021-06-01",
+   "close": 874.97
+  },
+  {
+   "date": "2021-07-01",
+   "close": 867.17
+  },
+  {
+   "date": "2021-08-01",
+   "close": 943.29
+  },
+  {
+   "date": "2021-09-01",
+   "close": 838.66
+  },
+  {
+   "date": "2021-10-01",
+   "close": 943.46
+  },
+  {
+   "date": "2021-11-01",
+   "close": 904.61
+  },
+  {
+   "date": "2021-12-01",
+   "close": 915.56
+  },
+  {
+   "date": "2022-01-01",
+   "close": 822.94
+  },
+  {
+   "date": "2022-02-01",
+   "close": 743.89
+  },
+  {
+   "date": "2022-03-01",
+   "close": 764.17
+  },
+  {
+   "date": "2022-04-01",
+   "close": 624.68
+  },
+  {
+   "date": "2022-05-01",
+   "close": 669.08
+  },
+  {
+   "date": "2022-06-01",
+   "close": 609.04
+  },
+  {
+   "date": "2022-07-01",
+   "close": 669.18
+  },
+  {
+   "date": "2022-08-01",
+   "close": 666.39
+  },
+  {
+   "date": "2022-09-01",
+   "close": 550.28
+  },
+  {
+   "date": "2022-10-01",
+   "close": 645.91
+  },
+  {
+   "date": "2022-11-01",
+   "close": 716.0
+  },
+  {
+   "date": "2022-12-01",
+   "close": 708.63
+  },
+  {
+   "date": "2023-01-01",
+   "close": 759.21
+  },
+  {
+   "date": "2023-02-01",
+   "close": 689.43
+  },
+  {
+   "date": "2023-03-01",
+   "close": 669.12
+  },
+  {
+   "date": "2023-04-01",
+   "close": 671.2
+  },
+  {
+   "date": "2023-05-01",
+   "close": 657.55
+  },
+  {
+   "date": "2023-06-01",
+   "close": 691.14
+  },
+  {
+   "date": "2023-07-01",
+   "close": 738.85
+  },
+  {
+   "date": "2023-08-01",
+   "close": 700.54
+  },
+  {
+   "date": "2023-09-01",
+   "close": 646.49
+  },
+  {
+   "date": "2023-10-01",
+   "close": 612.28
+  },
+  {
+   "date": "2023-11-01",
+   "close": 751.23
+  },
+  {
+   "date": "2023-12-01",
+   "close": 811.8
+  },
+  {
+   "date": "2024-01-01",
+   "close": 774.31
+  },
+  {
+   "date": "2024-02-01",
+   "close": 811.34
+  },
+  {
+   "date": "2024-03-01",
+   "close": 833.7
+  },
+  {
+   "date": "2024-04-01",
+   "close": 754.64
+  },
+  {
+   "date": "2024-05-01",
+   "close": 772.03
+  },
+  {
+   "date": "2024-06-01",
+   "close": 787.32
+  },
+  {
+   "date": "2024-07-01",
+   "close": 876.5
+  },
+  {
+   "date": "2024-08-01",
+   "close": 901.81
+  },
+  {
+   "date": "2024-09-01",
+   "close": 949.51
+  },
+  {
+   "date": "2024-10-01",
+   "close": 981.03
+  },
+  {
+   "date": "2024-11-01",
+   "close": 1022.8
+  },
+  {
+   "date": "2024-12-01",
+   "close": 1025.11
+  },
+  {
+   "date": "2025-01-01",
+   "close": 1075.5
+  },
+  {
+   "date": "2025-02-01",
+   "close": 977.78
+  },
+  {
+   "date": "2025-03-01",
+   "close": 946.48
+  },
+  {
+   "date": "2025-04-01",
+   "close": 914.26
+  },
+  {
+   "date": "2025-05-01",
+   "close": 979.89
+  },
+  {
+   "date": "2025-06-01",
+   "close": 1049.25
+  },
+  {
+   "date": "2025-07-01",
+   "close": 1106.01
+  },
+  {
+   "date": "2025-08-01",
+   "close": 1127.14
+  },
+  {
+   "date": "2025-09-01",
+   "close": 1165.87
+  },
+  {
+   "date": "2025-10-01",
+   "close": 1082.81
+  },
+  {
+   "date": "2025-11-01",
+   "close": 1047.3
+  },
+  {
+   "date": "2025-12-01",
+   "close": 1070.34
+  },
+  {
+   "date": "2026-01-01",
+   "close": 1118.94
+  },
+  {
+   "date": "2026-02-01",
+   "close": 1063.23
+  },
+  {
+   "date": "2026-03-01",
+   "close": 961.71
+  },
+  {
+   "date": "2026-04-01",
+   "close": 1065.6
+  },
+  {
+   "date": "2026-05-01",
+   "close": 1046.88
+  },
+  {
+   "date": "2026-06-01",
+   "close": 961.56
+  },
+  {
+   "date": "2026-07-01",
+   "close": 1090.39
+  },
+  {
+   "date": "2026-08-01",
+   "close": 1155.61
+  },
+  {
+   "date": "2026-09-01",
+   "close": 1058.29
+  },
+  {
+   "date": "2026-10-01",
+   "close": 1147.54
+  },
+  {
+   "date": "2026-11-01",
+   "close": 1216.83
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 19374,
+   "gross_profit": "",
+   "operating_income": 7484,
+   "net_income": 5901,
+   "eps": 38.22,
+   "fcf": 4603,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 38.63,
+   "net_margin": 30.46,
+   "fcf_margin": 23.76,
+   "pe": 23.57,
+   "ps": 7.18,
+   "ev_ebitda": 17.97,
+   "fcf_yield": 3.31,
+   "div_yield": 1.8,
+   "debt_equity": 0.24,
+   "debt_ebitda": 1.15,
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 16.21,
+   "roic": "",
+   "payout": 43.22,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 17873,
+   "gross_profit": "",
+   "operating_income": 6479,
+   "net_income": 5178,
+   "eps": 33.97,
+   "fcf": 4423,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 36.25,
+   "net_margin": 28.97,
+   "fcf_margin": 24.75,
+   "pe": 20.56,
+   "ps": 5.96,
+   "ev_ebitda": 15.84,
+   "fcf_yield": 4.16,
+   "div_yield": 2.75,
+   "debt_equity": 0.22,
+   "debt_ebitda": 1.19,
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 12.86,
+   "roic": "",
+   "payout": 57.46,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 17859,
+   "gross_profit": "",
+   "operating_income": 6339,
+   "net_income": 5502,
+   "eps": 36.51,
+   "fcf": 3821,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 35.49,
+   "net_margin": 30.81,
+   "fcf_margin": 21.4,
+   "pe": 21.95,
+   "ps": 6.76,
+   "ev_ebitda": 18.51,
+   "fcf_yield": 3.16,
+   "div_yield": 2.46,
+   "debt_equity": 0.24,
+   "debt_ebitda": 1.38,
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 14.19,
+   "roic": "",
+   "payout": 54.78,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 20407,
+   "gross_profit": "",
+   "operating_income": 7678,
+   "net_income": 6369,
+   "eps": 42.01,
+   "fcf": 4701,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 37.62,
+   "net_margin": 31.21,
+   "fcf_margin": 23.04,
+   "pe": 24.93,
+   "ps": 7.78,
+   "ev_ebitda": 19.42,
+   "fcf_yield": 2.96,
+   "div_yield": 1.99,
+   "debt_equity": 0.29,
+   "debt_ebitda": 1.68,
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 14.38,
+   "roic": "",
+   "payout": 48.56,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 24216,
+   "gross_profit": "",
+   "operating_income": 8560,
+   "net_income": 5553,
+   "eps": 35.31,
+   "fcf": 3552,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 35.35,
+   "net_margin": 22.93,
+   "fcf_margin": 14.67,
+   "pe": 29.91,
+   "ps": 6.86,
+   "ev_ebitda": 18.08,
+   "fcf_yield": 2.14,
+   "div_yield": 1.95,
+   "debt_equity": 0.24,
+   "debt_ebitda": 1.56,
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": "",
+   "roic": "",
+   "payout": 59.02,
+   "buyback_yield": ""
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-09-30",
+   "revenue": 28542,
+   "gross_profit": "",
+   "operating_income": 10482,
+   "net_income": 6912,
+   "eps": 43.98,
+   "fcf": 3520,
+   "ocf": 3940,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 13840,
+   "lt_debt": "",
+   "equity": 64540,
+   "gross_margin": "",
+   "op_margin": 36.72,
+   "net_margin": 24.22,
+   "fcf_margin": 12.33,
+   "pe": 27.67,
+   "ps": 6.92,
+   "ev_ebitda": 16.53,
+   "fcf_yield": 1.78,
+   "div_yield": 1.88,
+   "debt_equity": 0.23,
+   "debt_ebitda": 1.25,
+   "current_ratio": 2.45,
+   "quick_ratio": 1.85,
+   "roe": 12.28,
+   "roic": 12.24,
+   "payout": 52.11,
+   "buyback_yield": -3.82
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 7750,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 6510,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat d'exploitation (comptable)",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 2330,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 1960,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net part du groupe",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 1660,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 1330,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action ajusté",
+   "unit": "$",
+   "q_label": "T3 2026",
+   "q": 15.93,
+   "prev_label": "Consensus",
+   "prev": 14.13,
+   "yoy_label": "T3 2025",
+   "yoy": 11.55,
+   "good_when": "up"
+  },
+  {
+   "metric": "Encours gérés",
+   "unit": "Md$",
+   "q_label": "30 sept. 2026",
+   "q": 15490,
+   "prev_label": "30 juin 2026",
+   "prev": 15340,
+   "yoy_label": "30 sept. 2025",
+   "yoy": 13460,
+   "good_when": "up"
+  },
+  {
+   "metric": "Collecte nette du trimestre",
+   "unit": "Md$",
+   "q_label": "T3 2026",
+   "q": 205,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "dont fonds indiciels iShares",
+   "unit": "Md$",
+   "q_label": "T3 2026",
+   "q": 135,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance organique des commissions de base (annualisée)",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 11,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge d'exploitation ajustée",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 47.8,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "BlackRock",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 27.67,
+   "fwd_pe": 19.43,
+   "ps": 6.92,
+   "ev_sales": 6.96,
+   "ev_ebitda": 16.53,
+   "p_fcf": 56.07,
+   "fcf_yield": 1.78,
+   "div_yield": 1.88,
+   "source": "calcul de cette analyse au cours du 13 nov. 2026, comptes de stockanalysis.com (12 mois au 30 sept. 2026) ; PER prévisionnel de stockanalysis.com (26 oct. 2026) ajusté au cours"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 28542,
+   "rev_growth": 4.0,
+   "op_margin": 33.0,
+   "tax_rate": 23.0,
+   "da_pct": 5.4,
+   "capex_pct": 1.5,
+   "nwc_pct": 0.0,
+   "other_pct": -3.0,
+   "wacc": 9.5,
+   "terminal_g": 2.5,
+   "rationale": "Les marchés reculent et la pression sur les frais s'accentue : croissance de 4 % par an et marge de 33 % (définition stockanalysis.com) ; 3 % du chiffre d'affaires retirés pour les intérêts minoritaires et les rémunérations différées."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 28542,
+   "rev_growth": 8.0,
+   "op_margin": 37.0,
+   "tax_rate": 23.0,
+   "da_pct": 5.4,
+   "capex_pct": 1.5,
+   "nwc_pct": 0.0,
+   "other_pct": -3.0,
+   "wacc": 9.0,
+   "terminal_g": 3.0,
+   "rationale": "Croissance organique des commissions de 8 à 10 % (contre 10 % sur 12 mois) et marge stable de 37 %."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 28542,
+   "rev_growth": 11.0,
+   "op_margin": 39.0,
+   "tax_rate": 23.0,
+   "da_pct": 5.4,
+   "capex_pct": 1.5,
+   "nwc_pct": 0.0,
+   "other_pct": -3.0,
+   "wacc": 8.5,
+   "terminal_g": 3.5,
+   "rationale": "Les marchés privés (GIP, HPS) et la technologie (Aladdin) accélèrent : croissance de 11 % par an et marge de 39 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 5,
+   "peer1": "Vanguard",
+   "peer1_score": 5,
+   "peer2": "State Street",
+   "peer2_score": 4,
+   "comment": "iShares et BlackRock sont des références mondiales pour les institutions comme pour les particuliers."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 3,
+   "peer1": "Vanguard",
+   "peer1_score": 3,
+   "peer2": "State Street",
+   "peer2_score": 3,
+   "comment": "Un investisseur peut changer de fonds indiciel facilement ; Aladdin, la plateforme de gestion des risques, est en revanche très difficile à remplacer pour ses clients."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 4,
+   "peer1": "Vanguard",
+   "peer1_score": 3,
+   "peer2": "State Street",
+   "peer2_score": 3,
+   "comment": "Les fonds les plus gros sont les plus liquides et attirent encore plus d'argent ; Aladdin profite des données de tous ses utilisateurs."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 3,
+   "peer1": "Vanguard",
+   "peer1_score": 2,
+   "peer2": "State Street",
+   "peer2_score": 2,
+   "comment": "Les frais des fonds indiciels baissent depuis des années ; les marchés privés et les fonds actifs restent mieux rémunérés."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 5,
+   "peer1": "Vanguard",
+   "peer1_score": 4,
+   "peer2": "State Street",
+   "peer2_score": 4,
+   "comment": "Présence chez presque tous les distributeurs, conseillers et institutions du monde."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 4,
+   "peer1": "Vanguard",
+   "peer1_score": 2,
+   "peer2": "State Street",
+   "peer2_score": 3,
+   "comment": "Aladdin, les données de Preqin et l'expertise de GIP et HPS dans les infrastructures et le crédit privé."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 5,
+   "peer1": "Vanguard",
+   "peer1_score": 5,
+   "peer2": "State Street",
+   "peer2_score": 4,
+   "comment": "L'échelle (15 500 Md$ d'encours) permet des frais très bas tout en restant rentable."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Le premier gérant mondial, qui grossit plus vite que le marché",
+   "text": "BlackRock gère 15 500 Md$ et a collecté 869 Md$ en douze mois, soit 10 % de croissance organique des commissions de base, un chiffre rare pour un groupe de cette taille. Il ajoute aux fonds indiciels iShares la technologie Aladdin et, depuis 2024-2025, les marchés privés (GIP, HPS, Preqin). Le titre est revenu à son record (1 217 $) et vaut environ 19 fois le bénéfice ajusté attendu. Le principal risque est la dépendance aux marchés financiers : une baisse des actions et des obligations réduit les encours, donc les commissions.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un trimestre nettement au-dessus des attentes",
+   "text": "Bénéfice ajusté par action de 15,93 $ contre 14,13 $ attendus (+38 % sur un an) ; chiffre d'affaires de 7,75 Md$ (+19 %).",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (14 oct. 2026) ; Pulse 2.0, Beinsure, InvestmentNews, Private Banker International"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une collecte record",
+   "text": "205 Md$ de collecte nette au troisième trimestre, dont 135 Md$ dans les fonds iShares et 66 Md$ dans la gestion active ; 869 Md$ sur douze mois.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (14 oct. 2026) ; Pulse 2.0, Beinsure, InvestmentNews, Private Banker International ; Présentation du T3 2026 (14 oct. 2026) ; Funds Society, Private Banker International"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des relais de croissance mieux rémunérés",
+   "text": "Marchés privés, infrastructures et technologie : la valeur annuelle des contrats technologiques progresse de 12 %.",
+   "status": "Fait confirmé",
+   "source": "Présentation du T3 2026 (14 oct. 2026) ; Funds Society, Private Banker International"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation modérée sur le bénéfice ajusté",
+   "text": "Environ 19 fois le bénéfice ajusté attendu, et 16,5 fois l'EBITDA ; rendement du dividende de 1,9 %.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers) ; calcul de cette analyse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des résultats liés aux marchés",
+   "text": "Les encours ont progressé de 15 % en un an, en partie grâce à la hausse des marchés ; l'inverse se produirait en cas de baisse, alors que la presse évoque un nouveau cycle de hausse des taux de la Fed.",
+   "status": "Point de vigilance",
+   "source": "InvestmentNews (14 oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une dilution liée aux acquisitions",
+   "text": "Le nombre d'actions a augmenté de 3,8 % en un an, après les rachats de GIP, HPS et Preqin payés en partie en actions.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un écart important entre bénéfice publié et ajusté",
+   "text": "Le bénéfice net publié du trimestre (1,66 Md$) est nettement inférieur au bénéfice ajusté, qui exclut notamment l'amortissement des actifs acquis.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (14 oct. 2026) ; Pulse 2.0, Beinsure, InvestmentNews, Private Banker International"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des tensions dans le crédit privé",
+   "text": "Le fonds de prêts d'HPS a subi une pression de demandes de remboursement, qui s'est atténuée au troisième trimestre selon la presse.",
+   "status": "Point de vigilance",
+   "source": "InvestmentNews (14 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Baisse des marchés",
+   "text": "Les commissions de base sont proportionnelles aux encours : une baisse de 20 % des marchés pèserait directement sur le chiffre d'affaires.",
+   "status": "Risque significatif",
+   "source": "Résultats du T3 2026 (14 oct. 2026) ; Pulse 2.0, Beinsure, InvestmentNews, Private Banker International"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Baisse continue des frais",
+   "text": "La concurrence sur les fonds indiciels (Vanguard, State Street) pousse les frais à la baisse.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Risques du crédit privé",
+   "text": "Les fonds de crédit privé sont moins liquides ; une vague de remboursements ou de défauts nuirait à la réputation et aux commissions.",
+   "status": "Risque modéré",
+   "source": "InvestmentNews (14 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Risques politiques et réglementaires",
+   "text": "La taille de BlackRock attire l'attention des régulateurs et des responsables politiques, aux États-Unis comme en Europe.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires en forte hausse depuis 2023",
+   "text": "17,9 Md$ en 2023, 24,2 Md$ en 2025 et 28,5 Md$ sur 12 mois, grâce aux marchés, à la collecte et aux acquisitions.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge d'exploitation stable",
+   "text": "Entre 35 et 39 % depuis 2021 selon la définition de stockanalysis.com.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bénéfice par action irrégulier",
+   "text": "38,22 $ en 2021, 33,97 $ en 2022, 42,01 $ en 2024, 35,31 $ en 2025 et 43,98 $ sur 12 mois : les acquisitions et les marchés font varier le résultat publié.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bilan peu endetté",
+   "text": "Dette de 15,0 Md$ pour 13,8 Md$ de trésorerie, soit une dette nette d'environ 1,1 Md$.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le faible cash-flow libre",
+   "text": "3,5 Md$ sur 12 mois pour 6,9 Md$ de bénéfice : quelle part vient des investissements dans les fonds lancés par BlackRock, des fonds consolidés ou des acquisitions ?",
+   "status": "À creuser",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La rentabilité des marchés privés",
+   "text": "BlackRock ne publie pas séparément le chiffre d'affaires de ces activités.",
+   "status": "À creuser",
+   "source": "Beinsure (oct. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La collecte de HPS",
+   "text": "Les remboursements dans le fonds de prêts d'HPS sont-ils durablement revenus à la normale ?",
+   "status": "À creuser",
+   "source": "InvestmentNews (14 oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dilution des actionnaires",
+   "text": "Rendement des rachats négatif (−3,8 %) : les émissions d'actions pour les acquisitions dépassent les rachats.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Cash-flow libre faible",
+   "text": "Rendement de cash-flow libre inférieur à 2 % du cours, à expliquer avant de se fier au bénéfice.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Taille des ajustements",
+   "text": "Le bénéfice ajusté dépasse largement le bénéfice publié.",
+   "status": "Point de vigilance",
+   "source": "Résultats du T3 2026 (14 oct. 2026) ; Pulse 2.0, Beinsure, InvestmentNews, Private Banker International"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Raisonnable sur le bénéfice ajusté, plus chère sur le résultat publié",
+   "text": "À 1 216,83 $, BlackRock vaut environ 28 fois le bénéfice publié, 19 fois le bénéfice ajusté attendu et 16,5 fois l'EBITDA. Le PER publié est au-dessus de ses niveaux de fin d'année de 2021 à 2024 (21 à 25 fois). Le cours dépasse un peu le scénario central du modèle d'actualisation : il intègre déjà une croissance soutenue des encours.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Aucun autre gestionnaire d'actifs n'est suivi dans ce tableau : la comparaison avec les pairs n'est pas disponible.",
+   "status": "Donnée partielle",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Objectif moyen d'environ 1 351 $ au 26 octobre ; ce sont des opinions, pas des prévisions fiables.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels, mi-janvier 2027",
+   "text": "Collecte du quatrième trimestre, commissions de performance et objectifs de croissance organique.",
+   "status": "Prochaine échéance",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Évolution des marchés et des taux",
+   "text": "Une remontée des taux longs ou une baisse des actions réduirait les encours.",
+   "status": "Partiellement intégré",
+   "source": "InvestmentNews (14 oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une collecte qui ralentit nettement, une crise du crédit privé ou une forte baisse des marchés.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Une croissance organique annualisée des commissions de base de 11 %, une collecte positive dans toutes les classes d'actifs, tous les types de clients et toutes les régions.",
+   "status": "",
+   "source": "Présentation du T3 2026 (14 oct. 2026) ; Funds Society, Private Banker International"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Fonds iShares, gestion active systématique, marchés privés, gestion de trésorerie et technologie Aladdin.",
+   "status": "",
+   "source": "Présentation du T3 2026 (14 oct. 2026) ; Funds Society, Private Banker International"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Hausse des rémunérations liée aux commissions de performance ; contexte de taux plus élevés.",
+   "status": "",
+   "source": "Private Banker International (oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Très confiant ; lecture à partir de résumés, pas de la transcription intégrale.",
+   "status": "",
+   "source": "Présentation du T3 2026 (14 oct. 2026) ; Funds Society, Private Banker International"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels mi-janvier 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Transactions d'initiés",
+   "text": "Les achats et ventes récents des dirigeants n'ont pas été vérifiés pour cette fiche.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Les marchés progressent, la collecte reste supérieure à 800 Md$ par an et les marchés privés améliorent la marge.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance organique de 7 à 9 % par an, marge stable et dividende en hausse régulière.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Une baisse des marchés de 20 à 30 % réduit les encours, la collecte ralentit et le multiple baisse.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Croissance organique des commissions de base",
+   "text": "11 % annualisés au troisième trimestre : un retour sous 5 % serait un signal d'alerte.",
+   "status": "",
+   "source": "Présentation du T3 2026 (14 oct. 2026) ; Funds Society, Private Banker International"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Collecte nette",
+   "text": "205 Md$ au troisième trimestre, 869 Md$ sur douze mois.",
+   "status": "",
+   "source": "Résultats du T3 2026 (14 oct. 2026) ; Pulse 2.0, Beinsure, InvestmentNews, Private Banker International"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Crédit privé",
+   "text": "Remboursements dans les fonds d'HPS.",
+   "status": "",
+   "source": "InvestmentNews (14 oct. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Nombre d'actions",
+   "text": "+3,8 % en un an : la dilution devrait s'arrêter une fois les acquisitions intégrées.",
+   "status": "",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la croissance organique reste au-dessus de 10 % même en cas de marché plat.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "une forte baisse des marchés ou un accident dans le crédit privé réduit les encours et la collecte.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage d'échelle, plus solide dans la technologie que dans les fonds",
+   "text": "L'échelle, la marque iShares et la distribution mondiale donnent à BlackRock un avantage de coûts durable ; Aladdin crée de vrais coûts de changement. Dans les fonds indiciels, en revanche, le pouvoir de prix est faible.",
+   "status": "Opinion de l'analyse",
+   "source": "Présentation du T3 2026 (14 oct. 2026) ; Funds Society, Private Banker International"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Point de départ",
+   "text": "Chiffre d'affaires des 12 derniers mois (28,5 Md$) et marge selon stockanalysis.com ; le cash-flow libre publié étant faible et peu expliqué, le modèle part du résultat d'exploitation.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "Environ 1,1 Md$ (15,0 Md$ de dette moins 13,8 Md$ de trésorerie au 30 septembre 2026).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Lecture",
+   "text": "Le modèle donne environ 716 $, 1 092 $ et 1 547 $ par action : le cours actuel est un peu au-dessus du scénario central. Ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

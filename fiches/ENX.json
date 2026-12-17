@@ -1,0 +1,835 @@
+{
+ "company": {
+  "ticker": "ENX",
+  "name": "Euronext",
+  "initials": "EN",
+  "listing": "Euronext Paris : ENX",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "Pays-Bas (siège), cotée à Paris",
+  "tag": "Éligible PEA",
+  "sector": "Opérateur de bourses européennes (Paris, Amsterdam, Milan, Oslo, Lisbonne, Dublin, Bruxelles, Athènes), compensation et dépositaires",
+  "price_basis": "Historique incomplet : clôtures de fin d'année 2021 à 2025 ajustées des dividendes (stockanalysis.com), puis cours réels relevés en 2026 (juin, juillet, septembre à novembre) ; le dernier point est la clôture du 13 novembre 2026 (168,70 €, ABC Bourse). Les clôtures ajustées sont inférieures aux cours réels de l'époque (103,90 € contre 108,30 € fin 2024). Les indicateurs techniques sont donc approximatifs.",
+  "shares_m": 101.72,
+  "net_debt_m": 1650,
+  "verdict": "Neutre",
+  "verdict_line": "Dix trimestres de croissance à deux chiffres, une valorisation qui a rattrapé les résultats",
+  "fund_note": "Exercices calendaires, en millions d'euros. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec des multiples au cours du 13 novembre 2026. La marge brute n'est pas reprise. La dette et la trésorerie comprennent des montants liés aux activités de compensation ; Euronext calcule une dette nette de 1,1 fois l'EBITDA. Les montants annuels de dividendes et de rachats ne sont pas détaillés ici."
+ },
+ "prices": [
+  {
+   "date": "2021-12-01",
+   "close": 80.32
+  },
+  {
+   "date": "2022-12-01",
+   "close": 62.4
+  },
+  {
+   "date": "2023-12-01",
+   "close": 73.38
+  },
+  {
+   "date": "2024-12-01",
+   "close": 103.9
+  },
+  {
+   "date": "2025-12-01",
+   "close": 125.28
+  },
+  {
+   "date": "2026-06-01",
+   "close": 146.8
+  },
+  {
+   "date": "2026-07-01",
+   "close": 158.6
+  },
+  {
+   "date": "2026-09-01",
+   "close": 157.4
+  },
+  {
+   "date": "2026-10-01",
+   "close": 177.6
+  },
+  {
+   "date": "2026-11-01",
+   "close": 168.7
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 1299,
+   "gross_profit": "",
+   "operating_income": 638.33,
+   "net_income": 413.34,
+   "eps": 4.29,
+   "fcf": 510.34,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 49.14,
+   "net_margin": 31.82,
+   "fcf_margin": 39.29,
+   "pe": 23.49,
+   "ps": 7.48,
+   "ev_ebitda": 17.02,
+   "fcf_yield": 5.25,
+   "div_yield": 2.4,
+   "debt_equity": 0.83,
+   "debt_ebitda": 4.29,
+   "current_ratio": 1.01,
+   "quick_ratio": "",
+   "roe": 17.37,
+   "roic": 12.2,
+   "payout": 38.02,
+   "buyback_yield": -37.74
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 1419,
+   "gross_profit": "",
+   "operating_income": 658.84,
+   "net_income": 437.83,
+   "eps": 4.1,
+   "fcf": 584.62,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 46.43,
+   "net_margin": 30.85,
+   "fcf_margin": 41.2,
+   "pe": 16.84,
+   "ps": 5.2,
+   "ev_ebitda": 12.43,
+   "fcf_yield": 7.93,
+   "div_yield": 3.56,
+   "debt_equity": 0.77,
+   "debt_ebitda": 4.04,
+   "current_ratio": 1.01,
+   "quick_ratio": "",
+   "roe": 11.54,
+   "roic": 8.12,
+   "payout": 47.05,
+   "buyback_yield": -11.01
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 1475,
+   "gross_profit": "",
+   "operating_income": 705.69,
+   "net_income": 513.57,
+   "eps": 4.83,
+   "fcf": 798.37,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 47.84,
+   "net_margin": 34.82,
+   "fcf_margin": 54.13,
+   "pe": 16.29,
+   "ps": 5.67,
+   "ev_ebitda": 12.8,
+   "fcf_yield": 9.54,
+   "div_yield": 3.38,
+   "debt_equity": 0.76,
+   "debt_ebitda": 3.82,
+   "current_ratio": 1.01,
+   "quick_ratio": "",
+   "roe": 13.2,
+   "roic": 9.32,
+   "payout": 46.18,
+   "buyback_yield": 0.49
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 1627,
+   "gross_profit": "",
+   "operating_income": 838.26,
+   "net_income": 585.57,
+   "eps": 5.63,
+   "fcf": 690.63,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 51.52,
+   "net_margin": 35.99,
+   "fcf_margin": 42.45,
+   "pe": 19.17,
+   "ps": 6.9,
+   "ev_ebitda": 13.82,
+   "fcf_yield": 6.15,
+   "div_yield": 2.79,
+   "debt_equity": 0.71,
+   "debt_ebitda": 3.29,
+   "current_ratio": 1.0,
+   "quick_ratio": "",
+   "roe": 14.63,
+   "roic": 10.86,
+   "payout": 43.94,
+   "buyback_yield": 2.25
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 1819,
+   "gross_profit": "",
+   "operating_income": 960.82,
+   "net_income": 642.94,
+   "eps": 6.29,
+   "fcf": 787.42,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 52.82,
+   "net_margin": 35.35,
+   "fcf_margin": 43.29,
+   "pe": 19.9,
+   "ps": 7.04,
+   "ev_ebitda": 13.93,
+   "fcf_yield": 6.15,
+   "div_yield": 2.54,
+   "debt_equity": 0.72,
+   "debt_ebitda": 3.17,
+   "current_ratio": 1.0,
+   "quick_ratio": "",
+   "roe": 15.11,
+   "roic": 11.49,
+   "payout": 45.63,
+   "buyback_yield": 0.88
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 1965,
+   "gross_profit": "",
+   "operating_income": 1062,
+   "net_income": 705.56,
+   "eps": 6.88,
+   "fcf": 1152,
+   "ocf": 1170,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 1380,
+   "lt_debt": "",
+   "equity": 4800,
+   "gross_margin": "",
+   "op_margin": 54.05,
+   "net_margin": 35.91,
+   "fcf_margin": 58.63,
+   "pe": 24.52,
+   "ps": 8.73,
+   "ev_ebitda": 16.22,
+   "fcf_yield": 6.71,
+   "div_yield": 1.89,
+   "debt_equity": 0.63,
+   "debt_ebitda": 2.57,
+   "current_ratio": 1.0,
+   "quick_ratio": "",
+   "roe": 16.73,
+   "roic": 12.26,
+   "payout": 45.75,
+   "buyback_yield": -0.82
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 547.4,
+   "prev_label": "Consensus",
+   "prev": 524,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance du chiffre d'affaires",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 24.9,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 194.9,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance du résultat net",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 30.2,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net ajusté",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 223.2,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 355.8,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Revenus des marchés actions",
+   "unit": "M€",
+   "q_label": "T3 2026",
+   "q": 124.6,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Charges visées en 2026",
+   "unit": "M€",
+   "q_label": "Objectif",
+   "q": 760,
+   "prev_label": "Objectif précédent",
+   "prev": 770,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Euronext",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 24.52,
+   "fwd_pe": 18.9,
+   "ps": 8.73,
+   "ev_sales": 9.57,
+   "ev_ebitda": 16.22,
+   "p_fcf": 14.9,
+   "fcf_yield": 6.71,
+   "div_yield": 1.89,
+   "source": "calcul de cette analyse au cours du 13 nov. 2026, comptes de stockanalysis.com (12 mois au 30 juin 2026) ; PER prévisionnel de stockanalysis.com ajusté au cours"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 1965,
+   "rev_growth": 2.0,
+   "op_margin": 49.0,
+   "tax_rate": 26.0,
+   "da_pct": 5.0,
+   "capex_pct": 1.5,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 2.0,
+   "rationale": "Les volumes boursiers retombent après une année exceptionnelle : croissance de 2 % par an et marge de 49 %."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 1965,
+   "rev_growth": 6.0,
+   "op_margin": 53.0,
+   "tax_rate": 26.0,
+   "da_pct": 5.0,
+   "capex_pct": 1.5,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 2.5,
+   "rationale": "Croissance de 6 % par an grâce aux acquisitions et aux revenus récurrents (données, compensation, dépositaires) ; marge d'exploitation de 53 %, proche des 12 derniers mois."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 1965,
+   "rev_growth": 9.0,
+   "op_margin": 57.0,
+   "tax_rate": 26.0,
+   "da_pct": 5.0,
+   "capex_pct": 1.5,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 8.0,
+   "terminal_g": 3.0,
+   "rationale": "L'union des marchés de capitaux européens et les nouvelles activités accélèrent la croissance : 9 % par an et marge de 57 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 4,
+   "peer1": "Deutsche Börse",
+   "peer1_score": 4,
+   "peer2": "LSEG",
+   "peer2_score": 4,
+   "comment": "Principale bourse de la zone euro par la capitalisation des sociétés cotées."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 4,
+   "peer1": "Deutsche Börse",
+   "peer1_score": 4,
+   "peer2": "LSEG",
+   "peer2_score": 4,
+   "comment": "Une société cotée change rarement de place de cotation ; les dépositaires sont des infrastructures lourdes."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 5,
+   "peer1": "Deutsche Börse",
+   "peer1_score": 5,
+   "peer2": "LSEG",
+   "peer2_score": 5,
+   "comment": "La liquidité attire les investisseurs, qui attirent les émetteurs."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 3,
+   "peer1": "Deutsche Börse",
+   "peer1_score": 4,
+   "peer2": "LSEG",
+   "peer2_score": 3,
+   "comment": "Concurrence des plateformes alternatives sur la négociation ; tarifs surveillés par les régulateurs."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 4,
+   "peer1": "Deutsche Börse",
+   "peer1_score": 4,
+   "peer2": "LSEG",
+   "peer2_score": 4,
+   "comment": "Présence dans huit pays européens."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 3,
+   "peer1": "Deutsche Börse",
+   "peer1_score": 3,
+   "peer2": "LSEG",
+   "peer2_score": 4,
+   "comment": "Indices, données de marché et plateforme de négociation Optiq."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 4,
+   "peer1": "Deutsche Börse",
+   "peer1_score": 4,
+   "peer2": "LSEG",
+   "peer2_score": 3,
+   "comment": "Une plateforme commune pour toutes les bourses du groupe réduit les coûts."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Une infrastructure européenne en forte croissance, déjà bien valorisée",
+   "text": "Euronext a publié son dixième trimestre consécutif de croissance à deux chiffres : chiffre d'affaires de 547 M€ au troisième trimestre 2026 (+25 %), au-dessus des attentes, et résultat net en hausse de 30 %. La croissance vient à la fois des volumes de marché et des acquisitions (bourse d'Athènes, Admincontrol, GRSS). Le titre a gagné environ 44 % en un an. À environ 25 fois le bénéfice des 12 derniers mois et 19 fois le bénéfice attendu, il est au-dessus de ses multiples de 2021 à 2025 et légèrement au-dessus du scénario central du modèle.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une croissance au-dessus des attentes",
+   "text": "547,4 M€ de chiffre d'affaires au troisième trimestre (+24,9 %, contre 524 M€ attendus), EBITDA de 355,8 M€ (+29,3 %).",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des coûts maîtrisés",
+   "text": "Objectif de charges 2026 abaissé à 760 M€ (contre 770 M€).",
+   "status": "Annonce de la direction",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des rachats d'actions",
+   "text": "Programme de 350 M€ (environ 2 % du capital) lancé le 9 novembre 2026 pour 12 mois.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un cash-flow libre élevé",
+   "text": "1,15 Md€ sur 12 mois, soit environ 6,7 % de la capitalisation.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une partie de la croissance est cyclique",
+   "text": "Les revenus des marchés actions (+16 %) dépendent des volumes, qui peuvent retomber.",
+   "status": "Point de vigilance",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une valorisation au-dessus de son histoire",
+   "text": "Environ 25 fois le bénéfice des 12 derniers mois, contre 16 à 23 fois en fin d'année de 2021 à 2025.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un changement de direction",
+   "text": "Le directeur général Stéphane Boujnah va quitter ses fonctions ; David Knibbe est proposé pour lui succéder à l'assemblée du 20 mai 2027.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Baisse des volumes de marché",
+   "text": "Une période calme sur les marchés réduirait les revenus de négociation et de compensation.",
+   "status": "Risque significatif",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Intégration des acquisitions",
+   "text": "Athènes, Admincontrol et GRSS doivent être intégrés en même temps.",
+   "status": "Risque modéré",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Concurrence et régulation",
+   "text": "Plateformes alternatives, réforme européenne des marchés de capitaux.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires en hausse de 51 % depuis 2021",
+   "text": "1,30 Md€ en 2021, 1,82 Md€ en 2025 et 1,97 Md€ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge d'exploitation en hausse",
+   "text": "49 % en 2021, 53 % en 2025 et 54 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une dilution en 2021",
+   "text": "Augmentation de capital pour financer le rachat de la Bourse de Milan (rendement des rachats de −38 % en 2021).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La stratégie du futur directeur général",
+   "text": "Continuité ou nouvelles acquisitions ?",
+   "status": "À creuser",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La part des revenus récurrents",
+   "text": "Données, dépositaires, logiciels : quelle part du chiffre d'affaires ne dépend pas des volumes ?",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écart entre résultat publié et ajusté",
+   "text": "194,9 M€ publiés contre 223,2 M€ ajustés au troisième trimestre.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Lecture de la dette",
+   "text": "Dette brute de 2,57 fois l'EBITDA selon stockanalysis, contre 1,1 fois en dette nette selon Euronext.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026) ; Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Une bonne société, un prix qui a rattrapé les résultats",
+   "text": "À environ 169 €, Euronext vaut environ 25 fois le bénéfice des 12 derniers mois, 19 fois le bénéfice attendu et 6,7 % de rendement de cash-flow libre. Le modèle donne environ 95 €, 150 € et 220 € par action : le cours est un peu au-dessus du scénario central.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Deutsche Börse et LSEG ne sont pas suivis dans ce tableau : la comparaison chiffrée avec les pairs n'est pas disponible.",
+   "status": "Donnée partielle",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Objectifs récents très dispersés : 150 € (KBC), 169 € (Goldman Sachs), 177 € (JPMorgan), 192 € (Deutsche Bank), 200 € (Citi). Ce sont des opinions, pas des prévisions fiables.",
+   "status": "Donnée à relativiser",
+   "source": "investing.com ; tradingsat"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels 2026, en février 2027",
+   "text": "Objectifs du plan stratégique et dividende.",
+   "status": "Prochaine échéance",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Assemblée générale du 20 mai 2027",
+   "text": "Arrivée prévue du nouveau directeur général.",
+   "status": "Prochaine échéance",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Un recul durable des volumes ou une acquisition coûteuse et dilutive.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Un trimestre record et une dixième hausse trimestrielle à deux chiffres.",
+   "status": "",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Charges 2026 abaissées à 760 M€ ; programme de rachat de 350 M€.",
+   "status": "",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Compensation, dépositaires, données, acquisitions (Athènes, Admincontrol, GRSS).",
+   "status": "",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Le titre a reculé après la publication malgré des résultats record.",
+   "status": "",
+   "source": "abcbourse (6 nov. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant ; lecture à partir de résumés.",
+   "status": "",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels en février 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Transactions d'initiés",
+   "text": "Les achats et ventes récents des dirigeants n'ont pas été vérifiés pour cette fiche.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Volumes élevés durables et intégration réussie des acquisitions.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 5 à 7 % par an, marge stable autour de 53 %.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Retour à des volumes faibles et baisse des multiples.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Chiffre d'affaires trimestriel",
+   "text": "547,4 M€ au troisième trimestre (+24,9 %).",
+   "status": "",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Charges",
+   "text": "760 M€ visés en 2026.",
+   "status": "",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Rachats d'actions",
+   "text": "350 M€ sur 12 mois à partir du 9 novembre 2026.",
+   "status": "",
+   "source": "Résultats du T3 2026 (5 nov. 2026), communiqué d'Euronext ; tradingsat, abcbourse, investing.com"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la croissance reste supérieure à 10 % en 2027 sans hausse des charges.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "les volumes reculent nettement ou si le nouveau directeur engage une acquisition dilutive.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Une infrastructure de marché difficile à contourner",
+   "text": "Les effets de réseau de la liquidité et la propriété de dépositaires nationaux protègent Euronext. La négociation reste exposée à la concurrence et une partie des revenus suit les cycles de marché.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Point de départ",
+   "text": "Chiffre d'affaires des 12 derniers mois au 30 juin 2026 (1,97 Md€).",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "Environ 1,65 Md€ (3,03 Md€ de dette moins 1,38 Md€ de trésorerie) ; une partie de la trésorerie est liée à la compensation.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques, états financiers et ratios, comptes au 30 juin 2026)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Lecture",
+   "text": "Le modèle donne environ 95 €, 150 € et 220 € par action. Ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

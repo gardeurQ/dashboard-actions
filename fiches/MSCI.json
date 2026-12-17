@@ -1,0 +1,1289 @@
+{
+ "company": {
+  "ticker": "MSCI",
+  "name": "MSCI",
+  "initials": "MS",
+  "listing": "NYSE : MSCI",
+  "currency": "USD",
+  "symbol": "$",
+  "as_of": "Novembre 2026",
+  "country": "États-Unis",
+  "tag": "Action américaine (hors PEA)",
+  "sector": "Indices boursiers et outils d'analyse pour investisseurs",
+  "price_basis": "Cours en dollars : clôtures mensuelles de digrin.com (« real price », non ajustées des dividendes) depuis janvier 2018 ; le dernier point est le cours du 13 novembre 2026 (657,34 $).",
+  "shares_m": 71.5,
+  "net_debt_m": 6630,
+  "verdict": "Neutre",
+  "verdict_line": "Une rente indicielle très rentable, mais une croissance portée par les marchés et un cours déjà élevé",
+  "fund_note": "Exercices calendaires. La ligne « 12 mois » couvre octobre 2025 à septembre 2026, avec des multiples au cours du 13 novembre 2026. Les fonds propres sont négatifs (−3,0 Md$) parce que MSCI rachète ses actions en partie avec de la dette : la rentabilité des fonds propres et le ratio dette sur fonds propres ne sont pas significatifs et ne sont pas affichés. Les montants annuels de dividendes et de rachats ne sont pas détaillés ici."
+ },
+ "prices": [
+  {
+   "date": "2018-01-01",
+   "close": 139.23
+  },
+  {
+   "date": "2018-02-01",
+   "close": 141.52
+  },
+  {
+   "date": "2018-03-01",
+   "close": 149.47
+  },
+  {
+   "date": "2018-04-01",
+   "close": 149.83
+  },
+  {
+   "date": "2018-05-01",
+   "close": 162.57
+  },
+  {
+   "date": "2018-06-01",
+   "close": 165.43
+  },
+  {
+   "date": "2018-07-01",
+   "close": 166.19
+  },
+  {
+   "date": "2018-08-01",
+   "close": 180.26
+  },
+  {
+   "date": "2018-09-01",
+   "close": 177.41
+  },
+  {
+   "date": "2018-10-01",
+   "close": 150.38
+  },
+  {
+   "date": "2018-11-01",
+   "close": 157.09
+  },
+  {
+   "date": "2018-12-01",
+   "close": 147.43
+  },
+  {
+   "date": "2019-01-01",
+   "close": 170.27
+  },
+  {
+   "date": "2019-02-01",
+   "close": 184.72
+  },
+  {
+   "date": "2019-03-01",
+   "close": 198.84
+  },
+  {
+   "date": "2019-04-01",
+   "close": 225.38
+  },
+  {
+   "date": "2019-05-01",
+   "close": 220.01
+  },
+  {
+   "date": "2019-06-01",
+   "close": 238.79
+  },
+  {
+   "date": "2019-07-01",
+   "close": 227.24
+  },
+  {
+   "date": "2019-08-01",
+   "close": 234.63
+  },
+  {
+   "date": "2019-09-01",
+   "close": 217.75
+  },
+  {
+   "date": "2019-10-01",
+   "close": 234.56
+  },
+  {
+   "date": "2019-11-01",
+   "close": 259.19
+  },
+  {
+   "date": "2019-12-01",
+   "close": 258.18
+  },
+  {
+   "date": "2020-01-01",
+   "close": 285.8
+  },
+  {
+   "date": "2020-02-01",
+   "close": 295.44
+  },
+  {
+   "date": "2020-03-01",
+   "close": 288.96
+  },
+  {
+   "date": "2020-04-01",
+   "close": 327.0
+  },
+  {
+   "date": "2020-05-01",
+   "close": 328.85
+  },
+  {
+   "date": "2020-06-01",
+   "close": 333.82
+  },
+  {
+   "date": "2020-07-01",
+   "close": 375.98
+  },
+  {
+   "date": "2020-08-01",
+   "close": 373.27
+  },
+  {
+   "date": "2020-09-01",
+   "close": 356.78
+  },
+  {
+   "date": "2020-10-01",
+   "close": 349.84
+  },
+  {
+   "date": "2020-11-01",
+   "close": 409.42
+  },
+  {
+   "date": "2020-12-01",
+   "close": 446.53
+  },
+  {
+   "date": "2021-01-01",
+   "close": 395.3
+  },
+  {
+   "date": "2021-02-01",
+   "close": 414.52
+  },
+  {
+   "date": "2021-03-01",
+   "close": 419.28
+  },
+  {
+   "date": "2021-04-01",
+   "close": 485.77
+  },
+  {
+   "date": "2021-05-01",
+   "close": 468.13
+  },
+  {
+   "date": "2021-06-01",
+   "close": 533.08
+  },
+  {
+   "date": "2021-07-01",
+   "close": 595.96
+  },
+  {
+   "date": "2021-08-01",
+   "close": 634.58
+  },
+  {
+   "date": "2021-09-01",
+   "close": 608.34
+  },
+  {
+   "date": "2021-10-01",
+   "close": 664.88
+  },
+  {
+   "date": "2021-11-01",
+   "close": 629.45
+  },
+  {
+   "date": "2021-12-01",
+   "close": 612.69
+  },
+  {
+   "date": "2022-01-01",
+   "close": 536.12
+  },
+  {
+   "date": "2022-02-01",
+   "close": 501.69
+  },
+  {
+   "date": "2022-03-01",
+   "close": 502.88
+  },
+  {
+   "date": "2022-04-01",
+   "close": 421.25
+  },
+  {
+   "date": "2022-05-01",
+   "close": 442.35
+  },
+  {
+   "date": "2022-06-01",
+   "close": 412.15
+  },
+  {
+   "date": "2022-07-01",
+   "close": 481.34
+  },
+  {
+   "date": "2022-08-01",
+   "close": 449.24
+  },
+  {
+   "date": "2022-09-01",
+   "close": 421.79
+  },
+  {
+   "date": "2022-10-01",
+   "close": 468.86
+  },
+  {
+   "date": "2022-11-01",
+   "close": 507.83
+  },
+  {
+   "date": "2022-12-01",
+   "close": 465.17
+  },
+  {
+   "date": "2023-01-01",
+   "close": 531.56
+  },
+  {
+   "date": "2023-02-01",
+   "close": 522.15
+  },
+  {
+   "date": "2023-03-01",
+   "close": 559.69
+  },
+  {
+   "date": "2023-04-01",
+   "close": 482.45
+  },
+  {
+   "date": "2023-05-01",
+   "close": 470.53
+  },
+  {
+   "date": "2023-06-01",
+   "close": 469.29
+  },
+  {
+   "date": "2023-07-01",
+   "close": 548.08
+  },
+  {
+   "date": "2023-08-01",
+   "close": 543.62
+  },
+  {
+   "date": "2023-09-01",
+   "close": 513.08
+  },
+  {
+   "date": "2023-10-01",
+   "close": 471.55
+  },
+  {
+   "date": "2023-11-01",
+   "close": 520.85
+  },
+  {
+   "date": "2023-12-01",
+   "close": 565.65
+  },
+  {
+   "date": "2024-01-01",
+   "close": 598.62
+  },
+  {
+   "date": "2024-02-01",
+   "close": 560.97
+  },
+  {
+   "date": "2024-03-01",
+   "close": 560.45
+  },
+  {
+   "date": "2024-04-01",
+   "close": 465.79
+  },
+  {
+   "date": "2024-05-01",
+   "close": 495.18
+  },
+  {
+   "date": "2024-06-01",
+   "close": 481.75
+  },
+  {
+   "date": "2024-07-01",
+   "close": 540.76
+  },
+  {
+   "date": "2024-08-01",
+   "close": 580.59
+  },
+  {
+   "date": "2024-09-01",
+   "close": 582.93
+  },
+  {
+   "date": "2024-10-01",
+   "close": 571.2
+  },
+  {
+   "date": "2024-11-01",
+   "close": 609.63
+  },
+  {
+   "date": "2024-12-01",
+   "close": 600.01
+  },
+  {
+   "date": "2025-01-01",
+   "close": 596.77
+  },
+  {
+   "date": "2025-02-01",
+   "close": 590.51
+  },
+  {
+   "date": "2025-03-01",
+   "close": 565.5
+  },
+  {
+   "date": "2025-04-01",
+   "close": 545.11
+  },
+  {
+   "date": "2025-05-01",
+   "close": 564.02
+  },
+  {
+   "date": "2025-06-01",
+   "close": 576.74
+  },
+  {
+   "date": "2025-07-01",
+   "close": 561.36
+  },
+  {
+   "date": "2025-08-01",
+   "close": 567.72
+  },
+  {
+   "date": "2025-09-01",
+   "close": 567.41
+  },
+  {
+   "date": "2025-10-01",
+   "close": 588.55
+  },
+  {
+   "date": "2025-11-01",
+   "close": 563.72
+  },
+  {
+   "date": "2025-12-01",
+   "close": 573.73
+  },
+  {
+   "date": "2026-01-01",
+   "close": 609.22
+  },
+  {
+   "date": "2026-02-01",
+   "close": 571.83
+  },
+  {
+   "date": "2026-03-01",
+   "close": 539.01
+  },
+  {
+   "date": "2026-04-01",
+   "close": 591.41
+  },
+  {
+   "date": "2026-05-01",
+   "close": 631.38
+  },
+  {
+   "date": "2026-06-01",
+   "close": 560.04
+  },
+  {
+   "date": "2026-07-01",
+   "close": 572.24
+  },
+  {
+   "date": "2026-08-01",
+   "close": 570.64
+  },
+  {
+   "date": "2026-09-01",
+   "close": 538.66
+  },
+  {
+   "date": "2026-10-01",
+   "close": 623.38
+  },
+  {
+   "date": "2026-11-01",
+   "close": 657.34
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 2044,
+   "gross_profit": 1685,
+   "operating_income": 1102,
+   "net_income": 726,
+   "eps": 8.7,
+   "fcf": 923,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 82.44,
+   "op_margin": 53.91,
+   "net_margin": 35.52,
+   "fcf_margin": 45.16,
+   "pe": 69.58,
+   "ps": 24.72,
+   "ev_ebitda": 45.67,
+   "fcf_yield": 1.81,
+   "div_yield": 0.59,
+   "debt_equity": "",
+   "debt_ebitda": 3.58,
+   "current_ratio": 1.71,
+   "quick_ratio": 1.67,
+   "roe": "",
+   "roic": 25.08,
+   "payout": 41.66,
+   "buyback_yield": 1.23
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 2249,
+   "gross_profit": 1844,
+   "operating_income": 1208,
+   "net_income": 871,
+   "eps": 10.72,
+   "fcf": 1082,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 81.99,
+   "op_margin": 53.71,
+   "net_margin": 38.73,
+   "fcf_margin": 48.11,
+   "pe": 42.72,
+   "ps": 16.54,
+   "ev_ebitda": 31.52,
+   "fcf_yield": 2.91,
+   "div_yield": 0.98,
+   "debt_equity": "",
+   "debt_ebitda": 3.49,
+   "current_ratio": 1.4,
+   "quick_ratio": 1.33,
+   "roe": "",
+   "roic": 25.23,
+   "payout": 42.84,
+   "buyback_yield": 2.71
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 2529,
+   "gross_profit": 2082,
+   "operating_income": 1385,
+   "net_income": 1149,
+   "eps": 14.39,
+   "fcf": 1213,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 82.33,
+   "op_margin": 54.76,
+   "net_margin": 45.43,
+   "fcf_margin": 47.96,
+   "pe": 38.95,
+   "ps": 17.69,
+   "ev_ebitda": 32.82,
+   "fcf_yield": 2.71,
+   "div_yield": 0.98,
+   "debt_equity": "",
+   "debt_ebitda": 3.07,
+   "current_ratio": 0.94,
+   "quick_ratio": 0.86,
+   "roe": "",
+   "roic": 29.96,
+   "payout": 38.39,
+   "buyback_yield": 1.69
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 2856,
+   "gross_profit": 2342,
+   "operating_income": 1529,
+   "net_income": 1109,
+   "eps": 14.05,
+   "fcf": 1468,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 82.0,
+   "op_margin": 53.54,
+   "net_margin": 38.83,
+   "fcf_margin": 51.4,
+   "pe": 42.4,
+   "ps": 16.46,
+   "ev_ebitda": 31.06,
+   "fcf_yield": 3.12,
+   "div_yield": 1.06,
+   "debt_equity": "",
+   "debt_ebitda": 2.76,
+   "current_ratio": 0.85,
+   "quick_ratio": 0.77,
+   "roe": "",
+   "roic": 31.78,
+   "payout": 45.9,
+   "buyback_yield": 1.11
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 3134,
+   "gross_profit": 2584,
+   "operating_income": 1714,
+   "net_income": 1202,
+   "eps": 15.69,
+   "fcf": 1549,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 82.45,
+   "op_margin": 54.69,
+   "net_margin": 38.35,
+   "fcf_margin": 49.43,
+   "pe": 35.86,
+   "ps": 13.75,
+   "ev_ebitda": 26.51,
+   "fcf_yield": 3.59,
+   "div_yield": 1.23,
+   "debt_equity": "",
+   "debt_ebitda": 3.42,
+   "current_ratio": 0.9,
+   "quick_ratio": 0.82,
+   "roe": "",
+   "roic": 35.59,
+   "payout": 46.29,
+   "buyback_yield": 2.94
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-09-30",
+   "revenue": 3430,
+   "gross_profit": 2850,
+   "operating_income": 1910,
+   "net_income": 1380,
+   "eps": 18.88,
+   "fcf": 1580,
+   "ocf": 1610,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 257,
+   "lt_debt": "",
+   "equity": -3020,
+   "gross_margin": 83.09,
+   "op_margin": 55.69,
+   "net_margin": 40.23,
+   "fcf_margin": 46.06,
+   "pe": 34.82,
+   "ps": 13.7,
+   "ev_ebitda": 26.55,
+   "fcf_yield": 3.36,
+   "div_yield": 1.25,
+   "debt_equity": "",
+   "debt_ebitda": 3.35,
+   "current_ratio": 0.82,
+   "quick_ratio": 0.71,
+   "roe": "",
+   "roic": 40.64,
+   "payout": 43.42,
+   "buyback_yield": 5.55
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 892.0,
+   "prev_label": "Consensus",
+   "prev": 888,
+   "yoy_label": "T3 2025",
+   "yoy": 793.4,
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance des commissions liées aux encours",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 24.9,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance des abonnements récurrents",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 7.7,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge d'exploitation",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 56.3,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 351,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 325,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action ajusté",
+   "unit": "$",
+   "q_label": "T3 2026",
+   "q": 5.11,
+   "prev_label": "Consensus",
+   "prev": 5.03,
+   "yoy_label": "T3 2025",
+   "yoy": 4.47,
+   "good_when": "up"
+  },
+  {
+   "metric": "Revenus annualisés (« run rate »)",
+   "unit": "M$",
+   "q_label": "30 sept. 2026",
+   "q": 3571.9,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Taux de rétention des abonnements",
+   "unit": "%",
+   "q_label": "T3 2026",
+   "q": 95,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Cash-flow libre du trimestre",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 385.4,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 423,
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "MSCI",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 34.82,
+   "fwd_pe": 30.33,
+   "ps": 13.7,
+   "ev_sales": 15.64,
+   "ev_ebitda": 26.55,
+   "p_fcf": 29.75,
+   "fcf_yield": 3.36,
+   "div_yield": 1.25,
+   "source": "calcul de cette analyse au cours du 13 nov. 2026, comptes de stockanalysis.com (12 mois au 30 sept. 2026)"
+  },
+  {
+   "company": "S&P Global",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 28.13,
+   "fwd_pe": 24.33,
+   "ps": 8.42,
+   "ev_sales": 9.1,
+   "ev_ebitda": 17.65,
+   "p_fcf": 24.14,
+   "fcf_yield": 4.14,
+   "div_yield": 0.82,
+   "source": "calcul de cette analyse (voir la fiche S&P Global)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 3430,
+   "rev_growth": 6.0,
+   "op_margin": 53.0,
+   "tax_rate": 18.0,
+   "da_pct": 6.4,
+   "capex_pct": 1.2,
+   "nwc_pct": -5.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 2.5,
+   "rationale": "Les marchés baissent et les grands gérants négocient leurs licences : croissance de 6 % par an et marge de 53 %. Les abonnements payés d'avance réduisent le besoin en fonds de roulement."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 3430,
+   "rev_growth": 9.5,
+   "op_margin": 56.0,
+   "tax_rate": 18.0,
+   "da_pct": 6.4,
+   "capex_pct": 1.2,
+   "nwc_pct": -5.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 3.0,
+   "rationale": "Croissance proche de la moyenne récente (10 à 12 %, dont une partie liée aux marchés) ramenée à 9,5 % par prudence ; marge de 56 % comme au dernier trimestre."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 3430,
+   "rev_growth": 12.0,
+   "op_margin": 58.0,
+   "tax_rate": 18.0,
+   "da_pct": 6.4,
+   "capex_pct": 1.2,
+   "nwc_pct": -5.0,
+   "other_pct": 0.0,
+   "wacc": 8.0,
+   "terminal_g": 3.5,
+   "rationale": "Les fonds indiciels et les marchés privés continuent d'attirer des capitaux : croissance de 12 % par an et marge de 58 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 4,
+   "peer1": "S&P Global",
+   "peer1_score": 5,
+   "peer2": "LSEG (FTSE Russell)",
+   "peer2_score": 4,
+   "comment": "Les indices MSCI World et Emerging Markets sont les références mondiales des gérants internationaux."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 5,
+   "peer1": "S&P Global",
+   "peer1_score": 4,
+   "peer2": "LSEG (FTSE Russell)",
+   "peer2_score": 4,
+   "comment": "Changer l'indice d'un fonds suppose l'accord des porteurs et des frais de transaction ; les outils Barra et RiskMetrics sont intégrés aux processus des clients."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 4,
+   "peer1": "S&P Global",
+   "peer1_score": 4,
+   "peer2": "LSEG (FTSE Russell)",
+   "peer2_score": 4,
+   "comment": "Plus un indice est utilisé comme référence, plus les gérants doivent s'y comparer : environ 23 000 Md$ d'actifs sont mesurés par rapport aux indices MSCI."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 4,
+   "peer1": "S&P Global",
+   "peer1_score": 5,
+   "peer2": "LSEG (FTSE Russell)",
+   "peer2_score": 3,
+   "comment": "Les licences proportionnelles aux encours montent avec les marchés ; les plus grands gérants négocient toutefois leurs taux à la baisse."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 4,
+   "peer1": "S&P Global",
+   "peer1_score": 4,
+   "peer2": "LSEG (FTSE Russell)",
+   "peer2_score": 4,
+   "comment": "Présent chez presque tous les gérants et propriétaires d'actifs ; meilleur trimestre de son histoire en Asie-Pacifique."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 5,
+   "peer1": "S&P Global",
+   "peer1_score": 5,
+   "peer2": "LSEG (FTSE Russell)",
+   "peer2_score": 4,
+   "comment": "Méthodologies d'indices, modèles de risque Barra, données sur les marchés privés (Burgiss)."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 4,
+   "peer1": "S&P Global",
+   "peer1_score": 4,
+   "peer2": "LSEG (FTSE Russell)",
+   "peer2_score": 4,
+   "comment": "Un indice supplémentaire ou un client de plus coûte très peu : 82 % de marge brute."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Une rente indicielle de premier ordre, au prix fort",
+   "text": "MSCI fournit les indices de référence d'une grande partie de la gestion mondiale et des outils d'analyse de risque, avec 56 % de marge d'exploitation et un taux de rétention de 95 %. La croissance de 12 % du dernier trimestre est cependant portée surtout par les commissions liées aux encours, donc par la hausse des marchés : les abonnements ne progressent que de 8 %. Le titre a pris environ 22 % depuis fin mars et cote près de 30 fois le bénéfice attendu. C'est une entreprise remarquable ; le prix laisse peu de place à un retournement des marchés.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des commissions records liées aux encours",
+   "text": "+24,9 % au troisième trimestre, avec 76 Md$ d'entrées dans les fonds indiciels d'actions liés aux indices MSCI.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (20 oct. 2026), communiqué 8-K ; FMP, allinvestview.com, stockhub.kr ; Conférence du T3 2026 (20 oct. 2026) ; MarketBeat, stockhub.kr"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des clients fidèles",
+   "text": "Taux de rétention de 95 % et revenus annualisés de 3,57 Md$ (+12,1 %) ; ventes nouvelles records dans les indices, l'analyse et les marchés privés.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (20 oct. 2026), communiqué 8-K ; FMP, allinvestview.com, stockhub.kr"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une rentabilité très élevée",
+   "text": "Marge d'exploitation de 56 % au troisième trimestre, rentabilité des capitaux investis de 41 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (20 oct. 2026), communiqué 8-K ; FMP, allinvestview.com, stockhub.kr ; stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des rachats massifs",
+   "text": "Le nombre d'actions a baissé de 5,5 % en un an ; le dividende atteint 8,20 $ par an.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une croissance qui dépend des marchés",
+   "text": "Les abonnements récurrents ne progressent que de 7,7 % ; l'essentiel de l'accélération vient des encours des fonds, qui reculeraient avec les marchés.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (20 oct. 2026), communiqué 8-K ; FMP, allinvestview.com, stockhub.kr"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des marges sous pression dans l'analyse",
+   "text": "La marge d'EBITDA ajusté de l'activité d'analyse est tombée à 44,9 %, contre 49,4 % un an plus tôt ; le climat et la durabilité pèsent sur la rétention.",
+   "status": "Fait confirmé",
+   "source": "stockhub.kr (oct. 2026) ; allinvestview.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des rachats financés par la dette",
+   "text": "Dette de 6,9 Md$, soit 3,35 fois l'EBITDA, et fonds propres négatifs ; la hausse des intérêts limite la hausse du bénéfice net à 7,9 % au troisième trimestre.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios) ; stockhub.kr"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un cash-flow libre en baisse au trimestre",
+   "text": "385 M$ au troisième trimestre, en recul de 8,9 % sur un an.",
+   "status": "Fait confirmé",
+   "source": "FMP (oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Baisse des marchés actions",
+   "text": "Les commissions liées aux encours sont proportionnelles à la valeur des fonds indiciels : une baisse de 20 % des marchés les ferait reculer d'autant.",
+   "status": "Risque significatif",
+   "source": "Résultats du T3 2026 (20 oct. 2026), communiqué 8-K ; FMP, allinvestview.com, stockhub.kr"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Négociation des grands gérants",
+   "text": "Les plus grands émetteurs de fonds indiciels peuvent négocier leurs taux ou créer leurs propres indices.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Levier financier",
+   "text": "Une dette à 3,35 fois l'EBITDA réduit la marge de manœuvre si les revenus baissent ou si les taux montent.",
+   "status": "Risque modéré",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Recul des produits liés au climat et à la durabilité",
+   "text": "Cette activité perd des clients, surtout aux États-Unis.",
+   "status": "Risque modéré",
+   "source": "allinvestview.com (oct. 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires en hausse régulière",
+   "text": "2,04 Md$ en 2021, 3,13 Md$ en 2025 et 3,43 Md$ sur 12 mois, soit environ 11 % par an.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des marges stables à un niveau très élevé",
+   "text": "Marge d'exploitation entre 53,5 et 55,7 % depuis 2021, marge brute d'environ 83 %.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre supérieur au bénéfice",
+   "text": "1,58 Md$ sur 12 mois pour 1,38 Md$ de bénéfice : les abonnements sont payés d'avance et les investissements sont faibles.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un nombre d'actions en forte baisse",
+   "text": "83 millions d'actions diluées en 2021, 71,5 millions aujourd'hui (−14 %).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La sensibilité exacte aux marchés",
+   "text": "Quelle part du chiffre d'affaires dépend des encours (commissions liées aux encours et une partie des indices) ?",
+   "status": "À creuser",
+   "source": "Résultats du T3 2026 (20 oct. 2026), communiqué 8-K ; FMP, allinvestview.com, stockhub.kr"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les acquisitions récentes",
+   "text": "Compass Financial Technologies, First Street (122,6 M$, avec une part conditionnelle) : quel apport et quels coûts d'intégration ?",
+   "status": "À creuser",
+   "source": "stockhub.kr (oct. 2026) ; marketscreener.com"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La politique d'endettement",
+   "text": "Jusqu'où la direction est-elle prête à financer les rachats par la dette ?",
+   "status": "À creuser",
+   "source": "stockhub.kr (oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Fonds propres négatifs",
+   "text": "−3,0 Md$ : sans danger tant que le cash-flow reste élevé, mais les ratios de rentabilité des fonds propres deviennent inutilisables.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Rachats financés par une ligne de crédit",
+   "text": "Une partie des rachats a été financée par la ligne de crédit, ce qui fait monter les frais financiers.",
+   "status": "Fait confirmé",
+   "source": "stockhub.kr (oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écart entre bénéfice net et bénéfice par action",
+   "text": "Bénéfice net +7,9 % au troisième trimestre, bénéfice ajusté par action +14 % : la différence vient des rachats et des ajustements.",
+   "status": "Fait confirmé",
+   "source": "stockhub.kr (oct. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Chère, mais moins qu'entre 2021 et 2024",
+   "text": "À 657,34 $, MSCI vaut environ 35 fois le bénéfice publié, 30 fois le bénéfice attendu et 26,6 fois l'EBITDA. C'est sous les niveaux de fin d'année de 2021 à 2024 (31 à 46 fois l'EBITDA), mais au-dessus de S&P Global. Le cours se situe entre les scénarios central et optimiste du modèle d'actualisation.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "S&P Global cote environ 24 fois le bénéfice attendu et 17,7 fois l'EBITDA : MSCI est plus cher, avec une croissance un peu plus rapide et une dépendance plus forte aux marchés.",
+   "status": "Fait confirmé",
+   "source": "Calcul de cette analyse"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Objectif moyen d'environ 684 $ au 26 octobre ; ce sont des opinions, pas des prévisions fiables.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels, vers le 26 janvier 2027",
+   "text": "Ils donneront les objectifs de dépenses et de cash-flow pour 2027.",
+   "status": "Prochaine échéance",
+   "source": "roic.ai"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Évolution des marchés et des flux vers les fonds indiciels",
+   "text": "Elle détermine directement les commissions liées aux encours.",
+   "status": "Partiellement intégré",
+   "source": "Résultats du T3 2026 (20 oct. 2026), communiqué 8-K ; FMP, allinvestview.com, stockhub.kr"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une baisse durable des marchés, une hausse des résiliations ou une renégociation de grandes licences.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Des ventes nouvelles historiques dans les indices, l'analyse et les marchés privés, et le meilleur trimestre de son histoire avec les propriétaires d'actifs et en Asie-Pacifique.",
+   "status": "",
+   "source": "Conférence du T3 2026 (20 oct. 2026) ; MarketBeat, stockhub.kr"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Fonds indiciels, indices sur mesure, marchés privés et usages de l'IA dans ses outils ; réinvestissement des économies réalisées grâce à l'IA.",
+   "status": "",
+   "source": "Conférence du T3 2026 (20 oct. 2026) ; MarketBeat, stockhub.kr"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Pression sur le climat et la durabilité, calendrier variable des grosses ventes, hausse des frais financiers.",
+   "status": "",
+   "source": "stockhub.kr (oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant ; lecture à partir de résumés et d'extraits de la conférence.",
+   "status": "",
+   "source": "Conférence du T3 2026 (20 oct. 2026) ; MarketBeat, stockhub.kr"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels vers le 26 janvier 2027.",
+   "status": "",
+   "source": "roic.ai"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Transactions d'initiés",
+   "text": "Les achats et ventes récents des dirigeants n'ont pas été vérifiés pour cette fiche.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Les marchés montent encore, les flux vers les fonds indiciels restent forts et les marchés privés deviennent un troisième pilier.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 8 à 10 % par an, marge stable et rachats réguliers.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Les marchés baissent de 20 à 30 %, les commissions liées aux encours chutent et le multiple se contracte en même temps.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Commissions liées aux encours",
+   "text": "+24,9 % : leur évolution suit les marchés et les flux vers les fonds indiciels.",
+   "status": "",
+   "source": "Résultats du T3 2026 (20 oct. 2026), communiqué 8-K ; FMP, allinvestview.com, stockhub.kr"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Abonnements récurrents",
+   "text": "+7,7 % : c'est la croissance la plus durable.",
+   "status": "",
+   "source": "Résultats du T3 2026 (20 oct. 2026), communiqué 8-K ; FMP, allinvestview.com, stockhub.kr"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Taux de rétention",
+   "text": "95 % : une baisse sous 94 % serait un signal d'alerte.",
+   "status": "",
+   "source": "Résultats du T3 2026 (20 oct. 2026), communiqué 8-K ; FMP, allinvestview.com, stockhub.kr"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Endettement",
+   "text": "3,35 fois l'EBITDA : à ne pas laisser monter durablement.",
+   "status": "",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "les abonnements accélèrent au-delà de 10 % sans aide des marchés.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "les marchés baissent durablement ou si de grands clients réduisent leurs licences.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage large, adossé à des standards de marché",
+   "text": "Les indices MSCI sont des références difficiles à remplacer, et les coûts de changement sont élevés. La faiblesse est la dépendance aux encours et le pouvoir de négociation des plus grands gérants.",
+   "status": "Opinion de l'analyse",
+   "source": "Conférence du T3 2026 (20 oct. 2026) ; MarketBeat, stockhub.kr"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Point de départ",
+   "text": "Chiffre d'affaires des 12 derniers mois (3,43 Md$) ; un besoin en fonds de roulement négatif (abonnements payés d'avance) est retenu.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "Environ 6,6 Md$ (6,9 Md$ de dette moins 0,26 Md$ de trésorerie au 30 septembre 2026).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 26 oct. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Lecture",
+   "text": "Le modèle donne environ 337 $, 519 $ et 755 $ par action : le cours actuel est entre les scénarios central et optimiste. Ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

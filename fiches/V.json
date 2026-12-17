@@ -1,0 +1,1348 @@
+{
+ "company": {
+  "ticker": "V",
+  "name": "Visa",
+  "initials": "VI",
+  "listing": "NYSE : V",
+  "currency": "USD",
+  "symbol": "$",
+  "as_of": "Novembre 2026",
+  "country": "États-Unis",
+  "tag": "Action américaine (hors PEA)",
+  "sector": "Réseaux de paiement",
+  "price_basis": "Cours en dollars : clôtures mensuelles de digrin.com (« real price », non ajustées des dividendes) depuis janvier 2018 ; le dernier point est la clôture du 13 novembre 2026 (425,76 $).",
+  "shares_m": 1886,
+  "net_debt_m": 8870,
+  "verdict": "Neutre",
+  "verdict_line": "Un réseau d'exception, mais un cours au record qui laisse peu de marge de sécurité",
+  "fund_note": "Exercices clos fin septembre : « 2025 » couvre octobre 2024 à septembre 2025. La ligne « 12 mois » correspond à l'exercice 2026 (clos le 30 septembre 2026), avec des multiples recalculés au cours du 13 novembre. Le résultat d'exploitation suit la présentation de stockanalysis.com, qui exclut les provisions pour litiges : en normes comptables publiées, la marge serait plus basse de 1 à 7 points selon les années. Les montants de dividendes et de rachats ne sont pas détaillés par année ; les deux réunis atteignent 25,6 Md$ sur l'exercice 2026."
+ },
+ "prices": [
+  {
+   "date": "2018-01-01",
+   "close": 124.23
+  },
+  {
+   "date": "2018-02-01",
+   "close": 122.94
+  },
+  {
+   "date": "2018-03-01",
+   "close": 119.62
+  },
+  {
+   "date": "2018-04-01",
+   "close": 126.88
+  },
+  {
+   "date": "2018-05-01",
+   "close": 130.72
+  },
+  {
+   "date": "2018-06-01",
+   "close": 132.45
+  },
+  {
+   "date": "2018-07-01",
+   "close": 136.74
+  },
+  {
+   "date": "2018-08-01",
+   "close": 146.89
+  },
+  {
+   "date": "2018-09-01",
+   "close": 150.09
+  },
+  {
+   "date": "2018-10-01",
+   "close": 137.85
+  },
+  {
+   "date": "2018-11-01",
+   "close": 141.71
+  },
+  {
+   "date": "2018-12-01",
+   "close": 131.94
+  },
+  {
+   "date": "2019-01-01",
+   "close": 135.01
+  },
+  {
+   "date": "2019-02-01",
+   "close": 148.12
+  },
+  {
+   "date": "2019-03-01",
+   "close": 156.19
+  },
+  {
+   "date": "2019-04-01",
+   "close": 164.43
+  },
+  {
+   "date": "2019-05-01",
+   "close": 161.33
+  },
+  {
+   "date": "2019-06-01",
+   "close": 173.55
+  },
+  {
+   "date": "2019-07-01",
+   "close": 178.0
+  },
+  {
+   "date": "2019-08-01",
+   "close": 180.82
+  },
+  {
+   "date": "2019-09-01",
+   "close": 172.01
+  },
+  {
+   "date": "2019-10-01",
+   "close": 178.86
+  },
+  {
+   "date": "2019-11-01",
+   "close": 184.51
+  },
+  {
+   "date": "2019-12-01",
+   "close": 187.9
+  },
+  {
+   "date": "2020-01-01",
+   "close": 198.97
+  },
+  {
+   "date": "2020-02-01",
+   "close": 181.76
+  },
+  {
+   "date": "2020-03-01",
+   "close": 161.12
+  },
+  {
+   "date": "2020-04-01",
+   "close": 178.72
+  },
+  {
+   "date": "2020-05-01",
+   "close": 195.24
+  },
+  {
+   "date": "2020-06-01",
+   "close": 193.17
+  },
+  {
+   "date": "2020-07-01",
+   "close": 190.4
+  },
+  {
+   "date": "2020-08-01",
+   "close": 211.99
+  },
+  {
+   "date": "2020-09-01",
+   "close": 199.97
+  },
+  {
+   "date": "2020-10-01",
+   "close": 181.71
+  },
+  {
+   "date": "2020-11-01",
+   "close": 210.35
+  },
+  {
+   "date": "2020-12-01",
+   "close": 218.73
+  },
+  {
+   "date": "2021-01-01",
+   "close": 193.25
+  },
+  {
+   "date": "2021-02-01",
+   "close": 212.39
+  },
+  {
+   "date": "2021-03-01",
+   "close": 211.73
+  },
+  {
+   "date": "2021-04-01",
+   "close": 233.56
+  },
+  {
+   "date": "2021-05-01",
+   "close": 227.3
+  },
+  {
+   "date": "2021-06-01",
+   "close": 233.82
+  },
+  {
+   "date": "2021-07-01",
+   "close": 246.39
+  },
+  {
+   "date": "2021-08-01",
+   "close": 229.1
+  },
+  {
+   "date": "2021-09-01",
+   "close": 222.75
+  },
+  {
+   "date": "2021-10-01",
+   "close": 211.77
+  },
+  {
+   "date": "2021-11-01",
+   "close": 193.77
+  },
+  {
+   "date": "2021-12-01",
+   "close": 216.71
+  },
+  {
+   "date": "2022-01-01",
+   "close": 226.17
+  },
+  {
+   "date": "2022-02-01",
+   "close": 216.12
+  },
+  {
+   "date": "2022-03-01",
+   "close": 221.77
+  },
+  {
+   "date": "2022-04-01",
+   "close": 213.13
+  },
+  {
+   "date": "2022-05-01",
+   "close": 212.17
+  },
+  {
+   "date": "2022-06-01",
+   "close": 196.89
+  },
+  {
+   "date": "2022-07-01",
+   "close": 212.11
+  },
+  {
+   "date": "2022-08-01",
+   "close": 198.71
+  },
+  {
+   "date": "2022-09-01",
+   "close": 177.65
+  },
+  {
+   "date": "2022-10-01",
+   "close": 207.16
+  },
+  {
+   "date": "2022-11-01",
+   "close": 217.0
+  },
+  {
+   "date": "2022-12-01",
+   "close": 207.76
+  },
+  {
+   "date": "2023-01-01",
+   "close": 230.21
+  },
+  {
+   "date": "2023-02-01",
+   "close": 219.94
+  },
+  {
+   "date": "2023-03-01",
+   "close": 225.46
+  },
+  {
+   "date": "2023-04-01",
+   "close": 232.73
+  },
+  {
+   "date": "2023-05-01",
+   "close": 221.03
+  },
+  {
+   "date": "2023-06-01",
+   "close": 237.48
+  },
+  {
+   "date": "2023-07-01",
+   "close": 237.73
+  },
+  {
+   "date": "2023-08-01",
+   "close": 245.68
+  },
+  {
+   "date": "2023-09-01",
+   "close": 230.01
+  },
+  {
+   "date": "2023-10-01",
+   "close": 235.1
+  },
+  {
+   "date": "2023-11-01",
+   "close": 256.68
+  },
+  {
+   "date": "2023-12-01",
+   "close": 260.35
+  },
+  {
+   "date": "2024-01-01",
+   "close": 273.26
+  },
+  {
+   "date": "2024-02-01",
+   "close": 282.64
+  },
+  {
+   "date": "2024-03-01",
+   "close": 279.08
+  },
+  {
+   "date": "2024-04-01",
+   "close": 268.61
+  },
+  {
+   "date": "2024-05-01",
+   "close": 272.46
+  },
+  {
+   "date": "2024-06-01",
+   "close": 262.47
+  },
+  {
+   "date": "2024-07-01",
+   "close": 265.67
+  },
+  {
+   "date": "2024-08-01",
+   "close": 276.37
+  },
+  {
+   "date": "2024-09-01",
+   "close": 274.95
+  },
+  {
+   "date": "2024-10-01",
+   "close": 289.85
+  },
+  {
+   "date": "2024-11-01",
+   "close": 315.08
+  },
+  {
+   "date": "2024-12-01",
+   "close": 316.04
+  },
+  {
+   "date": "2025-01-01",
+   "close": 341.8
+  },
+  {
+   "date": "2025-02-01",
+   "close": 362.71
+  },
+  {
+   "date": "2025-03-01",
+   "close": 350.46
+  },
+  {
+   "date": "2025-04-01",
+   "close": 345.5
+  },
+  {
+   "date": "2025-05-01",
+   "close": 365.19
+  },
+  {
+   "date": "2025-06-01",
+   "close": 355.05
+  },
+  {
+   "date": "2025-07-01",
+   "close": 345.47
+  },
+  {
+   "date": "2025-08-01",
+   "close": 351.78
+  },
+  {
+   "date": "2025-09-01",
+   "close": 341.38
+  },
+  {
+   "date": "2025-10-01",
+   "close": 340.74
+  },
+  {
+   "date": "2025-11-01",
+   "close": 334.44
+  },
+  {
+   "date": "2025-12-01",
+   "close": 350.71
+  },
+  {
+   "date": "2026-01-01",
+   "close": 321.83
+  },
+  {
+   "date": "2026-02-01",
+   "close": 320.14
+  },
+  {
+   "date": "2026-03-01",
+   "close": 302.24
+  },
+  {
+   "date": "2026-04-01",
+   "close": 329.84
+  },
+  {
+   "date": "2026-05-01",
+   "close": 326.36
+  },
+  {
+   "date": "2026-06-01",
+   "close": 343.09
+  },
+  {
+   "date": "2026-07-01",
+   "close": 366.13
+  },
+  {
+   "date": "2026-08-01",
+   "close": 379.37
+  },
+  {
+   "date": "2026-09-01",
+   "close": 359.33
+  },
+  {
+   "date": "2026-10-01",
+   "close": 413.59
+  },
+  {
+   "date": "2026-11-01",
+   "close": 425.76
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-09-30",
+   "revenue": 24105,
+   "gross_profit": 23375,
+   "operating_income": 15807,
+   "net_income": 12311,
+   "eps": 5.63,
+   "fcf": 14522,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 96.97,
+   "op_margin": 65.58,
+   "net_margin": 51.07,
+   "fcf_margin": 60.24,
+   "pe": 36.62,
+   "ps": 18.24,
+   "ev_ebitda": 26.76,
+   "fcf_yield": 3.3,
+   "div_yield": 0.6,
+   "debt_equity": 0.57,
+   "debt_ebitda": 1.29,
+   "current_ratio": 1.75,
+   "quick_ratio": 1.42,
+   "roe": 33.36,
+   "roic": 29.75,
+   "payout": 22.73,
+   "buyback_yield": 1.57
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-09-30",
+   "revenue": 29310,
+   "gross_profit": 28567,
+   "operating_income": 19681,
+   "net_income": 14957,
+   "eps": 7.0,
+   "fcf": 17879,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 97.47,
+   "op_margin": 67.15,
+   "net_margin": 51.03,
+   "fcf_margin": 61.0,
+   "pe": 23.32,
+   "ps": 11.64,
+   "ev_ebitda": 17.06,
+   "fcf_yield": 5.24,
+   "div_yield": 0.89,
+   "debt_equity": 0.66,
+   "debt_ebitda": 1.13,
+   "current_ratio": 1.45,
+   "quick_ratio": 1.09,
+   "roe": 40.88,
+   "roic": 40.09,
+   "payout": 21.41,
+   "buyback_yield": 2.38
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-09-30",
+   "revenue": 32653,
+   "gross_profit": 31917,
+   "operating_income": 21927,
+   "net_income": 17273,
+   "eps": 8.28,
+   "fcf": 19696,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 97.75,
+   "op_margin": 67.15,
+   "net_margin": 52.9,
+   "fcf_margin": 60.32,
+   "pe": 25.59,
+   "ps": 13.32,
+   "ev_ebitda": 19.17,
+   "fcf_yield": 4.53,
+   "div_yield": 0.81,
+   "debt_equity": 0.55,
+   "debt_ebitda": 0.93,
+   "current_ratio": 1.45,
+   "quick_ratio": 1.07,
+   "roe": 46.49,
+   "roic": 44.87,
+   "payout": 21.72,
+   "buyback_yield": 2.39
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-09-30",
+   "revenue": 35926,
+   "gross_profit": 35148,
+   "operating_income": 23996,
+   "net_income": 19743,
+   "eps": 9.73,
+   "fcf": 18693,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 97.83,
+   "op_margin": 66.79,
+   "net_margin": 54.95,
+   "fcf_margin": 52.03,
+   "pe": 26.88,
+   "ps": 14.56,
+   "ev_ebitda": 21.11,
+   "fcf_yield": 3.57,
+   "div_yield": 0.78,
+   "debt_equity": 0.55,
+   "debt_ebitda": 0.86,
+   "current_ratio": 1.28,
+   "quick_ratio": 0.87,
+   "roe": 50.71,
+   "roic": 46.32,
+   "payout": 21.36,
+   "buyback_yield": 2.69
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-09-30",
+   "revenue": 40000,
+   "gross_profit": 39106,
+   "operating_income": 26808,
+   "net_income": 20058,
+   "eps": 10.2,
+   "fcf": 21577,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 97.77,
+   "op_margin": 67.02,
+   "net_margin": 50.15,
+   "fcf_margin": 53.94,
+   "pe": 31.98,
+   "ps": 15.87,
+   "ev_ebitda": 22.89,
+   "fcf_yield": 3.4,
+   "div_yield": 0.71,
+   "debt_equity": 0.69,
+   "debt_ebitda": 0.92,
+   "current_ratio": 1.08,
+   "quick_ratio": 0.76,
+   "roe": 52.07,
+   "roic": 49.05,
+   "payout": 23.1,
+   "buyback_yield": 3.1
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-09-30",
+   "revenue": 45900,
+   "gross_profit": 44840,
+   "operating_income": 30440,
+   "net_income": 23500,
+   "eps": 12.32,
+   "fcf": 22060,
+   "ocf": 23730,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 14080,
+   "lt_debt": "",
+   "equity": 36110,
+   "gross_margin": 97.69,
+   "op_margin": 66.32,
+   "net_margin": 51.2,
+   "fcf_margin": 48.06,
+   "pe": 34.56,
+   "ps": 17.5,
+   "ev_ebitda": 25.5,
+   "fcf_yield": 2.75,
+   "div_yield": 0.73,
+   "debt_equity": 0.64,
+   "debt_ebitda": 0.72,
+   "current_ratio": 0.97,
+   "quick_ratio": 0.64,
+   "roe": 63.51,
+   "roic": 56.45,
+   "payout": 22.82,
+   "buyback_yield": 3.0
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires net",
+   "unit": "M$",
+   "q_label": "T4 2026",
+   "q": 12140,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T4 2025",
+   "yoy": 10720,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net (comptable)",
+   "unit": "M$",
+   "q_label": "T4 2026",
+   "q": 6000,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T4 2025",
+   "yoy": 5100,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net ajusté",
+   "unit": "M$",
+   "q_label": "T4 2026",
+   "q": 6600,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T4 2025",
+   "yoy": 5840,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action dilué (comptable)",
+   "unit": "$",
+   "q_label": "T4 2026",
+   "q": 3.19,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T4 2025",
+   "yoy": 2.62,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action dilué (ajusté)",
+   "unit": "$",
+   "q_label": "T4 2026",
+   "q": 3.48,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T4 2025",
+   "yoy": 2.98,
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance des volumes de paiement (à change constant)",
+   "unit": "%",
+   "q_label": "T4 2026",
+   "q": 9,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance des volumes transfrontaliers",
+   "unit": "%",
+   "q_label": "T4 2026",
+   "q": 14,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance des transactions traitées",
+   "unit": "%",
+   "q_label": "T4 2026",
+   "q": 10,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Rachats d'actions et dividendes",
+   "unit": "M$",
+   "q_label": "T4 2026",
+   "q": 5200,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Dividende trimestriel",
+   "unit": "$",
+   "q_label": "Nouveau",
+   "q": 0.78,
+   "prev_label": "Précédent",
+   "prev": 0.67,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Visa",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 34.56,
+   "fwd_pe": 28.32,
+   "ps": 17.5,
+   "ev_sales": 17.69,
+   "ev_ebitda": 25.5,
+   "p_fcf": 36.41,
+   "fcf_yield": 2.75,
+   "div_yield": 0.73,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER de Visa recalculé sur le bénéfice publié de 12,32 $)"
+  },
+  {
+   "company": "Mastercard",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 34.6,
+   "fwd_pe": 29.74,
+   "ps": 15.87,
+   "ev_sales": 16.24,
+   "ev_ebitda": 25.6,
+   "p_fcf": 35.82,
+   "fcf_yield": 2.79,
+   "div_yield": 0.53,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 45900,
+   "rev_growth": 7.0,
+   "op_margin": 58.0,
+   "tax_rate": 17.0,
+   "da_pct": 3.0,
+   "capex_pct": 3.6,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 2.5,
+   "rationale": "La régulation américaine (plafonds ou routage imposé des commissions) et la concurrence des paiements instantanés ralentissent la croissance à 7 % par an ; marge d'exploitation de 58 %, litiges compris."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 45900,
+   "rev_growth": 10.5,
+   "op_margin": 61.0,
+   "tax_rate": 17.0,
+   "da_pct": 3.0,
+   "capex_pct": 3.6,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 3.0,
+   "rationale": "Croissance proche de l'objectif de la direction (« faible double chiffre ») et marge de 61 % après litiges, proche des niveaux publiés récents."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 45900,
+   "rev_growth": 13.0,
+   "op_margin": 64.0,
+   "tax_rate": 17.0,
+   "da_pct": 3.0,
+   "capex_pct": 3.6,
+   "nwc_pct": 5.0,
+   "other_pct": 0.0,
+   "wacc": 8.0,
+   "terminal_g": 3.5,
+   "rationale": "Les services à valeur ajoutée (+30 %) et les flux entre entreprises accélèrent la croissance à 13 % par an, avec une marge de 64 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 5,
+   "peer1": "Mastercard",
+   "peer1_score": 5,
+   "peer2": "American Express",
+   "peer2_score": 5,
+   "comment": "Une des marques les plus reconnues au monde, acceptée presque partout ; l'image de confiance compte autant pour les banques émettrices que pour les porteurs."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 4,
+   "peer1": "Mastercard",
+   "peer1_score": 4,
+   "peer2": "American Express",
+   "peer2_score": 3,
+   "comment": "Les banques signent des contrats pluriannuels assortis d'incitations ; changer de réseau implique de rééditer des millions de cartes et de refaire les intégrations."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 5,
+   "peer1": "Mastercard",
+   "peer1_score": 5,
+   "peer2": "American Express",
+   "peer2_score": 4,
+   "comment": "Plus de commerçants attirent plus de porteurs, et inversement : c'est le cœur de l'avantage, difficile à reproduire pour un nouvel entrant."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 4,
+   "peer1": "Mastercard",
+   "peer1_score": 4,
+   "peer2": "American Express",
+   "peer2_score": 4,
+   "comment": "Les commissions augmentent régulièrement, mais les incitations versées aux banques (+21 % au dernier trimestre) et la pression réglementaire limitent ce pouvoir."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 5,
+   "peer1": "Mastercard",
+   "peer1_score": 5,
+   "peer2": "American Express",
+   "peer2_score": 3,
+   "comment": "Plus de 200 pays et 160 devises ; les banques émettrices et les acquéreurs font l'essentiel de la distribution."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 4,
+   "peer1": "Mastercard",
+   "peer1_score": 4,
+   "peer2": "American Express",
+   "peer2_score": 3,
+   "comment": "Réseau de traitement, tokenisation, outils antifraude et données de transaction ; l'achat de BioCatch (2,4 Md$) renforce la lutte contre la fraude."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 5,
+   "peer1": "Mastercard",
+   "peer1_score": 4,
+   "peer2": "American Express",
+   "peer2_score": 2,
+   "comment": "Le coût marginal d'une transaction est quasi nul : 98 % de marge brute. American Express porte en plus un risque de crédit."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Le péage des paiements mondiaux, payé au prix fort",
+   "text": "Visa prélève une petite commission sur 281 milliards de transactions par an, avec près de 98 % de marge brute et 22 Md$ de cash-flow libre. La croissance reste solide (+15 % de chiffre d'affaires en 2026) et les services à valeur ajoutée accélèrent. Mais le titre a gagné environ 45 % depuis son point bas du 1er avril (293,89 $) et cote près de 35 fois le bénéfice publié : la hausse d'octobre vient surtout d'un multiple plus élevé, pas de prévisions relevées. Le dossier est de grande qualité ; la question est le prix, et le risque réglementaire américain.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une croissance à deux chiffres très régulière",
+   "text": "Chiffre d'affaires de 45,9 Md$ sur l'exercice 2026 (+15 %), bénéfice ajusté par action de 13,27 $ (+16 %) ; volumes de paiement +9 % et volumes transfrontaliers +14 % au quatrième trimestre.",
+   "status": "Fait confirmé",
+   "source": "Résultats de l'exercice 2026 (27 oct. 2026) ; Zacks, finsee.ai, ifyouspent.com"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des relais de croissance au-delà de la carte",
+   "text": "Les solutions commerciales et de transfert d'argent (+19 %) et les services à valeur ajoutée (+30 %) pèsent désormais plus de 40 % du chiffre d'affaires ; Visa Direct a dépassé 15 milliards de transactions.",
+   "status": "Fait confirmé",
+   "source": "Conférence du T4 2026 (27 oct. 2026) ; American Banker, Zacks ; alpha-sense.com"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une rentabilité hors normes",
+   "text": "Marge brute de 98 %, marge d'exploitation de 66 % hors litiges, rentabilité des capitaux investis de 56 % : peu d'entreprises cotées font mieux.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un retour aux actionnaires important",
+   "text": "25,6 Md$ rendus aux actionnaires sur l'exercice 2026 et dividende trimestriel relevé de 16 % à 0,78 $ ; le nombre d'actions baisse d'environ 3 % par an.",
+   "status": "Fait confirmé",
+   "source": "Résultats de l'exercice 2026 (27 oct. 2026) ; Zacks, finsee.ai, ifyouspent.com ; stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une valorisation déjà tendue",
+   "text": "Environ 35 fois le bénéfice publié et 28 fois le bénéfice attendu, contre 23 fois en mars : la hausse de 10 % d'octobre s'est faite sans relèvement notable des prévisions.",
+   "status": "Fait confirmé",
+   "source": "TIKR (23 oct. 2026) ; Kalkine (28 oct. 2026) ; MarketBeat (oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des incitations aux banques qui augmentent vite",
+   "text": "Les remises versées aux banques émettrices ont progressé de 21 % au quatrième trimestre, plus vite que le chiffre d'affaires : c'est le prix à payer pour garder les grands contrats.",
+   "status": "Fait confirmé",
+   "source": "finsee.ai (oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un environnement réglementaire hostile aux États-Unis",
+   "text": "Procès du ministère de la Justice sur la carte de débit (2024), projet de loi sur la concurrence des cartes de crédit soutenu publiquement en janvier 2026, et accord avec les commerçants qui doit encore être approuvé définitivement.",
+   "status": "Fait confirmé",
+   "source": "Payments Dive (avr. 2026) ; America's Credit Unions (10 juin 2026) ; MarketMinute (16 janv. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une croissance qui ralentit légèrement en 2027",
+   "text": "La direction vise une croissance « faible double chiffre » du chiffre d'affaires et du bénéfice par action, après +15 % et +16 % en 2026.",
+   "status": "Annonce de la direction",
+   "source": "Conférence du T4 2026 (27 oct. 2026) ; American Banker, Zacks"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Plafonnement ou routage imposé des commissions",
+   "text": "Le projet de loi sur la concurrence des cartes de crédit obligerait les banques à proposer un second réseau ; son adoption réduirait les volumes et les prix sur le crédit américain.",
+   "status": "Risque significatif",
+   "source": "Payments Dive (avr. 2026) ; America's Credit Unions (10 juin 2026) ; MarketMinute (16 janv. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Procès antitrust sur le débit",
+   "text": "Le ministère de la Justice accuse Visa de monopoliser le débit américain, où passent environ 60 % des transactions ; une condamnation pourrait imposer des changements de contrats.",
+   "status": "Risque significatif",
+   "source": "The Daily Record (sept. 2024) ; Greensheet (2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Accord sur les commissions avec les commerçants",
+   "text": "L'accord révisé (baisse d'environ 0,1 point, taux affichés plafonnés à 1,25 % sur les cartes standard, plus de liberté pour surfacturer) a reçu un accord préliminaire le 9 juin 2026 ; Walmart et des fédérations s'y opposent. Un rejet relancerait le procès.",
+   "status": "Risque significatif",
+   "source": "Payments Dive (avr. 2026) ; America's Credit Unions (10 juin 2026) ; MarketMinute (16 janv. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Nouveaux modes de paiement",
+   "text": "Paiements instantanés de compte à compte, portefeuilles numériques et stablecoins pourraient contourner les réseaux de cartes ; Visa tente de les intégrer plutôt que de les subir.",
+   "status": "Risque modéré",
+   "source": "Payments Dive (avr. 2026) ; MarketBeat (oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Ralentissement de la consommation",
+   "text": "Les revenus suivent les dépenses des ménages et les voyages internationaux : une récession réduirait les volumes, surtout transfrontaliers, les plus rentables.",
+   "status": "Risque modéré",
+   "source": "Conférence du T4 2026 (27 oct. 2026) ; American Banker, Zacks"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires presque doublé en cinq ans",
+   "text": "24,1 Md$ en 2021, 45,9 Md$ en 2026, soit environ 14 % de croissance annuelle moyenne.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des marges stables à un niveau très élevé",
+   "text": "Marge d'exploitation hors litiges entre 66 et 67 % depuis 2022 ; marge nette autour de 50 %.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre proche du bénéfice",
+   "text": "22,1 Md$ de cash-flow libre en 2026 pour 23,5 Md$ de bénéfice : la conversion est de l'ordre de 94 %, avec peu d'investissements (1,7 Md$).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Moins d'actions chaque année",
+   "text": "Nombre d'actions diluées passé de 2 188 millions en 2021 à environ 1 890 millions, soit −14 % en cinq ans.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bilan peu endetté",
+   "text": "23,0 Md$ de dette pour 14,1 Md$ de trésorerie, soit 0,7 fois l'EBITDA ; la rentabilité des fonds propres (64 %) est gonflée par les rachats.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "L'issue de l'accord avec les commerçants",
+   "text": "Date de l'audience d'approbation définitive et effet chiffré d'une baisse de 0,1 point sur le chiffre d'affaires américain.",
+   "status": "À creuser",
+   "source": "Payments Dive (avr. 2026) ; America's Credit Unions (10 juin 2026) ; MarketMinute (16 janv. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La dynamique des incitations aux banques",
+   "text": "La hausse de 21 % est-elle ponctuelle (renouvellements de grands contrats) ou durable ?",
+   "status": "À creuser",
+   "source": "finsee.ai (oct. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le poids réel des stablecoins et du commerce par agents d'IA",
+   "text": "Ces activités sont mises en avant mais pas chiffrées dans les publications.",
+   "status": "À creuser",
+   "source": "Conférence du T4 2026 (27 oct. 2026) ; American Banker, Zacks"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Provisions pour litiges récurrentes",
+   "text": "Elles reviennent chaque année (environ 2,6 Md$ en 2025) et sont exclues du résultat ajusté : elles font partie du coût réel de l'activité.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écart entre bénéfice publié et ajusté",
+   "text": "23,5 Md$ publiés contre 25,3 Md$ ajustés en 2026 (12,32 $ contre 13,27 $ par action).",
+   "status": "Fait confirmé",
+   "source": "Résultats de l'exercice 2026 (27 oct. 2026) ; Zacks, finsee.ai, ifyouspent.com"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Fonds propres réduits par les rachats",
+   "text": "Ratio de liquidité courante inférieur à 1 (0,97) : sans risque majeur pour Visa, mais à suivre si les rachats sont financés par la dette.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Chère par rapport à son histoire récente, sans excès extrême",
+   "text": "À 425,76 $, Visa vaut environ 35 fois le bénéfice publié, 28 fois le bénéfice attendu, 25 fois l'EBITDA et 2,7 % de rendement de cash-flow libre. C'est au-dessus de 2022-2024 (23 à 27 fois), mais sous le pic d'octobre 2021 (34 fois le bénéfice attendu). Le cours se situe au niveau du scénario optimiste du modèle d'actualisation : il intègre déjà une croissance soutenue sans choc réglementaire.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios) ; TIKR (23 oct. 2026) ; Kalkine (28 oct. 2026) ; MarketBeat (oct. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Mastercard affiche des multiples presque identiques (34,6 fois le bénéfice, 25,6 fois l'EBITDA) : le marché valorise les deux réseaux comme un duopole.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Objectif moyen d'environ 449 $ ; les estimations vont d'environ 330 $ à 475 $ (Bernstein). Ce sont des opinions, pas des prévisions fiables.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios) ; TIKR (23 oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats du premier trimestre 2027, fin janvier",
+   "text": "Croissance attendue « faible double chiffre » du chiffre d'affaires et des charges, et bénéfice par action en hausse d'environ 14-15 %.",
+   "status": "Prochaine échéance",
+   "source": "Zacks (oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Approbation définitive de l'accord avec les commerçants",
+   "text": "Elle lèverait une incertitude de vingt ans ; un rejet rouvrirait un procès coûteux.",
+   "status": "Partiellement intégré",
+   "source": "Payments Dive (avr. 2026) ; America's Credit Unions (10 juin 2026) ; MarketMinute (16 janv. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Nouvelles commissions et baisses ciblées",
+   "text": "Baisse des commissions pour les petits commerçants en octobre 2026 et nouveaux frais sur les transactions domestiques prévus en avril 2027.",
+   "status": "Partiellement intégré",
+   "source": "MarketBeat (oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une loi imposant un second réseau, une condamnation dans le procès sur le débit, ou un net ralentissement des volumes transfrontaliers.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Une « année charnière » : volumes commerciaux +12 %, leur plus forte hausse en huit ans hors effets post-pandémie, et services à valeur ajoutée +30 %.",
+   "status": "",
+   "source": "Conférence du T4 2026 (27 oct. 2026) ; American Banker, Zacks"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Exercice 2027 : croissance « faible double chiffre » du chiffre d'affaires et des charges, bénéfice par action ajusté en hausse « faible double chiffre à faible dizaine », si l'environnement économique ne change pas.",
+   "status": "",
+   "source": "Conférence du T4 2026 (27 oct. 2026) ; American Banker, Zacks"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Tokenisation, paiements entre entreprises, Visa Direct, stablecoins, commerce par agents d'IA et achat de BioCatch (2,4 Md$) contre la fraude.",
+   "status": "",
+   "source": "Conférence du T4 2026 (27 oct. 2026) ; American Banker, Zacks ; finsee.ai"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Renouvellements de contrats avec incitations plus élevées et incertitude macroéconomique.",
+   "status": "",
+   "source": "alpha-sense.com (oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant : la direction attribue la solidité des dépenses à l'emploi américain ; lecture à partir de résumés et d'extraits de la transcription.",
+   "status": "",
+   "source": "Conférence du T4 2026 (27 oct. 2026) ; American Banker, Zacks"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats du premier trimestre de l'exercice 2027, fin janvier 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Ventes modestes de dirigeants",
+   "text": "Environ 79 000 actions vendues par des initiés sur trois mois (29 M$), dont 57 272 actions par la directrice juridique à 364,97 $ le 30 juillet.",
+   "status": "Fait confirmé",
+   "source": "MarketBeat (9 et 21 oct. 2026)"
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Arrivée d'un investisseur activiste connu",
+   "text": "Pershing Square (Bill Ackman) a déclaré une participation d'environ 1,1 Md$ dans Visa.",
+   "status": "Fait confirmé",
+   "source": "congress.net (2026)"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "Les initiés détiennent moins de 0,1 % du capital : leurs ventes, souvent programmées, disent peu de chose sur la valeur.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "L'accord avec les commerçants est approuvé, la loi sur les cartes de crédit reste bloquée, et les services à valeur ajoutée portent la croissance au-dessus de 12 % par an.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 10 à 11 % par an, marges stables, rachats d'environ 3 % des actions par an ; le cours progresse au rythme du bénéfice si le multiple ne baisse pas.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Une loi ou un jugement réduit les commissions américaines, et le multiple revient vers 23-25 fois le bénéfice attendu, comme en mars 2026.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Volumes transfrontaliers",
+   "text": "+14 % au quatrième trimestre : c'est la ligne la plus rentable et la plus sensible aux voyages.",
+   "status": "",
+   "source": "Résultats de l'exercice 2026 (27 oct. 2026) ; Zacks, finsee.ai, ifyouspent.com"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Incitations aux banques",
+   "text": "+21 % au quatrième trimestre : elles ne doivent pas croître durablement plus vite que le chiffre d'affaires.",
+   "status": "",
+   "source": "finsee.ai (oct. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Justice et Congrès",
+   "text": "Approbation de l'accord avec les commerçants, procès sur le débit, projet de loi sur la concurrence des cartes.",
+   "status": "",
+   "source": "Payments Dive (avr. 2026) ; America's Credit Unions (10 juin 2026) ; MarketMinute (16 janv. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Multiple de valorisation",
+   "text": "Environ 28 fois le bénéfice attendu : au-delà de 30, la marge de sécurité serait encore plus mince.",
+   "status": "",
+   "source": "TIKR (23 oct. 2026) ; Kalkine (28 oct. 2026) ; MarketBeat (oct. 2026)"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la croissance reste au-dessus de 13 % en 2027 et le risque réglementaire disparaît, ce qui justifierait le multiple actuel.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "une loi ou un jugement impose un second réseau ou des plafonds, ou si les volumes transfrontaliers ralentissent nettement.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage parmi les plus larges de la cote",
+   "text": "L'effet de réseau mondial, la marque et un coût marginal quasi nul font de Visa, avec Mastercard, un duopole difficile à attaquer. La menace vient moins des concurrents que des régulateurs, qui peuvent toucher au prix.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios) ; Payments Dive (avr. 2026) ; America's Credit Unions (10 juin 2026) ; MarketMinute (16 janv. 2026)"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Point de départ",
+   "text": "Chiffre d'affaires de l'exercice 2026 (45,9 Md$) ; la marge retenue inclut les litiges, contrairement au tableau des comptes.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "Environ 8,9 Md$ (23,0 Md$ de dette moins 14,1 Md$ de trésorerie au 30 septembre 2026).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Lecture",
+   "text": "Le modèle donne environ 215 $, 306 $ et 432 $ par action : le cours actuel se situe au niveau du scénario optimiste. Ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

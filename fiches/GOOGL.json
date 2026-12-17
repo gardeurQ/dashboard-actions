@@ -1,0 +1,1335 @@
+{
+ "company": {
+  "ticker": "GOOGL",
+  "name": "Alphabet (Google)",
+  "initials": "GO",
+  "listing": "Nasdaq : GOOGL",
+  "currency": "USD",
+  "symbol": "$",
+  "as_of": "Novembre 2026",
+  "country": "États-Unis",
+  "tag": "Action américaine (hors PEA)",
+  "sector": "Recherche en ligne, publicité, cloud et IA",
+  "price_basis": "Cours en dollars de l'action de classe A : clôtures mensuelles de digrin.com (« real price ») depuis janvier 2018, divisées par 20 avant la division du nominal de juillet 2022 ; le dernier point est la clôture du 13 novembre 2026 (295,77 $).",
+  "shares_m": 12290,
+  "net_debt_m": -114770,
+  "verdict": "Neutre",
+  "verdict_line": "Un cloud qui double, mais une recherche qui ralentit et un cash-flow libre devenu négatif",
+  "fund_note": "Exercices calendaires. La ligne « 12 mois » couvre octobre 2025 à septembre 2026, avec des multiples au cours du 13 novembre 2026. Le bénéfice des 12 derniers mois (235,7 Md$) est gonflé par la réévaluation des participations dans SpaceX et Anthropic (environ 99 Md$ de gains au deuxième trimestre 2026, puis 8,7 Md$ de pertes au troisième) : le PER de 15 sur 12 mois est donc trompeur, le PER prévisionnel est d'environ 21. Les montants annuels de dividendes et de rachats ne sont pas détaillés ici."
+ },
+ "prices": [
+  {
+   "date": "2018-01-01",
+   "close": 59.11
+  },
+  {
+   "date": "2018-02-01",
+   "close": 55.2
+  },
+  {
+   "date": "2018-03-01",
+   "close": 51.86
+  },
+  {
+   "date": "2018-04-01",
+   "close": 50.93
+  },
+  {
+   "date": "2018-05-01",
+   "close": 55.0
+  },
+  {
+   "date": "2018-06-01",
+   "close": 56.46
+  },
+  {
+   "date": "2018-07-01",
+   "close": 61.36
+  },
+  {
+   "date": "2018-08-01",
+   "close": 61.59
+  },
+  {
+   "date": "2018-09-01",
+   "close": 60.35
+  },
+  {
+   "date": "2018-10-01",
+   "close": 54.53
+  },
+  {
+   "date": "2018-11-01",
+   "close": 55.48
+  },
+  {
+   "date": "2018-12-01",
+   "close": 52.25
+  },
+  {
+   "date": "2019-01-01",
+   "close": 56.29
+  },
+  {
+   "date": "2019-02-01",
+   "close": 56.33
+  },
+  {
+   "date": "2019-03-01",
+   "close": 58.84
+  },
+  {
+   "date": "2019-04-01",
+   "close": 59.95
+  },
+  {
+   "date": "2019-05-01",
+   "close": 55.33
+  },
+  {
+   "date": "2019-06-01",
+   "close": 54.14
+  },
+  {
+   "date": "2019-07-01",
+   "close": 60.91
+  },
+  {
+   "date": "2019-08-01",
+   "close": 59.53
+  },
+  {
+   "date": "2019-09-01",
+   "close": 61.06
+  },
+  {
+   "date": "2019-10-01",
+   "close": 62.94
+  },
+  {
+   "date": "2019-11-01",
+   "close": 65.2
+  },
+  {
+   "date": "2019-12-01",
+   "close": 66.97
+  },
+  {
+   "date": "2020-01-01",
+   "close": 71.64
+  },
+  {
+   "date": "2020-02-01",
+   "close": 66.96
+  },
+  {
+   "date": "2020-03-01",
+   "close": 58.1
+  },
+  {
+   "date": "2020-04-01",
+   "close": 67.34
+  },
+  {
+   "date": "2020-05-01",
+   "close": 71.68
+  },
+  {
+   "date": "2020-06-01",
+   "close": 70.9
+  },
+  {
+   "date": "2020-07-01",
+   "close": 74.4
+  },
+  {
+   "date": "2020-08-01",
+   "close": 81.48
+  },
+  {
+   "date": "2020-09-01",
+   "close": 73.28
+  },
+  {
+   "date": "2020-10-01",
+   "close": 80.81
+  },
+  {
+   "date": "2020-11-01",
+   "close": 87.72
+  },
+  {
+   "date": "2020-12-01",
+   "close": 87.63
+  },
+  {
+   "date": "2021-01-01",
+   "close": 91.37
+  },
+  {
+   "date": "2021-02-01",
+   "close": 101.1
+  },
+  {
+   "date": "2021-03-01",
+   "close": 103.13
+  },
+  {
+   "date": "2021-04-01",
+   "close": 117.67
+  },
+  {
+   "date": "2021-05-01",
+   "close": 117.84
+  },
+  {
+   "date": "2021-06-01",
+   "close": 122.09
+  },
+  {
+   "date": "2021-07-01",
+   "close": 134.73
+  },
+  {
+   "date": "2021-08-01",
+   "close": 144.7
+  },
+  {
+   "date": "2021-09-01",
+   "close": 133.68
+  },
+  {
+   "date": "2021-10-01",
+   "close": 148.05
+  },
+  {
+   "date": "2021-11-01",
+   "close": 141.9
+  },
+  {
+   "date": "2021-12-01",
+   "close": 144.85
+  },
+  {
+   "date": "2022-01-01",
+   "close": 135.3
+  },
+  {
+   "date": "2022-02-01",
+   "close": 135.06
+  },
+  {
+   "date": "2022-03-01",
+   "close": 139.07
+  },
+  {
+   "date": "2022-04-01",
+   "close": 114.11
+  },
+  {
+   "date": "2022-05-01",
+   "close": 113.76
+  },
+  {
+   "date": "2022-06-01",
+   "close": 108.96
+  },
+  {
+   "date": "2022-07-01",
+   "close": 116.32
+  },
+  {
+   "date": "2022-08-01",
+   "close": 108.22
+  },
+  {
+   "date": "2022-09-01",
+   "close": 95.65
+  },
+  {
+   "date": "2022-10-01",
+   "close": 94.51
+  },
+  {
+   "date": "2022-11-01",
+   "close": 100.99
+  },
+  {
+   "date": "2022-12-01",
+   "close": 88.23
+  },
+  {
+   "date": "2023-01-01",
+   "close": 98.84
+  },
+  {
+   "date": "2023-02-01",
+   "close": 90.06
+  },
+  {
+   "date": "2023-03-01",
+   "close": 103.73
+  },
+  {
+   "date": "2023-04-01",
+   "close": 107.34
+  },
+  {
+   "date": "2023-05-01",
+   "close": 122.87
+  },
+  {
+   "date": "2023-06-01",
+   "close": 119.7
+  },
+  {
+   "date": "2023-07-01",
+   "close": 132.72
+  },
+  {
+   "date": "2023-08-01",
+   "close": 136.17
+  },
+  {
+   "date": "2023-09-01",
+   "close": 130.86
+  },
+  {
+   "date": "2023-10-01",
+   "close": 124.08
+  },
+  {
+   "date": "2023-11-01",
+   "close": 132.53
+  },
+  {
+   "date": "2023-12-01",
+   "close": 139.69
+  },
+  {
+   "date": "2024-01-01",
+   "close": 140.1
+  },
+  {
+   "date": "2024-02-01",
+   "close": 138.46
+  },
+  {
+   "date": "2024-03-01",
+   "close": 150.93
+  },
+  {
+   "date": "2024-04-01",
+   "close": 162.78
+  },
+  {
+   "date": "2024-05-01",
+   "close": 172.5
+  },
+  {
+   "date": "2024-06-01",
+   "close": 182.15
+  },
+  {
+   "date": "2024-07-01",
+   "close": 171.54
+  },
+  {
+   "date": "2024-08-01",
+   "close": 163.38
+  },
+  {
+   "date": "2024-09-01",
+   "close": 165.85
+  },
+  {
+   "date": "2024-10-01",
+   "close": 171.11
+  },
+  {
+   "date": "2024-11-01",
+   "close": 168.95
+  },
+  {
+   "date": "2024-12-01",
+   "close": 189.3
+  },
+  {
+   "date": "2025-01-01",
+   "close": 204.02
+  },
+  {
+   "date": "2025-02-01",
+   "close": 170.28
+  },
+  {
+   "date": "2025-03-01",
+   "close": 154.64
+  },
+  {
+   "date": "2025-04-01",
+   "close": 158.8
+  },
+  {
+   "date": "2025-05-01",
+   "close": 171.74
+  },
+  {
+   "date": "2025-06-01",
+   "close": 176.23
+  },
+  {
+   "date": "2025-07-01",
+   "close": 191.9
+  },
+  {
+   "date": "2025-08-01",
+   "close": 212.91
+  },
+  {
+   "date": "2025-09-01",
+   "close": 243.1
+  },
+  {
+   "date": "2025-10-01",
+   "close": 281.19
+  },
+  {
+   "date": "2025-11-01",
+   "close": 320.18
+  },
+  {
+   "date": "2025-12-01",
+   "close": 313.0
+  },
+  {
+   "date": "2026-01-01",
+   "close": 338.0
+  },
+  {
+   "date": "2026-02-01",
+   "close": 311.76
+  },
+  {
+   "date": "2026-03-01",
+   "close": 287.56
+  },
+  {
+   "date": "2026-04-01",
+   "close": 384.8
+  },
+  {
+   "date": "2026-05-01",
+   "close": 380.34
+  },
+  {
+   "date": "2026-06-01",
+   "close": 357.37
+  },
+  {
+   "date": "2026-07-01",
+   "close": 356.13
+  },
+  {
+   "date": "2026-08-01",
+   "close": 339.35
+  },
+  {
+   "date": "2026-09-01",
+   "close": 344.08
+  },
+  {
+   "date": "2026-10-01",
+   "close": 279.84
+  },
+  {
+   "date": "2026-11-01",
+   "close": 295.77
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 257637,
+   "gross_profit": 146698,
+   "operating_income": 78714,
+   "net_income": 76033,
+   "eps": 5.61,
+   "fcf": 67012,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 56.94,
+   "op_margin": 30.55,
+   "net_margin": 29.51,
+   "fcf_margin": 26.01,
+   "pe": 25.28,
+   "ps": 7.46,
+   "ev_ebitda": 20.31,
+   "fcf_yield": 3.49,
+   "div_yield": "",
+   "debt_equity": 0.11,
+   "debt_ebitda": 0.31,
+   "current_ratio": 2.93,
+   "quick_ratio": 2.79,
+   "roe": 32.07,
+   "roic": 51.89,
+   "payout": "",
+   "buyback_yield": 1.37
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 282836,
+   "gross_profit": 156633,
+   "operating_income": 74842,
+   "net_income": 59972,
+   "eps": 4.56,
+   "fcf": 60010,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 55.38,
+   "op_margin": 26.46,
+   "net_margin": 21.2,
+   "fcf_margin": 21.22,
+   "pe": 19.09,
+   "ps": 4.05,
+   "ev_ebitda": 11.98,
+   "fcf_yield": 5.24,
+   "div_yield": "",
+   "debt_equity": 0.12,
+   "debt_ebitda": 0.33,
+   "current_ratio": 2.38,
+   "quick_ratio": 2.22,
+   "roe": 23.62,
+   "roic": 40.23,
+   "payout": "",
+   "buyback_yield": 2.91
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 307394,
+   "gross_profit": 174062,
+   "operating_income": 84293,
+   "net_income": 73795,
+   "eps": 5.8,
+   "fcf": 69495,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 56.63,
+   "op_margin": 27.42,
+   "net_margin": 24.01,
+   "fcf_margin": 22.61,
+   "pe": 23.79,
+   "ps": 5.71,
+   "ev_ebitda": 17.31,
+   "fcf_yield": 3.96,
+   "div_yield": "",
+   "debt_equity": 0.11,
+   "debt_ebitda": 0.3,
+   "current_ratio": 2.1,
+   "quick_ratio": 1.94,
+   "roe": 27.36,
+   "roic": 38.74,
+   "payout": "",
+   "buyback_yield": 3.32
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 350018,
+   "gross_profit": 203712,
+   "operating_income": 112390,
+   "net_income": 100118,
+   "eps": 8.04,
+   "fcf": 72764,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 58.2,
+   "op_margin": 32.11,
+   "net_margin": 28.6,
+   "fcf_margin": 20.79,
+   "pe": 23.21,
+   "ps": 6.64,
+   "ev_ebitda": 17.69,
+   "fcf_yield": 3.13,
+   "div_yield": 0.32,
+   "debt_equity": 0.09,
+   "debt_ebitda": 0.23,
+   "current_ratio": 1.84,
+   "quick_ratio": 1.66,
+   "roe": 32.91,
+   "roic": 40.64,
+   "payout": 7.35,
+   "buyback_yield": 2.16
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 402836,
+   "gross_profit": 240301,
+   "operating_income": 129039,
+   "net_income": 132170,
+   "eps": 10.8,
+   "fcf": 73266,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 59.65,
+   "op_margin": 32.03,
+   "net_margin": 32.81,
+   "fcf_margin": 18.19,
+   "pe": 28.61,
+   "ps": 9.39,
+   "ev_ebitda": 24.82,
+   "fcf_yield": 1.94,
+   "div_yield": 0.27,
+   "debt_equity": 0.16,
+   "debt_ebitda": 0.43,
+   "current_ratio": 2.01,
+   "quick_ratio": 1.85,
+   "roe": 35.7,
+   "roic": 34.91,
+   "payout": 7.6,
+   "buyback_yield": 1.74
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-09-30",
+   "revenue": 471098,
+   "gross_profit": 286698,
+   "operating_income": 156976,
+   "net_income": 235694,
+   "eps": 19.15,
+   "fcf": 19747,
+   "ocf": 179550,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 265100,
+   "lt_debt": "",
+   "equity": 677550,
+   "gross_margin": 60.86,
+   "op_margin": 33.32,
+   "net_margin": 50.03,
+   "fcf_margin": 4.19,
+   "pe": 15.44,
+   "ps": 7.72,
+   "ev_ebitda": 18.98,
+   "fcf_yield": 0.54,
+   "div_yield": 0.3,
+   "debt_equity": 0.22,
+   "debt_ebitda": 0.79,
+   "current_ratio": 2.79,
+   "quick_ratio": 2.51,
+   "roe": 44.29,
+   "roic": 23.79,
+   "payout": 4.59,
+   "buyback_yield": -0.33
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 127580,
+   "prev_label": "Consensus",
+   "prev": 127830,
+   "yoy_label": "T3 2025",
+   "yoy": 102350,
+   "good_when": "up"
+  },
+  {
+   "metric": "dont Google Cloud",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 30700,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 15150,
+   "good_when": "up"
+  },
+  {
+   "metric": "dont recherche et autres",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 63300,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat d'exploitation",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 40580,
+   "prev_label": "Consensus",
+   "prev": 43200,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 26170,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 34980,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action dilué",
+   "unit": "$",
+   "q_label": "T3 2026",
+   "q": 2.12,
+   "prev_label": "Consensus",
+   "prev": 3.0,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Gains ou pertes sur participations",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": -8660,
+   "prev_label": "T2 2026",
+   "prev": 99030,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Investissements",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 51400,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Cash-flow libre (environ)",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": -9000,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Microsoft",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 27.36,
+   "fwd_pe": 25.24,
+   "ps": 11.23,
+   "ev_sales": 11.43,
+   "ev_ebitda": 19.25,
+   "p_fcf": 64.89,
+   "fcf_yield": 1.54,
+   "div_yield": 0.75,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER recalculé au cours sur le bénéfice publié des 12 derniers mois)"
+  },
+  {
+   "company": "Alphabet",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 15.44,
+   "fwd_pe": 21.45,
+   "ps": 7.72,
+   "ev_sales": 7.47,
+   "ev_ebitda": 18.98,
+   "p_fcf": 184.14,
+   "fcf_yield": 0.54,
+   "div_yield": 0.3,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER recalculé au cours sur le bénéfice publié des 12 derniers mois)"
+  },
+  {
+   "company": "Amazon",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 21.56,
+   "fwd_pe": 26.97,
+   "ps": 3.62,
+   "ev_sales": 3.85,
+   "ev_ebitda": 16.73,
+   "p_fcf": "",
+   "fcf_yield": -1.63,
+   "div_yield": 0,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER recalculé au cours sur le bénéfice publié des 12 derniers mois)"
+  },
+  {
+   "company": "Meta",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 21.88,
+   "fwd_pe": 19.48,
+   "ps": 6.79,
+   "ev_sales": 6.92,
+   "ev_ebitda": 14.4,
+   "p_fcf": 57.26,
+   "fcf_yield": 1.74,
+   "div_yield": 0.33,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER recalculé au cours sur le bénéfice publié des 12 derniers mois)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 471098,
+   "rev_growth": 7.0,
+   "op_margin": 30.0,
+   "tax_rate": 17.0,
+   "da_pct": 11.0,
+   "capex_pct": 25.0,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 2.5,
+   "rationale": "Les réponses d'IA érodent la publicité sur la recherche : croissance de 7 % par an, marge de 30 % et investissements à 25 % du chiffre d'affaires."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 471098,
+   "rev_growth": 12.0,
+   "op_margin": 33.0,
+   "tax_rate": 17.0,
+   "da_pct": 12.0,
+   "capex_pct": 22.0,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 3.0,
+   "rationale": "Le cloud compense le ralentissement de la recherche : croissance de 12 % par an, marge de 33 % ; investissements ramenés de 34 % à environ 22 % du chiffre d'affaires en moyenne."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 471098,
+   "rev_growth": 16.0,
+   "op_margin": 36.0,
+   "tax_rate": 17.0,
+   "da_pct": 12.0,
+   "capex_pct": 18.0,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 8.0,
+   "terminal_g": 3.5,
+   "rationale": "Google Cloud, Gemini et les puces TPU deviennent un second pilier comparable à la recherche : croissance de 16 % par an et marge de 36 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 5,
+   "peer1": "Meta",
+   "peer1_score": 4,
+   "peer2": "Microsoft",
+   "peer2_score": 5,
+   "comment": "« Google » est devenu un verbe ; YouTube, Android, Chrome et Gemini touchent plusieurs milliards de personnes."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 3,
+   "peer1": "Meta",
+   "peer1_score": 3,
+   "peer2": "Microsoft",
+   "peer2_score": 5,
+   "comment": "Changer de moteur de recherche ne coûte rien à l'utilisateur ; l'avantage tient à l'habitude, aux accords de distribution et à la qualité."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 5,
+   "peer1": "Meta",
+   "peer1_score": 5,
+   "peer2": "Microsoft",
+   "peer2_score": 4,
+   "comment": "Données de recherche, annonceurs, créateurs YouTube et développeurs Android se renforcent mutuellement."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 4,
+   "peer1": "Meta",
+   "peer1_score": 4,
+   "peer2": "Microsoft",
+   "peer2_score": 4,
+   "comment": "Enchères publicitaires très efficaces ; la publicité sur la recherche a toutefois manqué les attentes au troisième trimestre."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 5,
+   "peer1": "Meta",
+   "peer1_score": 4,
+   "peer2": "Microsoft",
+   "peer2_score": 5,
+   "comment": "Android, Chrome et les accords de moteur par défaut ; ces accords sont contestés par la justice américaine."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 5,
+   "peer1": "Meta",
+   "peer1_score": 4,
+   "peer2": "Microsoft",
+   "peer2_score": 4,
+   "comment": "Modèles Gemini, puces TPU vendues à des tiers, DeepMind, Waymo."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 5,
+   "peer1": "Meta",
+   "peer1_score": 4,
+   "peer2": "Microsoft",
+   "peer2_score": 4,
+   "comment": "Ses propres puces réduisent le coût de calcul face aux concurrents qui achètent chez NVIDIA."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Le cloud explose, la recherche commence à fléchir",
+   "text": "Google Cloud a doublé son chiffre d'affaires (+103 %) grâce à l'IA et aux ventes de puces TPU, et Gemini compte un milliard d'utilisateurs. Mais la publicité sur la recherche a manqué les attentes, ce que le marché lit comme un premier signe d'érosion par les réponses d'IA, et les investissements (51 Md$ en un trimestre) ont rendu le cash-flow libre négatif. Le titre a perdu environ 28 % depuis son record de mai (408,61 $). À 21 fois le bénéfice attendu, il n'est pas cher, mais la thèse dépend de la vitesse à laquelle le cloud compense la recherche.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Google Cloud double",
+   "text": "30,7 Md$ de chiffre d'affaires au troisième trimestre (+103 %), avec un résultat d'exploitation plus que triplé.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (28 oct. 2026) ; SiliconANGLE, Kaohoon, 24/7 Wall St., IBTimes, AP"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une adoption massive de Gemini",
+   "text": "L'application Gemini a atteint un milliard d'utilisateurs, le produit à la croissance la plus rapide de l'histoire de Google ; le groupe affiche un rythme annuel de 500 Md$ de chiffre d'affaires.",
+   "status": "Annonce de la direction",
+   "source": "AP (28 oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une trésorerie nette considérable",
+   "text": "265 Md$ de trésorerie pour 150 Md$ de dette, sans compter les participations dans SpaceX et Anthropic.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios) ; Kaohoon"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation modérée",
+   "text": "Environ 21 fois le bénéfice attendu et 19 fois l'EBITDA.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un trimestre manqué",
+   "text": "Bénéfice ajusté par action de 2,67 $ contre 3,02 $ attendus, résultat d'exploitation de 40,6 Md$ contre 43,2 Md$ ; première double déception en près de quatre ans.",
+   "status": "Fait confirmé",
+   "source": "SiliconANGLE ; Kaohoon (oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "La recherche ralentit",
+   "text": "Publicité sur la recherche +12 %, sous les attentes : la presse y voit le premier signe concret que l'IA grignote le cœur du métier.",
+   "status": "Point de vigilance",
+   "source": "investinglive.com (oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un cash-flow libre négatif",
+   "text": "Environ −9 Md$ au troisième trimestre, deuxième trimestre consécutif de consommation de trésorerie ; la direction annonce des investissements nettement plus élevés en 2027.",
+   "status": "Fait confirmé",
+   "source": "Conférence du T3 2026 (28 oct. 2026) ; investinglive.com, Jawlah"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un bénéfice publié très volatil",
+   "text": "Les variations de valeur des participations (+99 Md$ au deuxième trimestre, −8,7 Md$ au troisième) brouillent la lecture du résultat.",
+   "status": "Fait confirmé",
+   "source": "Kaohoon (oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Érosion de la recherche par l'IA",
+   "text": "Si les assistants d'IA remplacent la recherche classique, la publicité, qui reste la principale source de profit, pourrait reculer.",
+   "status": "Risque significatif",
+   "source": "investinglive.com (oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Rentabilité des investissements",
+   "text": "Plus de 150 Md$ d'investissements par an, en hausse en 2027 : le retour dépend de la croissance du cloud et des ventes de puces.",
+   "status": "Risque significatif",
+   "source": "Conférence du T3 2026 (28 oct. 2026) ; investinglive.com, Jawlah"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Procès antitrust",
+   "text": "Les procédures américaines et européennes sur la recherche et la publicité peuvent imposer des changements de pratiques ou des amendes.",
+   "status": "Risque significatif",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Valeur des participations",
+   "text": "SpaceX et Anthropic sont réévaluées chaque trimestre : le bénéfice publié peut chuter sans lien avec l'activité.",
+   "status": "Risque modéré",
+   "source": "IBTimes (oct. 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires presque doublé depuis 2021",
+   "text": "258 Md$ en 2021, 403 Md$ en 2025 et 471 Md$ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge d'exploitation en hausse",
+   "text": "31 % en 2021, 26 % en 2022, puis 32 % en 2024-2025 et 33 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre effondré",
+   "text": "Entre 60 et 73 Md$ par an de 2021 à 2025, 20 Md$ sur 12 mois : 160 Md$ d'investissements pour 180 Md$ de cash-flow d'exploitation.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des rachats qui se sont arrêtés",
+   "text": "Le nombre d'actions baissait de 2 à 3 % par an jusqu'en 2025 ; il augmente légèrement sur 12 mois (+0,3 %).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La vraie tendance de la recherche",
+   "text": "Le ralentissement vient-il de l'IA, de la conjoncture ou d'effets de change ?",
+   "status": "À creuser",
+   "source": "Conférence du T3 2026 (28 oct. 2026) ; investinglive.com, Jawlah"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les ventes de puces TPU",
+   "text": "Quelle part de la croissance du cloud vient des ventes de systèmes TPU, plus irrégulières ?",
+   "status": "À creuser",
+   "source": "24/7 Wall St. (oct. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La valeur des participations",
+   "text": "Combien valent aujourd'hui les parts dans SpaceX et Anthropic, et comment les comptes les intègrent-ils ?",
+   "status": "À creuser",
+   "source": "Kaohoon (oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Bénéfice publié non représentatif",
+   "text": "Le bénéfice des 12 derniers mois dépasse le résultat d'exploitation de 79 Md$ grâce aux réévaluations.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Trésorerie consommée",
+   "text": "Deux trimestres consécutifs de cash-flow libre négatif.",
+   "status": "Fait confirmé",
+   "source": "investinglive.com (oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dette en hausse",
+   "text": "Dette de 150 Md$, soit 0,8 fois l'EBITDA, contre 0,2 à 0,4 fois de 2021 à 2025.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Peu chère sur le bénéfice attendu, chère sur le cash-flow",
+   "text": "À 295,77 $, Alphabet vaut environ 21 fois le bénéfice attendu et 19 fois l'EBITDA, des niveaux proches de sa moyenne de 2021 à 2024. Le rendement de cash-flow libre (0,5 %) est en revanche très bas. Le scénario central du modèle d'actualisation est sous le cours, mais il ne compte pas la valeur des participations (SpaceX, Anthropic).",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Meta est un peu moins chère (19,5 fois le bénéfice attendu), Microsoft (25 fois) et Amazon (27 fois) plus chers.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Objectif moyen d'environ 400 $ ; ce sont des opinions, pas des prévisions fiables.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats du quatrième trimestre, début février 2027",
+   "text": "Ils donneront le budget d'investissements 2027, annoncé en forte hausse.",
+   "status": "Prochaine échéance",
+   "source": "Conférence du T3 2026 (28 oct. 2026) ; investinglive.com, Jawlah"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Tendance de la publicité sur la recherche",
+   "text": "Un retour au-dessus des attentes rassurerait sur l'effet de l'IA.",
+   "status": "Non intégré",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une baisse de la publicité sur la recherche ou un ralentissement du cloud alors que les investissements continuent de monter.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Un « trimestre solide », un rythme de 500 Md$ de chiffre d'affaires annuel et Gemini à un milliard d'utilisateurs.",
+   "status": "",
+   "source": "AP (28 oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Investissements 2027 nettement plus élevés qu'en 2026 ; détails promis avec les résultats du quatrième trimestre.",
+   "status": "",
+   "source": "Conférence du T3 2026 (28 oct. 2026) ; investinglive.com, Jawlah"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Google Cloud (infrastructure d'IA, solutions, puces TPU), Gemini, YouTube.",
+   "status": "",
+   "source": "Résultats du T3 2026 (28 oct. 2026) ; SiliconANGLE, Kaohoon, 24/7 Wall St., IBTimes, AP"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Pertes sur participations et poids des investissements sur le cash-flow.",
+   "status": "",
+   "source": "Conférence du T3 2026 (28 oct. 2026) ; investinglive.com, Jawlah"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Optimiste sur l'IA, prudent sur les dépenses ; lecture à partir de résumés.",
+   "status": "",
+   "source": "Conférence du T3 2026 (28 oct. 2026) ; investinglive.com, Jawlah"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats du quatrième trimestre début février 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Transactions d'initiés",
+   "text": "Les achats et ventes récents des dirigeants n'ont pas été vérifiés pour cette fiche.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Fondateurs",
+   "text": "Les initiés, dont les fondateurs, détiennent environ 10 % du capital et contrôlent la majorité des droits de vote via les actions de classe B.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Le cloud garde une croissance supérieure à 50 %, la recherche résiste grâce aux formats d'IA et les investissements se stabilisent.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 10 à 13 % par an ; le cloud compense le ralentissement de la recherche, les investissements reculent lentement en proportion des ventes.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "La recherche décline, les investissements pèsent sur les marges et une décision antitrust réduit les accords de distribution.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Publicité sur la recherche",
+   "text": "+12 % au troisième trimestre, sous les attentes.",
+   "status": "",
+   "source": "Résultats du T3 2026 (28 oct. 2026) ; SiliconANGLE, Kaohoon, 24/7 Wall St., IBTimes, AP"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Google Cloud",
+   "text": "+103 % : la croissance doit rester très forte pour justifier les investissements.",
+   "status": "",
+   "source": "Résultats du T3 2026 (28 oct. 2026) ; SiliconANGLE, Kaohoon, 24/7 Wall St., IBTimes, AP"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cash-flow libre",
+   "text": "Négatif depuis deux trimestres.",
+   "status": "",
+   "source": "Conférence du T3 2026 (28 oct. 2026) ; investinglive.com, Jawlah"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Investissements 2027",
+   "text": "Annoncés en forte hausse ; montant attendu en février.",
+   "status": "",
+   "source": "Conférence du T3 2026 (28 oct. 2026) ; investinglive.com, Jawlah"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la recherche réaccélère et le cash-flow libre redevient nettement positif dès 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "la publicité sur la recherche recule pendant plusieurs trimestres.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage large, mais attaqué sur son cœur",
+   "text": "Données, distribution, puces maison et modèles d'IA donnent à Alphabet une position unique. La faiblesse est que la recherche, sa principale source de profit, a des coûts de changement nuls pour l'utilisateur.",
+   "status": "Opinion de l'analyse",
+   "source": "Résultats du T3 2026 (28 oct. 2026) ; SiliconANGLE, Kaohoon, 24/7 Wall St., IBTimes, AP"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Investissements normalisés",
+   "text": "Les investissements représentent 34 % du chiffre d'affaires sur 12 mois ; le modèle suppose qu'ils reculent à 18-25 % en moyenne. C'est l'hypothèse la plus déterminante.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Trésorerie nette retenue",
+   "text": "Environ 115 Md$ de trésorerie nette ; les participations dans SpaceX et Anthropic ne sont pas ajoutées, ce qui sous-estime la valeur.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Lecture",
+   "text": "Le modèle donne environ 89 $, 192 $ et 367 $ par action : le cours actuel est entre les scénarios central et optimiste. Ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

@@ -1,0 +1,1025 @@
+{
+ "company": {
+  "ticker": "SGN",
+  "name": "Sygnity",
+  "initials": "SY",
+  "listing": "Bourse de Varsovie : SGN",
+  "currency": "PLN",
+  "symbol": "zł",
+  "as_of": "Novembre 2026",
+  "country": "Pologne",
+  "tag": "Hors PEA (Pologne)",
+  "sector": "Logiciels pour banques, administrations et énergie",
+  "price_basis": "Historique très incomplet, en zlotys : une douzaine de cours relevés sur stockanalysis.com et Google Finance depuis septembre 2022 ; le point d'octobre 2025 est déduit de la variation sur 52 semaines. Le dernier point est la clôture du 13 novembre 2026 (92,50 zł, stockanalysis.com). Le RSI, le MACD et le score de fenêtre d'entrée ne sont pas fiables pour cette valeur.",
+  "shares_m": 22.76,
+  "net_debt_m": -215,
+  "verdict": "Positif prudent",
+  "verdict_line": "Croissance et marges impressionnantes, mais un flottant réduit et une valorisation déjà élevée",
+  "fund_note": "Montants en millions de zlotys. L'exercice se terminait fin septembre jusqu'en 2023, puis fin décembre : la ligne 2022 couvre octobre 2021 à septembre 2022. La ligne « 12 mois » couvre octobre 2025 à septembre 2026 pour le chiffre d'affaires et les résultats (rapport du 3e trimestre publié le 10 novembre 2026), avec les multiples recalculés au cours de 92,50 zł ; la marge brute, l'EBITDA et le cash-flow libre sont encore ceux des 12 mois à fin juin. Sygnity ne verse pas de dividende. La trésorerie nette retenue (215 M zł) est celle de stockanalysis.com fin octobre 2026."
+ },
+ "prices": [
+  {
+   "date": "2022-09-01",
+   "close": 22.1
+  },
+  {
+   "date": "2023-09-01",
+   "close": 30.0
+  },
+  {
+   "date": "2023-12-01",
+   "close": 41.8
+  },
+  {
+   "date": "2024-12-01",
+   "close": 69.4
+  },
+  {
+   "date": "2025-01-01",
+   "close": 63.4
+  },
+  {
+   "date": "2025-10-01",
+   "close": 100.0
+  },
+  {
+   "date": "2025-12-01",
+   "close": 89.2
+  },
+  {
+   "date": "2026-05-01",
+   "close": 79.5
+  },
+  {
+   "date": "2026-06-01",
+   "close": 76.4
+  },
+  {
+   "date": "2026-07-01",
+   "close": 73.0
+  },
+  {
+   "date": "2026-10-01",
+   "close": 90.9
+  },
+  {
+   "date": "2026-11-01",
+   "close": 92.5
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2022",
+   "period_end": "2022-09-30",
+   "revenue": 211.6,
+   "gross_profit": 60.4,
+   "operating_income": 25.17,
+   "net_income": 26.97,
+   "eps": 1.19,
+   "fcf": 41.59,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 28.54,
+   "op_margin": 11.9,
+   "net_margin": 12.74,
+   "fcf_margin": 19.66,
+   "pe": 18.61,
+   "ps": 2.37,
+   "ev_ebitda": 17.78,
+   "fcf_yield": 8.28,
+   "div_yield": 0,
+   "debt_equity": 0.27,
+   "debt_ebitda": "",
+   "current_ratio": 1.1,
+   "quick_ratio": "",
+   "roe": 17.35,
+   "roic": 13.79,
+   "payout": 0,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 232.96,
+   "gross_profit": 80.16,
+   "operating_income": 42.31,
+   "net_income": 39.95,
+   "eps": 1.76,
+   "fcf": 76.0,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 34.41,
+   "op_margin": 18.16,
+   "net_margin": 17.15,
+   "fcf_margin": 32.62,
+   "pe": 23.8,
+   "ps": 4.08,
+   "ev_ebitda": 19.5,
+   "fcf_yield": 7.99,
+   "div_yield": 0,
+   "debt_equity": 0.13,
+   "debt_ebitda": "",
+   "current_ratio": 1.67,
+   "quick_ratio": "",
+   "roe": "",
+   "roic": 25.71,
+   "payout": 0,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 293.19,
+   "gross_profit": 118.12,
+   "operating_income": 63.73,
+   "net_income": 60.46,
+   "eps": 2.66,
+   "fcf": 81.06,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 40.29,
+   "op_margin": 21.74,
+   "net_margin": 20.62,
+   "fcf_margin": 27.65,
+   "pe": 26.09,
+   "ps": 5.38,
+   "ev_ebitda": 20.39,
+   "fcf_yield": 5.14,
+   "div_yield": 0,
+   "debt_equity": 0.07,
+   "debt_ebitda": "",
+   "current_ratio": 1.67,
+   "quick_ratio": "",
+   "roe": 23.98,
+   "roic": 34.84,
+   "payout": 0,
+   "buyback_yield": ""
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 350.26,
+   "gross_profit": 162.83,
+   "operating_income": 89.7,
+   "net_income": 77.26,
+   "eps": 3.4,
+   "fcf": 112.96,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 46.49,
+   "op_margin": 25.61,
+   "net_margin": 22.06,
+   "fcf_margin": 32.25,
+   "pe": 26.25,
+   "ps": 5.79,
+   "ev_ebitda": 18.87,
+   "fcf_yield": 5.57,
+   "div_yield": 0,
+   "debt_equity": 0.03,
+   "debt_ebitda": "",
+   "current_ratio": 1.92,
+   "quick_ratio": "",
+   "roe": 23.87,
+   "roic": 42.59,
+   "payout": 0,
+   "buyback_yield": ""
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-09-30",
+   "revenue": 443.51,
+   "gross_profit": "",
+   "operating_income": 119.62,
+   "net_income": 104.55,
+   "eps": 4.6,
+   "fcf": 125.36,
+   "ocf": "",
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 26.97,
+   "net_margin": 23.57,
+   "fcf_margin": 30.93,
+   "pe": 20.11,
+   "ps": 4.75,
+   "ev_ebitda": 15.98,
+   "fcf_yield": 5.95,
+   "div_yield": 0,
+   "debt_equity": 0.02,
+   "debt_ebitda": "",
+   "current_ratio": 2.37,
+   "quick_ratio": "",
+   "roe": 25.75,
+   "roic": 47.84,
+   "payout": 0,
+   "buyback_yield": ""
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires du trimestre",
+   "unit": "M zł",
+   "q_label": "T3 2026",
+   "q": 122.9,
+   "prev_label": "T2 2026",
+   "prev": 111.5,
+   "yoy_label": "T3 2025",
+   "yoy": 84.6,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel du trimestre",
+   "unit": "M zł",
+   "q_label": "T3 2026",
+   "q": 35.3,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 21.8,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net du trimestre",
+   "unit": "M zł",
+   "q_label": "T3 2026",
+   "q": 29.7,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 18.0,
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires sur 9 mois",
+   "unit": "M zł",
+   "q_label": "9 mois 2026",
+   "q": 336.3,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 243.0,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net sur 9 mois",
+   "unit": "M zł",
+   "q_label": "9 mois 2026",
+   "q": 75.9,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 48.6,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action sur 9 mois",
+   "unit": "zł",
+   "q_label": "9 mois 2026",
+   "q": 3.33,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 2.14,
+   "good_when": "up"
+  },
+  {
+   "metric": "Flux de trésorerie d'exploitation sur 9 mois",
+   "unit": "M zł",
+   "q_label": "9 mois 2026",
+   "q": 108.1,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "9 mois 2025",
+   "yoy": 62.0,
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires du semestre",
+   "unit": "M zł",
+   "q_label": "S1 2026",
+   "q": 213.4,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 158.4,
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA du semestre",
+   "unit": "M zł",
+   "q_label": "S1 2026",
+   "q": 62.6,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 43.8,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel du semestre",
+   "unit": "M zł",
+   "q_label": "S1 2026",
+   "q": 53.8,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 37.3,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net du semestre",
+   "unit": "M zł",
+   "q_label": "S1 2026",
+   "q": 46.2,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 30.6,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action du semestre",
+   "unit": "zł",
+   "q_label": "S1 2026",
+   "q": 2.04,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 1.35,
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge brute",
+   "unit": "%",
+   "q_label": "S1 2026",
+   "q": 48.5,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 48.2,
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Sygnity",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 20.11,
+   "fwd_pe": "",
+   "ps": 4.75,
+   "ev_sales": 4.26,
+   "ev_ebitda": 15.98,
+   "p_fcf": 16.79,
+   "fcf_yield": 5.95,
+   "div_yield": 0,
+   "source": "calcul de cette analyse (cours du 13 nov. 2026, résultats des 12 mois à fin septembre, EBITDA et cash-flow libre à fin juin, trésorerie nette fin octobre)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 443.51,
+   "rev_growth": 5.0,
+   "op_margin": 20.0,
+   "tax_rate": 19.0,
+   "da_pct": 3.0,
+   "capex_pct": 2.0,
+   "nwc_pct": 15.0,
+   "other_pct": 0.0,
+   "wacc": 10.5,
+   "terminal_g": 3.0,
+   "rationale": "Fin du cycle de gros contrats publics et bancaires : croissance de 5 % par an et marge opérationnelle de 20 %, sous le niveau actuel (26 %)."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 443.51,
+   "rev_growth": 12.0,
+   "op_margin": 25.0,
+   "tax_rate": 19.0,
+   "da_pct": 3.0,
+   "capex_pct": 2.0,
+   "nwc_pct": 15.0,
+   "other_pct": 0.0,
+   "wacc": 10.0,
+   "terminal_g": 3.5,
+   "rationale": "Croissance de 12 % par an, en ralentissement par rapport aux 35 % du 1er semestre 2026, et marge opérationnelle de 25 %, proche de 2025 ; taux d'actualisation de 10 % en zlotys."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 443.51,
+   "rev_growth": 18.0,
+   "op_margin": 27.0,
+   "tax_rate": 19.0,
+   "da_pct": 3.0,
+   "capex_pct": 2.0,
+   "nwc_pct": 15.0,
+   "other_pct": 0.0,
+   "wacc": 9.5,
+   "terminal_g": 4.0,
+   "rationale": "Les contrats signés dans l'énergie, la santé et la banque prolongent la forte croissance : 18 % par an et marge de 27 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Coûts de changement",
+   "score": 5,
+   "peer1": "Asseco Poland",
+   "peer1_score": 5,
+   "peer2": "Comarch",
+   "peer2_score": 4,
+   "comment": "Les systèmes de cœur bancaire et des administrations sont très difficiles à remplacer."
+  },
+  {
+   "dimension": "Connaissance des clients",
+   "score": 4,
+   "peer1": "Asseco Poland",
+   "peer1_score": 5,
+   "peer2": "Comarch",
+   "peer2_score": 4,
+   "comment": "Relations anciennes avec les banques, l'administration et les distributeurs d'énergie polonais."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 1,
+   "peer1": "Asseco Poland",
+   "peer1_score": 1,
+   "peer2": "Comarch",
+   "peer2_score": 1,
+   "comment": "Aucun effet de réseau."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 3,
+   "peer1": "Asseco Poland",
+   "peer1_score": 3,
+   "peer2": "Comarch",
+   "peer2_score": 3,
+   "comment": "Les marchés publics se gagnent souvent sur appel d'offres."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 4,
+   "peer1": "Asseco Poland",
+   "peer1_score": 4,
+   "peer2": "Comarch",
+   "peer2_score": 4,
+   "comment": "Logiciels propres, dont les revenus de maintenance sont récurrents."
+  },
+  {
+   "dimension": "Échelle",
+   "score": 2,
+   "peer1": "Asseco Poland",
+   "peer1_score": 5,
+   "peer2": "Comarch",
+   "peer2_score": 4,
+   "comment": "Petite taille (environ 400 M zł de ventes) face aux leaders polonais."
+  },
+  {
+   "dimension": "Actionnaire industriel",
+   "score": 4,
+   "peer1": "Asseco Poland",
+   "peer1_score": 3,
+   "peer2": "Comarch",
+   "peer2_score": 3,
+   "comment": "Contrôle par TSS Europe, filiale du groupe canadien Constellation Software, spécialiste des logiciels de niche."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Un éditeur de logiciels polonais en pleine accélération",
+   "text": "Sygnity a presque doublé son chiffre d'affaires depuis 2022 et triplé sa marge opérationnelle, passée de 12 % à 26 %. Sur les neuf premiers mois de 2026, les ventes progressent de 38 % et le bénéfice de 56 %, avec une trésorerie nette d'environ 215 M zł. Au cours de 92,50 zł, le titre se paie environ 20 fois les bénéfices, un prix correct pour cette croissance, mais le flottant est très réduit (contrôle par TSS Europe, groupe Constellation Software) et la qualité de la croissance récente pose question.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une croissance très forte",
+   "text": "Chiffre d'affaires de 122,9 M zł au 3e trimestre 2026 (+45 %) et de 336,3 M zł sur neuf mois (+38 %) ; résultat net de 75,9 M zł sur neuf mois (+56 %).",
+   "status": "Fait confirmé",
+   "source": "Rapport du 3e trimestre 2026 (10 nov. 2026) ; money.pl, stockanalysis.com"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des marges en forte hausse",
+   "text": "Marge opérationnelle de 11,9 % sur l'exercice 2022 à 25,6 % en 2025 et 27,0 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une trésorerie nette",
+   "text": "Environ 215 M zł de trésorerie nette, près de 10 % de la capitalisation.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une rentabilité des capitaux exceptionnelle",
+   "text": "ROIC de 48 % et rendement des capitaux propres de 26 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un cash-flow libre supérieur au bénéfice",
+   "text": "Cash-flow libre de 125 M zł sur les 12 mois à fin juin pour 93 M zł de bénéfice net ; flux d'exploitation de 108 M zł sur les neuf premiers mois de 2026 (62 M zł un an plus tôt).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une croissance difficile à lire",
+   "text": "Les revenus comptabilisés à l'avancement ont été multipliés par 2,3 au 2e trimestre 2026 sans explication détaillée de la société, selon l'analyse de SII.",
+   "status": "Fait confirmé",
+   "source": "Analyse SII (sept. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un flottant très réduit",
+   "text": "Environ 4 millions d'actions sur 22,8 millions seulement circulent librement : liquidité faible et cours volatil.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des coûts commerciaux en forte hausse",
+   "text": "Frais de vente en hausse de 86 % et frais généraux de 31 % au 1er semestre 2026, plus vite que les ventes.",
+   "status": "Fait confirmé",
+   "source": "Analyse SII (sept. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Pas de dividende",
+   "text": "Sygnity n'a pas d'historique de dividende ; le cash s'accumule ou sert aux acquisitions.",
+   "status": "Fait confirmé",
+   "source": "Simply Wall St"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Dépendance aux grands contrats",
+   "text": "Banques, administrations et distributeurs d'énergie polonais : la fin d'un grand contrat pèserait lourd.",
+   "status": "Risque significatif",
+   "source": "Résultats du 1er trimestre 2026 (mai 2026) ; Inwestycje.pl"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Actionnaire de contrôle",
+   "text": "TSS Europe contrôle le capital ; les minoritaires dépendent de ses décisions (retrait de la cote, dividende, acquisitions).",
+   "status": "Risque significatif",
+   "source": "Biznesradar"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Litiges",
+   "text": "La société mentionne des litiges en cours dans sa présentation semestrielle.",
+   "status": "Risque modéré",
+   "source": "Quartr (sept. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Change",
+   "text": "Pour un investisseur en euros, le cours dépend aussi du zloty.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Concurrence",
+   "text": "Asseco Poland et Comarch dominent le marché polonais des logiciels.",
+   "status": "Risque modéré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires en forte croissance",
+   "text": "211,6 M zł sur l'exercice 2022, 293 M zł en 2024, 350 M zł en 2025 et 405 M zł sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge brute en hausse",
+   "text": "De 28,5 % en 2022 à 47,9 % sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bénéfice multiplié par 3,4",
+   "text": "Bénéfice par action de 1,19 zł en 2022 à 4,09 zł sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une dette quasi nulle",
+   "text": "Rapport dette sur capitaux propres de 0,02.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un changement d'exercice",
+   "text": "Exercice clos fin septembre jusqu'en 2023, puis fin décembre : les comparaisons anciennes sont approximatives.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La structure des revenus",
+   "text": "Part des revenus récurrents (maintenance, licences) et des projets ponctuels.",
+   "status": "À creuser",
+   "source": "Analyse SII (sept. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les litiges",
+   "text": "Nature et montants en jeu.",
+   "status": "À creuser",
+   "source": "Quartr"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les intentions de TSS Europe",
+   "text": "Offre de retrait de la cote, distribution de la trésorerie ou acquisitions ?",
+   "status": "À creuser",
+   "source": "Biznesradar"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le taux d'imposition",
+   "text": "La baisse du taux effectif d'impôt explique une partie de la hausse du bénéfice net au 1er semestre 2026.",
+   "status": "À creuser",
+   "source": "Analyse SII (sept. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Croissance peu expliquée",
+   "text": "Revenus à l'avancement en forte hausse au 2e trimestre 2026, sans détail fourni par la société.",
+   "status": "Point de vigilance",
+   "source": "Analyse SII (sept. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Effet fiscal",
+   "text": "Une partie de la hausse du bénéfice net vient d'un taux d'impôt plus faible.",
+   "status": "Point de vigilance",
+   "source": "Analyse SII (sept. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Faible liquidité",
+   "text": "Volumes d'échanges réduits : il peut être difficile d'acheter ou de vendre sans faire bouger le cours.",
+   "status": "Point de vigilance",
+   "source": "Google Finance ; stockanalysis.com"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Historique boursier incomplet",
+   "text": "Série de cours reconstituée à partir de quelques points.",
+   "status": "Donnée à relativiser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Transactions des dirigeants",
+   "text": "Déclarations de transactions des dirigeants en janvier et mai 2026, non détaillées ici.",
+   "status": "Non vérifié",
+   "source": "Site Sygnity"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Un prix correct pour une croissance forte",
+   "text": "Au cours de 92,50 zł, Sygnity vaut environ 2,1 Md zł et 1,9 Md zł hors trésorerie, soit 20 fois les bénéfices des 12 derniers mois et 16 fois l'EBITDA (à fin juin), avec un rendement de cash-flow libre de 6,0 %. Le scénario central de cette analyse (croissance de 12 % par an) donne environ 96 zł, proche du cours ; il faut une croissance de 18 % par an pour justifier plus de 140 zł.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Historique",
+   "text": "Le PER oscille entre 19 et 26 depuis 2022 : le cours a suivi les bénéfices.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Pas de comparaison chiffrée récente avec Asseco Poland ou Comarch dans cette analyse.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Cash",
+   "text": "La trésorerie nette représente environ 9,5 zł par action.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels 2026, vers mars 2027 (date approximative)",
+   "text": "Le 3e trimestre (publié le 10 novembre 2026) a confirmé la croissance ; reste à voir le 4e trimestre.",
+   "status": "Prochaine échéance",
+   "source": "Rapport du 3e trimestre 2026 (10 nov. 2026) ; money.pl, stockanalysis.com"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Nouveaux contrats",
+   "text": "Énergie (PGE Dystrybucja), santé, banques.",
+   "status": "Partiellement intégré",
+   "source": "Biznesradar"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Décisions de TSS Europe",
+   "text": "Offre de rachat des minoritaires ou distribution de trésorerie.",
+   "status": "Prochaine échéance",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Acquisitions",
+   "text": "La trésorerie permet des rachats ciblés, dans la logique du groupe Constellation.",
+   "status": "Partiellement intégré",
+   "source": "Quartr"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une forte baisse des ventes au 4e trimestre ou en 2027, signe que 2026 était exceptionnel.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Forte croissance des ventes et des bénéfices, nouveaux contrats dans la banque, le public, la santé et les services publics.",
+   "status": "",
+   "source": "Quartr"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Pas de prévision chiffrée publiée.",
+   "status": "Non publié",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Logiciels pour la banque, l'administration, la santé et l'énergie ; acquisitions.",
+   "status": "",
+   "source": "Quartr"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Tensions géopolitiques (Ukraine, Moyen-Orient) et litiges en cours.",
+   "status": "",
+   "source": "Quartr"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Pas de détail sur la structure des revenus du 2e trimestre.",
+   "status": "Non publié",
+   "source": "Analyse SII (sept. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant ; lecture à partir de résumés de presse.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels 2026, vers mars 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "TSS Europe",
+   "text": "Les deux principaux actionnaires historiques (51,92 %) avaient apporté leurs titres à l'offre de TSS Europe ; le flottant n'est plus que d'environ 18 %.",
+   "status": "Fait confirmé",
+   "source": "Biznesradar ; stockanalysis.com"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Dirigeants",
+   "text": "Les dirigeants détiennent de petites participations (moins de 0,1 % chacun).",
+   "status": "Fait confirmé",
+   "source": "Simply Wall St"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Transactions récentes",
+   "text": "Déclarations de transactions de dirigeants en janvier et mai 2026, non détaillées ici.",
+   "status": "Non vérifié",
+   "source": "Site Sygnity"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "L'actionnaire majoritaire peut décider seul d'un retrait de la cote, à un prix qui ne conviendrait pas forcément aux minoritaires.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Croissance de 18 % par an : environ 145 zł.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 12 % par an et marge stable : environ 96 zł.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Fin du cycle de gros contrats : environ 53 zł.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Croissance du chiffre d'affaires",
+   "text": "+35 % au 1er semestre 2026.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (30 juil. et sept. 2026) ; Biznesradar, Inwestycje.pl"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Marge opérationnelle",
+   "text": "26 % sur 12 mois.",
+   "status": "",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Trésorerie nette",
+   "text": "Environ 215 M zł.",
+   "status": "",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Revenus à l'avancement",
+   "text": "49,5 M zł au 2e trimestre 2026.",
+   "status": "",
+   "source": "Analyse SII (sept. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Litiges",
+   "text": "Évolution des procédures en cours.",
+   "status": "",
+   "source": "Quartr"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la croissance reste au-dessus de 20 % en 2027 avec des marges stables.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "le chiffre d'affaires baisse au second semestre 2026 ou que les litiges entraînent des provisions importantes.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Des clients captifs, une petite taille",
+   "text": "Les logiciels de cœur de métier pour les banques et l'administration créent des coûts de changement très élevés, et l'appartenance au groupe Constellation apporte une discipline de gestion. Mais Sygnity reste petit face à Asseco et Comarch.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Trésorerie nette",
+   "text": "La valorisation ajoute environ 215 M zł de trésorerie nette.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Taux en zlotys",
+   "text": "Taux d'actualisation de 9,5 à 10,5 % pour une petite valeur polonaise.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Résultat",
+   "text": "Environ 57 zł (pessimiste), 96 zł (central) et 145 zł (optimiste) par action, contre 92,50 zł de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

@@ -1,0 +1,1061 @@
+{
+ "company": {
+  "ticker": "RBT",
+  "name": "Robertet",
+  "initials": "RB",
+  "listing": "Euronext Paris : RBT",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "France",
+  "tag": "Éligible PEA et PEA-PME",
+  "sector": "Arômes, parfums et ingrédients naturels",
+  "price_basis": "Historique incomplet : aucune série mensuelle complète n'était accessible. Les cours de fin d'année 2015-2025 sont reconstitués à partir des variations annuelles publiées par MarketScreener (valeurs arrondies) ; s'y ajoutent des clôtures datées de 2025-2026 relevées dans la presse et les clôtures de septembre-octobre 2026 d'ABC Bourse. Le dernier point est la clôture du 13 novembre 2026 (831 €, ABC Bourse). La tendance de long terme reste lisible, mais le RSI et le score de fenêtre d'entrée sont peu fiables pour cette valeur.",
+  "shares_m": 2.169,
+  "net_debt_m": 79.7,
+  "verdict": "Neutre",
+  "verdict_line": "Belle entreprise rentable, mais une croissance qui ralentit et une valorisation déjà correcte",
+  "fund_note": "Exercices civils. La ligne « 12 mois » couvre juillet 2025 à juin 2026, avec les multiples recalculés au cours de 831 €. Le nombre de titres (2,169 M) additionne les actions et les certificats d'investissement, qui reçoivent le même dividende. Les données annuelles viennent de stockanalysis.com ; le résultat opérationnel y est calculé différemment de l'EBITDA courant publié par le groupe (174 M€ en 2025)."
+ },
+ "prices": [
+  {
+   "date": "2015-12-01",
+   "close": 320
+  },
+  {
+   "date": "2016-12-01",
+   "close": 340
+  },
+  {
+   "date": "2017-12-01",
+   "close": 405
+  },
+  {
+   "date": "2018-12-01",
+   "close": 514
+  },
+  {
+   "date": "2019-12-01",
+   "close": 906
+  },
+  {
+   "date": "2020-12-01",
+   "close": 905
+  },
+  {
+   "date": "2021-12-01",
+   "close": 975
+  },
+  {
+   "date": "2022-12-01",
+   "close": 837
+  },
+  {
+   "date": "2023-12-01",
+   "close": 830
+  },
+  {
+   "date": "2024-12-01",
+   "close": 848
+  },
+  {
+   "date": "2025-11-01",
+   "close": 908
+  },
+  {
+   "date": "2025-12-01",
+   "close": 878
+  },
+  {
+   "date": "2026-02-01",
+   "close": 860
+  },
+  {
+   "date": "2026-04-01",
+   "close": 813
+  },
+  {
+   "date": "2026-06-01",
+   "close": 816
+  },
+  {
+   "date": "2026-07-01",
+   "close": 796
+  },
+  {
+   "date": "2026-08-01",
+   "close": 795
+  },
+  {
+   "date": "2026-09-01",
+   "close": 744
+  },
+  {
+   "date": "2026-10-01",
+   "close": 795
+  },
+  {
+   "date": "2026-11-01",
+   "close": 831
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 606.09,
+   "gross_profit": 336.89,
+   "operating_income": 93.59,
+   "net_income": 71.71,
+   "eps": 31.0,
+   "fcf": 64.34,
+   "ocf": 85.12,
+   "dividends_paid": 12.95,
+   "buybacks": 0,
+   "cash": 190.01,
+   "lt_debt": 46.9,
+   "equity": 545.9,
+   "gross_margin": 55.58,
+   "op_margin": 15.44,
+   "net_margin": 11.83,
+   "fcf_margin": 10.62,
+   "pe": 31.32,
+   "ps": 3.71,
+   "ev_ebitda": 19.82,
+   "fcf_yield": 2.86,
+   "div_yield": 0.82,
+   "debt_equity": 0.21,
+   "debt_ebitda": 0.98,
+   "current_ratio": 3.33,
+   "quick_ratio": 2.06,
+   "roe": 14.05,
+   "roic": 16.14,
+   "payout": 18.05,
+   "buyback_yield": -0.04
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 703.08,
+   "gross_profit": 373.4,
+   "operating_income": 102.36,
+   "net_income": 76.02,
+   "eps": 36.41,
+   "fcf": 24.0,
+   "ocf": 46.76,
+   "dividends_paid": 18.5,
+   "buybacks": 204.05,
+   "cash": 128.06,
+   "lt_debt": 229.75,
+   "equity": 415.79,
+   "gross_margin": 53.11,
+   "op_margin": 14.56,
+   "net_margin": 10.81,
+   "fcf_margin": 3.41,
+   "pe": 22.85,
+   "ps": 2.47,
+   "ev_ebitda": 14.4,
+   "fcf_yield": 1.38,
+   "div_yield": 1.02,
+   "debt_equity": 0.72,
+   "debt_ebitda": 2.37,
+   "current_ratio": 3.3,
+   "quick_ratio": 1.72,
+   "roe": 15.94,
+   "roic": 14.92,
+   "payout": 24.34,
+   "buyback_yield": 9.73
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 721.15,
+   "gross_profit": 391.8,
+   "operating_income": 110.1,
+   "net_income": 74.6,
+   "eps": 35.71,
+   "fcf": 84.47,
+   "ocf": 101.82,
+   "dividends_paid": 22.26,
+   "buybacks": 0,
+   "cash": 172.59,
+   "lt_debt": 251.82,
+   "equity": 466.59,
+   "gross_margin": 54.33,
+   "op_margin": 15.27,
+   "net_margin": 10.34,
+   "fcf_margin": 11.71,
+   "pe": 23.01,
+   "ps": 2.38,
+   "ev_ebitda": 14.27,
+   "fcf_yield": 4.92,
+   "div_yield": 1.03,
+   "debt_equity": 0.7,
+   "debt_ebitda": 2.44,
+   "current_ratio": 3.47,
+   "quick_ratio": 2.02,
+   "roe": 16.96,
+   "roic": 13.64,
+   "payout": 29.84,
+   "buyback_yield": -0.05
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 807.63,
+   "gross_profit": 455.21,
+   "operating_income": 125.16,
+   "net_income": 90.07,
+   "eps": 43.05,
+   "fcf": 73.82,
+   "ocf": 112.41,
+   "dividends_paid": 17.78,
+   "buybacks": 0,
+   "cash": 193.47,
+   "lt_debt": 201.18,
+   "equity": 552.11,
+   "gross_margin": 56.36,
+   "op_margin": 15.5,
+   "net_margin": 11.15,
+   "fcf_margin": 9.14,
+   "pe": 19.49,
+   "ps": 2.17,
+   "ev_ebitda": 12.87,
+   "fcf_yield": 4.21,
+   "div_yield": 1.19,
+   "debt_equity": 0.53,
+   "debt_ebitda": 1.94,
+   "current_ratio": 3.11,
+   "quick_ratio": 1.86,
+   "roe": 17.78,
+   "roic": 14.75,
+   "payout": 19.74,
+   "buyback_yield": -0.14
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 843.95,
+   "gross_profit": 500.14,
+   "operating_income": 143.86,
+   "net_income": 103.43,
+   "eps": 47.29,
+   "fcf": 66.74,
+   "ocf": 110.98,
+   "dividends_paid": 20.96,
+   "buybacks": 0,
+   "cash": 180.67,
+   "lt_debt": 146.63,
+   "equity": 602.5,
+   "gross_margin": 59.26,
+   "op_margin": 17.05,
+   "net_margin": 12.26,
+   "fcf_margin": 7.91,
+   "pe": 16.49,
+   "ps": 2.02,
+   "ev_ebitda": 10.93,
+   "fcf_yield": 3.91,
+   "div_yield": 1.47,
+   "debt_equity": 0.42,
+   "debt_ebitda": 1.46,
+   "current_ratio": 3.09,
+   "quick_ratio": 1.77,
+   "roe": 18.04,
+   "roic": 16.38,
+   "payout": 20.27,
+   "buyback_yield": -4.54
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-06-30",
+   "revenue": 841.95,
+   "gross_profit": 501.14,
+   "operating_income": 133.86,
+   "net_income": 98.43,
+   "eps": 45.0,
+   "fcf": 72.11,
+   "ocf": 117.81,
+   "dividends_paid": 25.18,
+   "buybacks": 0,
+   "cash": 176.98,
+   "lt_debt": 140.17,
+   "equity": 647.1,
+   "gross_margin": 59.52,
+   "op_margin": 15.9,
+   "net_margin": 11.69,
+   "fcf_margin": 8.56,
+   "pe": 18.47,
+   "ps": 2.14,
+   "ev_ebitda": 11.94,
+   "fcf_yield": 4.0,
+   "div_yield": 1.44,
+   "debt_equity": 0.4,
+   "debt_ebitda": 1.54,
+   "current_ratio": 2.87,
+   "quick_ratio": 1.67,
+   "roe": 16.57,
+   "roic": 13.89,
+   "payout": 25.41,
+   "buyback_yield": ""
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires du semestre",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 444.3,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 446.5,
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance organique du semestre",
+   "unit": "%",
+   "q_label": "S1 2026",
+   "q": 2.8,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance organique du trimestre",
+   "unit": "%",
+   "q_label": "T2 2026",
+   "q": 0.7,
+   "prev_label": "T1 2026",
+   "prev": 4.9,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA courant",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 93.6,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 100.2,
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge d'EBITDA courant",
+   "unit": "%",
+   "q_label": "S1 2026",
+   "q": 21.1,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 22.5,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat opérationnel",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 75.4,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 85.1,
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge opérationnelle",
+   "unit": "%",
+   "q_label": "S1 2026",
+   "q": 17.0,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 19.1,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net part du groupe",
+   "unit": "M€",
+   "q_label": "S1 2026",
+   "q": 54.15,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025",
+   "yoy": 58.5,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action (semestre)",
+   "unit": "€",
+   "q_label": "S1 2026",
+   "q": 25.8,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Robertet",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 18.47,
+   "fwd_pe": 17.57,
+   "ps": 2.14,
+   "ev_sales": 2.24,
+   "ev_ebitda": 11.94,
+   "p_fcf": 25.0,
+   "fcf_yield": 4.0,
+   "div_yield": 1.44,
+   "source": "calcul de cette analyse (cours du 13 nov. 2026, comptes des 12 mois à fin juin) ; PER prévisionnel sur un BPA 2026 d'environ 47,3 € déduit du consensus de juillet 2026 (Idéal Investisseur), avant la baisse de prévision de septembre"
+  },
+  {
+   "company": "Givaudan",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 27.25,
+   "fwd_pe": 24.45,
+   "ps": 3.95,
+   "ev_sales": 4.49,
+   "ev_ebitda": 19.37,
+   "p_fcf": 25.3,
+   "fcf_yield": 3.95,
+   "div_yield": 2.17,
+   "source": "stockanalysis.com (ligne de Londres) et GuruFocus pour le rendement, relevés le 13 nov. 2026"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 841.95,
+   "rev_growth": 2.0,
+   "op_margin": 15.0,
+   "tax_rate": 25.5,
+   "da_pct": 3.9,
+   "capex_pct": 5.4,
+   "nwc_pct": 25.0,
+   "other_pct": 0.0,
+   "wacc": 8.0,
+   "terminal_g": 1.5,
+   "rationale": "Le ralentissement de 2026 se prolonge : croissance de 2 % par an et marge opérationnelle de 15 %, sous le niveau du premier semestre 2026 (17 %)."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 841.95,
+   "rev_growth": 4.0,
+   "op_margin": 16.5,
+   "tax_rate": 25.5,
+   "da_pct": 3.9,
+   "capex_pct": 5.2,
+   "nwc_pct": 25.0,
+   "other_pct": 0.0,
+   "wacc": 7.5,
+   "terminal_g": 2.0,
+   "rationale": "Croissance de 4 % par an, au milieu de la prévision 2026 (3 à 5 % en organique), et marge proche de la moyenne 2021-2025 ; les stocks absorbent environ un quart de la hausse des ventes."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 841.95,
+   "rev_growth": 6.0,
+   "op_margin": 18.0,
+   "tax_rate": 25.5,
+   "da_pct": 3.9,
+   "capex_pct": 5.0,
+   "nwc_pct": 25.0,
+   "other_pct": 0.0,
+   "wacc": 7.0,
+   "terminal_g": 2.5,
+   "rationale": "La trajectoire vers l'objectif 2030 (1,1 à 1,2 Md€ de ventes) est tenue : croissance de 6 % par an et marge de 18 %, au-dessus du pic de 2025."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 3,
+   "peer1": "Givaudan",
+   "peer1_score": 4,
+   "peer2": "dsm-firmenich",
+   "peer2_score": 4,
+   "comment": "Robertet est connu des parfumeurs et industriels pour ses matières naturelles, mais vend surtout à des entreprises, pas au grand public."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 4,
+   "peer1": "Givaudan",
+   "peer1_score": 4,
+   "peer2": "dsm-firmenich",
+   "peer2_score": 4,
+   "comment": "Un arôme ou un parfum est intégré à la formule d'un produit fini : le remplacer oblige le client à reformuler et retester."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 1,
+   "peer1": "Givaudan",
+   "peer1_score": 1,
+   "peer2": "dsm-firmenich",
+   "peer2_score": 1,
+   "comment": "Aucun effet de réseau dans ce métier."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 3,
+   "peer1": "Givaudan",
+   "peer1_score": 4,
+   "peer2": "dsm-firmenich",
+   "peer2_score": 3,
+   "comment": "La marge brute est passée de 53 % à 59 % entre 2022 et 2025, signe d'une capacité à répercuter les coûts."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 3,
+   "peer1": "Givaudan",
+   "peer1_score": 5,
+   "peer2": "dsm-firmenich",
+   "peer2_score": 5,
+   "comment": "Plus de 80 % des ventes sont réalisées hors de France, mais l'échelle reste dix fois plus petite que celle de Givaudan."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 3,
+   "peer1": "Givaudan",
+   "peer1_score": 5,
+   "peer2": "dsm-firmenich",
+   "peer2_score": 4,
+   "comment": "Savoir-faire d'extraction des matières premières naturelles ; les grands concurrents investissent bien plus en recherche."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 2,
+   "peer1": "Givaudan",
+   "peer1_score": 4,
+   "peer2": "dsm-firmenich",
+   "peer2_score": 4,
+   "comment": "Petite taille face aux leaders mondiaux ; l'intégration en amont (matières premières) compense en partie."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Une pépite familiale du naturel, payée à un prix correct",
+   "text": "Robertet, maison grassoise spécialiste des arômes, parfums et matières premières naturelles, a fait progresser ses ventes de 606 M€ en 2021 à 844 M€ en 2025 avec une rentabilité stable (marge opérationnelle de 15 à 17 %). Le premier semestre 2026 marque un coup de frein (croissance organique de 2,8 %, marge en baisse) et le titre était tombé vers 720 € en septembre, au plus bas depuis 2020, avant de remonter à 831 € mi-novembre. À environ 18 fois les bénéfices, la valorisation est raisonnable pour la qualité, sans être une aubaine tant que la croissance ne réaccélère pas.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une croissance régulière sur cinq ans",
+   "text": "Chiffre d'affaires de 606 M€ en 2021 à 844 M€ en 2025, soit environ 8,6 % par an, avec une croissance organique de 7,6 % en 2025.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Résultats annuels 2025 (9 avr. 2026) ; BFM Bourse, Zonebourse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une marge brute en hausse",
+   "text": "De 53,1 % en 2022 à 59,3 % en 2025 : le groupe a répercuté la hausse du coût des matières premières.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un bilan solide",
+   "text": "Dette nette d'environ 80 M€, soit 0,5 fois l'EBITDA, et ratio de liquidité courante proche de 3.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un dividende en forte hausse",
+   "text": "12 € par action au titre de 2025, contre 10 € l'année précédente et 5,60 € en 2021, avec un taux de distribution d'environ 20 à 25 % qui laisse de la marge.",
+   "status": "Fait confirmé",
+   "source": "Avis de réunion publié au BALO (mai 2026) ; ABC Bourse ; Rendement Bourse"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation ramenée au plus bas depuis des années",
+   "text": "Environ 18,5 fois les bénéfices des 12 derniers mois au cours de 831 €, contre 23 fois fin 2023 et 31 fois fin 2021 ; Givaudan se paie environ 27 fois.",
+   "status": "Fait confirmé",
+   "source": "Calcul de cette analyse ; stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un ralentissement net en 2026",
+   "text": "Croissance organique de 2,8 % au 1er semestre, dont seulement 0,7 % au 2e trimestre, et prévision annuelle abaissée à 3-5 %.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des marges qui reculent",
+   "text": "Marge d'EBITDA courant de 21,1 % contre 22,5 %, résultat opérationnel en baisse de 11,4 % et résultat net de 54,2 M€ contre 58,5 M€.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un effet de change défavorable",
+   "text": "Les devises ont retiré environ 3 points de croissance au 1er semestre : les ventes publiées baissent de 0,5 %.",
+   "status": "Fait confirmé",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un titre peu liquide et sorti du SBF 120",
+   "text": "Quelques centaines à quelques milliers de titres échangés par jour, et sortie de l'indice SBF 120 en mars 2026.",
+   "status": "Fait confirmé",
+   "source": "ABC Bourse ; Zonebourse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Matières premières naturelles",
+   "text": "Récoltes, climat et prix des essences naturelles (vanille, agrumes, fleurs) peuvent peser sur les marges.",
+   "status": "Risque significatif",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Clients de la grande consommation",
+   "text": "Les ventes dépendent des lancements des groupes agroalimentaires et cosmétiques, qui réduisent leurs stocks quand la demande ralentit.",
+   "status": "Risque modéré",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Change",
+   "text": "Plus de 80 % des ventes sont réalisées à l'international, notamment en dollars.",
+   "status": "Risque modéré",
+   "source": "Résultats annuels 2025 (9 avr. 2026) ; BFM Bourse, Zonebourse ; Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Concurrence des géants",
+   "text": "Givaudan, dsm-firmenich, IFF et Symrise ont une taille sans commune mesure et investissent aussi dans le naturel.",
+   "status": "Risque modéré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Liquidité et gouvernance familiale",
+   "text": "Petite capitalisation (environ 1,7 Md€), faible flottant échangé : les écarts de cours peuvent être brutaux et les minoritaires pèsent peu.",
+   "status": "Risque modéré",
+   "source": "ABC Bourse"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des ventes en hausse chaque année",
+   "text": "606 M€ en 2021, 703 M€ en 2022, 721 M€ en 2023, 808 M€ en 2024 et 844 M€ en 2025 ; 842 M€ sur 12 mois à fin juin 2026.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une rentabilité stable",
+   "text": "Marge opérationnelle entre 14,6 % et 17,1 % et rentabilité des capitaux propres de 14 à 18 % sur 2021-2025.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre limité par les stocks et les investissements",
+   "text": "Cash-flow libre de 24 à 84 M€ par an ; les stocks (263 M€) représentent près d'un tiers des ventes et les investissements ont doublé depuis 2023 (45,7 M€ sur 12 mois).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une dette liée au rachat de 2022",
+   "text": "Rachat d'actions de 204 M€ en 2022, financé par la dette ; la dette nette est revenue de 170 M€ fin 2022 à environ 80 M€.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un dividende qui progresse avec les bénéfices",
+   "text": "Bénéfice par action de 31 € en 2021 et 47,3 € en 2025 ; le dividende est passé de 5,60 € à 12 € sur la même période.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global) ; Avis de réunion publié au BALO (mai 2026) ; ABC Bourse ; Rendement Bourse"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le détail par division au 1er semestre 2026",
+   "text": "Quelles activités (Parfumerie, Arômes, Matières premières, Health & Beauty) expliquent le ralentissement du 2e trimestre ?",
+   "status": "À creuser",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "L'origine de la baisse de marge",
+   "text": "Coût des matières premières, mix produits ou frais de structure : la direction vise une marge d'EBITDA proche de la moyenne des derniers exercices.",
+   "status": "À creuser",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La structure du capital",
+   "text": "Répartition entre la famille, le public et les certificats d'investissement, et droits de vote double, à vérifier dans le document d'enregistrement.",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les acquisitions",
+   "text": "Rythme et rentabilité des rachats ciblés comme Phasex (fin 2024).",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Croissance du 2e trimestre quasi nulle",
+   "text": "+0,7 % en organique au T2 2026 après +4,9 % au T1 : un second semestre faible rendrait même la prévision de 3 % difficile.",
+   "status": "Point de vigilance",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Investissements en hausse",
+   "text": "Investissements passés de 17 M€ en 2023 à 46 M€ sur 12 mois : à surveiller s'ils ne se traduisent pas en croissance.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Cession d'un dirigeant",
+   "text": "Une cession d'environ 530 000 € déclarée à l'AMF le 10 novembre 2025, de taille modeste au regard de la capitalisation.",
+   "status": "Fait confirmé",
+   "source": "Idéal Investisseur"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Sortie de DSM-Firmenich",
+   "text": "Le concurrent a quasiment cédé sa participation en novembre 2024, ce qui réduit la spéculation sur un rachat du groupe.",
+   "status": "Fait confirmé",
+   "source": "BFM Bourse (15 nov. 2024)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écarts de définition",
+   "text": "Le résultat opérationnel de stockanalysis.com et l'EBITDA courant publié par le groupe ne se recoupent pas exactement ; les ratios sont à lire comme des ordres de grandeur.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Correct pour la qualité, pas une aubaine",
+   "text": "Au cours de 831 €, Robertet vaut environ 1,8 Md€, soit 18,5 fois les bénéfices des 12 derniers mois, 12 fois l'EBITDA et un rendement de cash-flow libre d'environ 4,0 %. C'est nettement moins que Givaudan (27 fois les bénéfices), mais pour une croissance qui ralentit. Le scénario central de cette analyse donne environ 750 €, soit environ 10 % sous le cours ; l'objectif médian des analystes est de 888 €.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; Idéal Investisseur"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Givaudan se paie environ 27 fois ses bénéfices, 19 fois l'EBITDA et 4 fois ses ventes ; Robertet, environ deux fois moins cher en multiples, est aussi bien plus petit et moins diversifié.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com ; GuruFocus"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Historique",
+   "text": "Le PER de Robertet était de 31 fois fin 2021 et de 23 fois fin 2023 : la baisse de multiple est déjà importante.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "TP ICAP Midcap reste à l'achat avec 896 € ; Kempen est neutre ; l'objectif médian du consensus relevé en juillet 2026 était de 888 €.",
+   "status": "Donnée à relativiser",
+   "source": "ABC Bourse ; Idéal Investisseur"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Chiffre d'affaires annuel 2026, fin janvier 2027 (date approximative)",
+   "text": "Le second semestre dira si la croissance organique tient dans la fourchette de 3 à 5 %.",
+   "status": "Prochaine échéance",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels 2026, avril 2027 (date approximative)",
+   "text": "Marge d'EBITDA de l'année et montant du dividende proposé.",
+   "status": "Prochaine échéance",
+   "source": "Résultats annuels 2025 (9 avr. 2026) ; BFM Bourse, Zonebourse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Dividende 2026",
+   "text": "Une nouvelle hausse confirmerait la confiance de la direction ; détachement attendu fin juin 2027.",
+   "status": "Prochaine échéance",
+   "source": "Avis de réunion publié au BALO (mai 2026) ; ABC Bourse ; Rendement Bourse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Acquisitions",
+   "text": "La dette faible permet de nouveaux rachats ciblés.",
+   "status": "Partiellement intégré",
+   "source": "Opinion de l'analyse"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une croissance organique sous 2 % en 2026 et une marge d'EBITDA durablement sous 20 %.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Croissance organique positive malgré un marché modéré et maintien de l'ambition 2030.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "2026 : croissance organique de 3 à 5 % (contre environ 5 % auparavant) et marge d'EBITDA proche de la moyenne des derniers exercices ; 2030 : 1,1 à 1,2 Md€ de ventes et marge d'EBITDA supérieure à 20 %.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Matières naturelles et biologiques, arômes et parfums sur mesure, Health & Beauty, acquisitions ciblées.",
+   "status": "",
+   "source": "Résultats annuels 2025 (9 avr. 2026) ; BFM Bourse, Zonebourse"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Marché plus modéré et visibilité limitée.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Pas de prévision chiffrée de marge pour 2027 ni de détail du rythme vers 2030.",
+   "status": "Non publié",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Prudent sur 2026, confiant sur le long terme ; lecture à partir de résumés de presse.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Chiffre d'affaires annuel fin janvier 2027 (date approximative).",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Un groupe familial",
+   "text": "Robertet est contrôlé par ses familles fondatrices ; le détail de l'actionnariat n'a pas été vérifié dans cette analyse.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Cession d'un dirigeant",
+   "text": "Une cession de 631 titres pour environ 530 000 € déclarée à l'AMF en novembre 2025.",
+   "status": "Fait confirmé",
+   "source": "Idéal Investisseur"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "DSM-Firmenich",
+   "text": "Quasi-sortie du capital en novembre 2024 : un actionnaire industriel en moins.",
+   "status": "Fait confirmé",
+   "source": "BFM Bourse"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "Le contrôle familial protège l'indépendance mais rend une offre de rachat improbable sans l'accord de la famille.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "La croissance repart vers 6 % par an et la marge remonte : la valeur pourrait dépasser 1 000 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 4 % et marge stable : une valeur proche du cours actuel, avec un dividende en hausse régulière.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Le ralentissement dure et la marge baisse : le titre pourrait revenir vers 550 €.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Croissance organique",
+   "text": "+2,8 % au 1er semestre 2026 ; prévision annuelle de 3 à 5 %.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Marge d'EBITDA courant",
+   "text": "21,1 % au 1er semestre 2026, contre 22,5 % un an plus tôt.",
+   "status": "",
+   "source": "Résultats du 1er semestre 2026 (17 sept. 2026) ; ABC Bourse, Idéal Investisseur, Zonebourse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Dividende",
+   "text": "12 € par action au titre de 2025, versé le 1er juillet 2026.",
+   "status": "",
+   "source": "Avis de réunion publié au BALO (mai 2026) ; ABC Bourse ; Rendement Bourse"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Dette nette",
+   "text": "Environ 80 M€ à fin juin 2026.",
+   "status": "",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Stocks",
+   "text": "263 M€ à fin juin 2026, près d'un tiers des ventes.",
+   "status": "",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la croissance organique revient au-dessus de 5 % dès le second semestre 2026 et que la marge d'EBITDA repasse au-dessus de 22 %.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "la croissance tombe sous 2 % et que la marge d'EBITDA passe sous 20 %, contrairement à l'ambition 2030.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Une niche défendable face à des géants",
+   "text": "Robertet a un vrai savoir-faire dans les matières premières naturelles et bénéficie de coûts de changement élevés chez ses clients, mais il reste dix fois plus petit que Givaudan. L'avantage concurrentiel est réel dans sa niche, plus limité face aux leaders mondiaux.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Besoin en fonds de roulement",
+   "text": "Les stocks étant lourds, l'analyse suppose qu'un quart de chaque hausse de chiffre d'affaires est immobilisé ; c'est ce qui limite le cash-flow libre.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com, états financiers et ratios (données S&P Global)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Valeur très sensible au taux d'actualisation",
+   "text": "Un demi-point de taux d'actualisation change la valeur d'environ 65 à 80 € par action.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Résultat",
+   "text": "Environ 530 € (pessimiste), 750 € (central) et 1 090 € (optimiste) par action, contre 831 € de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

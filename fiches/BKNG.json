@@ -1,0 +1,1282 @@
+{
+ "company": {
+  "ticker": "BKNG",
+  "name": "Booking Holdings",
+  "initials": "BK",
+  "listing": "Nasdaq : BKNG",
+  "currency": "USD",
+  "symbol": "$",
+  "as_of": "Novembre 2026",
+  "country": "États-Unis",
+  "tag": "Action américaine (hors PEA)",
+  "sector": "Réservation de voyages en ligne (Booking.com, Priceline, Agoda, Kayak)",
+  "price_basis": "Cours en dollars : clôtures mensuelles de digrin.com (« real price ») depuis janvier 2018, divisées par 25 avant la division du nominal du 2 avril 2026 ; le dernier point est la clôture du 13 novembre 2026 (159,58 $, stockanalysis.com).",
+  "shares_m": 743.7,
+  "net_debt_m": 5230,
+  "verdict": "Positif prudent",
+  "verdict_line": "Une valorisation au plus bas depuis des années, mais un ralentissement annoncé et la menace des agents d'IA",
+  "fund_note": "Exercices calendaires ; montants par action ajustés de la division par 25 d'avril 2026. La ligne « 12 mois » couvre octobre 2025 à septembre 2026, avec des multiples au cours du 13 novembre 2026 ; elle inclut une réduction de chiffre d'affaires d'environ 900 M$ liée à la FTC (troisième trimestre 2026). Les fonds propres sont négatifs (−10,4 Md$) à cause des rachats : la rentabilité des fonds propres et le ratio dette sur fonds propres ne sont pas affichés. La marge brute n'est pas reprise. Les montants annuels de dividendes et de rachats ne sont pas détaillés ici."
+ },
+ "prices": [
+  {
+   "date": "2018-01-01",
+   "close": 76.48
+  },
+  {
+   "date": "2018-02-01",
+   "close": 81.36
+  },
+  {
+   "date": "2018-03-01",
+   "close": 83.22
+  },
+  {
+   "date": "2018-04-01",
+   "close": 87.12
+  },
+  {
+   "date": "2018-05-01",
+   "close": 84.36
+  },
+  {
+   "date": "2018-06-01",
+   "close": 81.08
+  },
+  {
+   "date": "2018-07-01",
+   "close": 81.15
+  },
+  {
+   "date": "2018-08-01",
+   "close": 78.06
+  },
+  {
+   "date": "2018-09-01",
+   "close": 79.36
+  },
+  {
+   "date": "2018-10-01",
+   "close": 74.98
+  },
+  {
+   "date": "2018-11-01",
+   "close": 75.68
+  },
+  {
+   "date": "2018-12-01",
+   "close": 68.9
+  },
+  {
+   "date": "2019-01-01",
+   "close": 73.31
+  },
+  {
+   "date": "2019-02-01",
+   "close": 67.88
+  },
+  {
+   "date": "2019-03-01",
+   "close": 69.8
+  },
+  {
+   "date": "2019-04-01",
+   "close": 74.2
+  },
+  {
+   "date": "2019-05-01",
+   "close": 66.25
+  },
+  {
+   "date": "2019-06-01",
+   "close": 74.99
+  },
+  {
+   "date": "2019-07-01",
+   "close": 75.46
+  },
+  {
+   "date": "2019-08-01",
+   "close": 78.66
+  },
+  {
+   "date": "2019-09-01",
+   "close": 78.5
+  },
+  {
+   "date": "2019-10-01",
+   "close": 81.95
+  },
+  {
+   "date": "2019-11-01",
+   "close": 76.16
+  },
+  {
+   "date": "2019-12-01",
+   "close": 82.15
+  },
+  {
+   "date": "2020-01-01",
+   "close": 73.22
+  },
+  {
+   "date": "2020-02-01",
+   "close": 67.83
+  },
+  {
+   "date": "2020-03-01",
+   "close": 53.81
+  },
+  {
+   "date": "2020-04-01",
+   "close": 59.22
+  },
+  {
+   "date": "2020-05-01",
+   "close": 65.58
+  },
+  {
+   "date": "2020-06-01",
+   "close": 63.69
+  },
+  {
+   "date": "2020-07-01",
+   "close": 66.49
+  },
+  {
+   "date": "2020-08-01",
+   "close": 76.42
+  },
+  {
+   "date": "2020-09-01",
+   "close": 68.43
+  },
+  {
+   "date": "2020-10-01",
+   "close": 64.9
+  },
+  {
+   "date": "2020-11-01",
+   "close": 81.14
+  },
+  {
+   "date": "2020-12-01",
+   "close": 89.09
+  },
+  {
+   "date": "2021-01-01",
+   "close": 77.77
+  },
+  {
+   "date": "2021-02-01",
+   "close": 93.14
+  },
+  {
+   "date": "2021-03-01",
+   "close": 93.19
+  },
+  {
+   "date": "2021-04-01",
+   "close": 98.64
+  },
+  {
+   "date": "2021-05-01",
+   "close": 94.46
+  },
+  {
+   "date": "2021-06-01",
+   "close": 87.52
+  },
+  {
+   "date": "2021-07-01",
+   "close": 87.13
+  },
+  {
+   "date": "2021-08-01",
+   "close": 91.99
+  },
+  {
+   "date": "2021-09-01",
+   "close": 94.95
+  },
+  {
+   "date": "2021-10-01",
+   "close": 96.83
+  },
+  {
+   "date": "2021-11-01",
+   "close": 84.07
+  },
+  {
+   "date": "2021-12-01",
+   "close": 95.97
+  },
+  {
+   "date": "2022-01-01",
+   "close": 98.25
+  },
+  {
+   "date": "2022-02-01",
+   "close": 86.89
+  },
+  {
+   "date": "2022-03-01",
+   "close": 93.94
+  },
+  {
+   "date": "2022-04-01",
+   "close": 88.41
+  },
+  {
+   "date": "2022-05-01",
+   "close": 89.74
+  },
+  {
+   "date": "2022-06-01",
+   "close": 69.96
+  },
+  {
+   "date": "2022-07-01",
+   "close": 77.43
+  },
+  {
+   "date": "2022-08-01",
+   "close": 75.03
+  },
+  {
+   "date": "2022-09-01",
+   "close": 65.73
+  },
+  {
+   "date": "2022-10-01",
+   "close": 74.78
+  },
+  {
+   "date": "2022-11-01",
+   "close": 83.18
+  },
+  {
+   "date": "2022-12-01",
+   "close": 80.61
+  },
+  {
+   "date": "2023-01-01",
+   "close": 97.36
+  },
+  {
+   "date": "2023-02-01",
+   "close": 100.96
+  },
+  {
+   "date": "2023-03-01",
+   "close": 106.1
+  },
+  {
+   "date": "2023-04-01",
+   "close": 107.45
+  },
+  {
+   "date": "2023-05-01",
+   "close": 100.35
+  },
+  {
+   "date": "2023-06-01",
+   "close": 108.01
+  },
+  {
+   "date": "2023-07-01",
+   "close": 118.83
+  },
+  {
+   "date": "2023-08-01",
+   "close": 124.2
+  },
+  {
+   "date": "2023-09-01",
+   "close": 123.36
+  },
+  {
+   "date": "2023-10-01",
+   "close": 111.58
+  },
+  {
+   "date": "2023-11-01",
+   "close": 125.03
+  },
+  {
+   "date": "2023-12-01",
+   "close": 141.89
+  },
+  {
+   "date": "2024-01-01",
+   "close": 140.3
+  },
+  {
+   "date": "2024-02-01",
+   "close": 138.75
+  },
+  {
+   "date": "2024-03-01",
+   "close": 145.12
+  },
+  {
+   "date": "2024-04-01",
+   "close": 138.08
+  },
+  {
+   "date": "2024-05-01",
+   "close": 151.05
+  },
+  {
+   "date": "2024-06-01",
+   "close": 158.46
+  },
+  {
+   "date": "2024-07-01",
+   "close": 148.6
+  },
+  {
+   "date": "2024-08-01",
+   "close": 156.37
+  },
+  {
+   "date": "2024-09-01",
+   "close": 168.48
+  },
+  {
+   "date": "2024-10-01",
+   "close": 187.05
+  },
+  {
+   "date": "2024-11-01",
+   "close": 208.08
+  },
+  {
+   "date": "2024-12-01",
+   "close": 198.74
+  },
+  {
+   "date": "2025-01-01",
+   "close": 189.5
+  },
+  {
+   "date": "2025-02-01",
+   "close": 200.64
+  },
+  {
+   "date": "2025-03-01",
+   "close": 184.28
+  },
+  {
+   "date": "2025-04-01",
+   "close": 203.97
+  },
+  {
+   "date": "2025-05-01",
+   "close": 220.76
+  },
+  {
+   "date": "2025-06-01",
+   "close": 231.57
+  },
+  {
+   "date": "2025-07-01",
+   "close": 220.16
+  },
+  {
+   "date": "2025-08-01",
+   "close": 223.96
+  },
+  {
+   "date": "2025-09-01",
+   "close": 215.97
+  },
+  {
+   "date": "2025-10-01",
+   "close": 203.11
+  },
+  {
+   "date": "2025-11-01",
+   "close": 196.59
+  },
+  {
+   "date": "2025-12-01",
+   "close": 214.21
+  },
+  {
+   "date": "2026-01-01",
+   "close": 200.07
+  },
+  {
+   "date": "2026-02-01",
+   "close": 169.57
+  },
+  {
+   "date": "2026-03-01",
+   "close": 168.41
+  },
+  {
+   "date": "2026-04-01",
+   "close": 168.36
+  },
+  {
+   "date": "2026-05-01",
+   "close": 167.43
+  },
+  {
+   "date": "2026-06-01",
+   "close": 178.24
+  },
+  {
+   "date": "2026-07-01",
+   "close": 192.9
+  },
+  {
+   "date": "2026-08-01",
+   "close": 199.09
+  },
+  {
+   "date": "2026-09-01",
+   "close": 162.91
+  },
+  {
+   "date": "2026-10-01",
+   "close": 148.13
+  },
+  {
+   "date": "2026-11-01",
+   "close": 159.58
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 10958,
+   "gross_profit": "",
+   "operating_income": 2632,
+   "net_income": 1165,
+   "eps": 1.13,
+   "fcf": 2516,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 24.02,
+   "net_margin": 10.63,
+   "fcf_margin": 22.96,
+   "pe": 84.57,
+   "ps": 8.99,
+   "ev_ebitda": 31.12,
+   "fcf_yield": 2.55,
+   "div_yield": "",
+   "debt_equity": 1.85,
+   "debt_ebitda": 3.48,
+   "current_ratio": 2.11,
+   "quick_ratio": 2.0,
+   "roe": 21.05,
+   "roic": 32.64,
+   "payout": "",
+   "buyback_yield": -0.49
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 17090,
+   "gross_profit": "",
+   "operating_income": 4862,
+   "net_income": 3058,
+   "eps": 3.05,
+   "fcf": 6186,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 28.45,
+   "net_margin": 17.89,
+   "fcf_margin": 36.2,
+   "pe": 25.56,
+   "ps": 4.57,
+   "ev_ebitda": 14.42,
+   "fcf_yield": 7.91,
+   "div_yield": "",
+   "debt_equity": 4.75,
+   "debt_ebitda": 2.39,
+   "current_ratio": 1.86,
+   "quick_ratio": 1.73,
+   "roe": 68.26,
+   "roic": 75.37,
+   "payout": "",
+   "buyback_yield": 3.17
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 21365,
+   "gross_profit": "",
+   "operating_income": 5925,
+   "net_income": 4289,
+   "eps": 4.7,
+   "fcf": 6999,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 27.73,
+   "net_margin": 20.07,
+   "fcf_margin": 32.76,
+   "pe": 28.86,
+   "ps": 5.79,
+   "ev_ebitda": 19.27,
+   "fcf_yield": 5.66,
+   "div_yield": "",
+   "debt_equity": "",
+   "debt_ebitda": 2.24,
+   "current_ratio": 1.28,
+   "quick_ratio": 1.2,
+   "roe": "",
+   "roic": 63.46,
+   "payout": "",
+   "buyback_yield": 8.79
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 23739,
+   "gross_profit": "",
+   "operating_income": 7589,
+   "net_income": 5882,
+   "eps": 6.91,
+   "fcf": 7894,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 31.97,
+   "net_margin": 24.78,
+   "fcf_margin": 33.25,
+   "pe": 27.96,
+   "ps": 6.93,
+   "ev_ebitda": 20.21,
+   "fcf_yield": 4.8,
+   "div_yield": 0.7,
+   "debt_equity": "",
+   "debt_ebitda": 2.04,
+   "current_ratio": 1.31,
+   "quick_ratio": 1.24,
+   "roe": "",
+   "roic": 53.06,
+   "payout": 19.96,
+   "buyback_yield": 6.75
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 26917,
+   "gross_profit": "",
+   "operating_income": 9487,
+   "net_income": 5404,
+   "eps": 6.62,
+   "fcf": 9087,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 35.25,
+   "net_margin": 20.08,
+   "fcf_margin": 33.76,
+   "pe": 31.94,
+   "ps": 6.41,
+   "ev_ebitda": 17.15,
+   "fcf_yield": 5.26,
+   "div_yield": 0.71,
+   "debt_equity": "",
+   "debt_ebitda": 1.87,
+   "current_ratio": 1.33,
+   "quick_ratio": 1.26,
+   "roe": "",
+   "roic": 60.94,
+   "payout": 23.09,
+   "buyback_yield": 4.18
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-09-30",
+   "revenue": 28130,
+   "gross_profit": "",
+   "operating_income": 9240,
+   "net_income": 7180,
+   "eps": 9.19,
+   "fcf": 9240,
+   "ocf": 9560,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 15810,
+   "lt_debt": "",
+   "equity": -10410,
+   "gross_margin": "",
+   "op_margin": 32.85,
+   "net_margin": 25.52,
+   "fcf_margin": 32.85,
+   "pe": 17.36,
+   "ps": 4.22,
+   "ev_ebitda": 12.6,
+   "fcf_yield": 7.79,
+   "div_yield": 1.05,
+   "debt_equity": "",
+   "debt_ebitda": 2.12,
+   "current_ratio": 1.11,
+   "quick_ratio": 1.04,
+   "roe": "",
+   "roic": 81.95,
+   "payout": 18.28,
+   "buyback_yield": 5.15
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Nuitées réservées",
+   "unit": "M",
+   "q_label": "T3 2026",
+   "q": 345,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 323,
+   "good_when": "up"
+  },
+  {
+   "metric": "Volume de réservations brut",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 54500,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires (comptable)",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 8890,
+   "prev_label": "Consensus",
+   "prev": 9560,
+   "yoy_label": "T3 2025",
+   "yoy": 9010,
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires ajusté (hors FTC)",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 9800,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net (comptable)",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 2717,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action (comptable)",
+   "unit": "$",
+   "q_label": "T3 2026",
+   "q": 3.61,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action ajusté",
+   "unit": "$",
+   "q_label": "T3 2026",
+   "q": 4.66,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "EBITDA ajusté",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 4600,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance des nuitées visée au T4 (milieu)",
+   "unit": "%",
+   "q_label": "Objectif",
+   "q": 2,
+   "prev_label": "T3 2026 réalisé",
+   "prev": 7,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Booking Holdings",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 17.36,
+   "fwd_pe": 13.61,
+   "ps": 4.22,
+   "ev_sales": 4.41,
+   "ev_ebitda": 12.6,
+   "p_fcf": 12.85,
+   "fcf_yield": 7.79,
+   "div_yield": 1.05,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 28130,
+   "rev_growth": 3.0,
+   "op_margin": 31.0,
+   "tax_rate": 22.0,
+   "da_pct": 2.1,
+   "capex_pct": 1.2,
+   "nwc_pct": -10.0,
+   "other_pct": 0.0,
+   "wacc": 9.5,
+   "terminal_g": 2.5,
+   "rationale": "Les agents d'IA de Google ou d'OpenAI captent une partie des réservations et des commissions : croissance de 3 % par an et marge de 31 %. Les paiements reçus avant le séjour apportent de la trésorerie."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 28130,
+   "rev_growth": 7.0,
+   "op_margin": 35.0,
+   "tax_rate": 22.0,
+   "da_pct": 2.1,
+   "capex_pct": 1.2,
+   "nwc_pct": -10.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 3.0,
+   "rationale": "Croissance proche de celle des réservations (7 à 10 % en 2026) puis plus lente ; marge de 35 % hors charge exceptionnelle de la FTC."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 28130,
+   "rev_growth": 10.0,
+   "op_margin": 37.0,
+   "tax_rate": 22.0,
+   "da_pct": 2.1,
+   "capex_pct": 1.2,
+   "nwc_pct": -10.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 3.5,
+   "rationale": "Le modèle « connected trip » (vols, voitures, activités, paiements) et l'IA renforcent la position de Booking : croissance de 10 % par an et marge de 37 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 5,
+   "peer1": "Expedia",
+   "peer1_score": 4,
+   "peer2": "Airbnb",
+   "peer2_score": 5,
+   "comment": "Booking.com est la première marque de réservation d'hôtels en Europe et en Asie ; une part croissante des réservations arrive en direct."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 2,
+   "peer1": "Expedia",
+   "peer1_score": 2,
+   "peer2": "Airbnb",
+   "peer2_score": 3,
+   "comment": "Un voyageur peut comparer et changer de site en quelques secondes ; le programme Genius fidélise en partie."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 5,
+   "peer1": "Expedia",
+   "peer1_score": 4,
+   "peer2": "Airbnb",
+   "peer2_score": 5,
+   "comment": "Plus d'hébergements attirent plus de voyageurs, et inversement ; 37 % des nuitées de Booking.com sont des locations alternatives."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 4,
+   "peer1": "Expedia",
+   "peer1_score": 3,
+   "peer2": "Airbnb",
+   "peer2_score": 4,
+   "comment": "Commissions élevées acceptées par les hôtels faute d'alternative, mais surveillées par les régulateurs européens."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 4,
+   "peer1": "Expedia",
+   "peer1_score": 4,
+   "peer2": "Airbnb",
+   "peer2_score": 4,
+   "comment": "Dépend en partie de Google pour attirer les clients (4,8 % des réservations dépensés en marketing)."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 3,
+   "peer1": "Expedia",
+   "peer1_score": 3,
+   "peer2": "Airbnb",
+   "peer2_score": 3,
+   "comment": "Données de prix et de disponibilités, outils de recommandation et de paiement."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 4,
+   "peer1": "Expedia",
+   "peer1_score": 3,
+   "peer2": "Airbnb",
+   "peer2_score": 4,
+   "comment": "L'échelle réduit le coût d'acquisition par réservation et les frais fixes (+6 % seulement au troisième trimestre)."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Le leader du voyage en ligne, bradé par la peur de l'IA et du ralentissement",
+   "text": "Booking a enregistré 345 millions de nuitées (+7 %) et 54,5 Md$ de réservations (+10 %) au troisième trimestre, avec une marge en hausse et 9,2 Md$ de cash-flow libre sur 12 mois. Pourtant le titre a perdu environ 25 % depuis le début de l'année : le marché craint que les agents d'IA court-circuitent les sites de réservation, et la direction annonce un net ralentissement au quatrième trimestre. À environ 14 fois le bénéfice attendu et près de 8 % de rendement de cash-flow libre, la valorisation est la plus basse depuis des années. La thèse dépend de la capacité de Booking à rester incontournable à l'ère des assistants d'IA.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des volumes au-dessus des objectifs",
+   "text": "Nuitées +7 % (contre +5 % au deuxième trimestre), réservations +10 %, EBITDA ajusté +9 % à 4,6 Md$ et bénéfice ajusté par action +17 % à 4,66 $ ; tous au-dessus du haut de la fourchette visée.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (3 nov. 2026), communiqué 8-K ; Zacks, 24/7 Wall St., investinglive.com, stockhub.kr ; MarketBeat"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une forte génération de trésorerie",
+   "text": "9,2 Md$ de cash-flow libre sur 12 mois, soit près de 8 % de la capitalisation ; le nombre d'actions baisse d'environ 5 % par an.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des coûts maîtrisés",
+   "text": "Frais fixes ajustés en hausse de 6 % seulement ; marketing à 4,8 % des réservations.",
+   "status": "Fait confirmé",
+   "source": "stockhub.kr (nov. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation au plus bas",
+   "text": "13,6 fois le bénéfice attendu et 12,6 fois l'EBITDA, contre 17 à 31 fois l'EBITDA en fin d'année de 2021 à 2025.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un ralentissement annoncé",
+   "text": "Au quatrième trimestre, la direction vise +1 à 3 % de nuitées, +2 à 4 % de réservations, 0 à 2 % de chiffre d'affaires ajusté et un EBITDA stable, à cause d'une demande moins favorable en fin de trimestre et du conflit au Moyen-Orient.",
+   "status": "Annonce de la direction",
+   "source": "Conférence du T3 2026 (3 nov. 2026) ; Zacks, MarketBeat"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un chiffre d'affaires publié en baisse",
+   "text": "8,89 Md$ (−1 %) contre 9,56 Md$ attendus, à cause d'une réduction d'environ 900 M$ liée à la FTC ; c'est hors de la fourchette annoncée (+4 à 6 %).",
+   "status": "Fait confirmé",
+   "source": "investinglive.com ; 24/7 Wall St. (nov. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "La menace des agents d'IA",
+   "text": "Les recommandations venant des modèles de langage progressent mais restent très inférieures à 1 % des nuitées ; le risque est que les assistants d'IA deviennent la porte d'entrée du voyage.",
+   "status": "Point de vigilance",
+   "source": "Zacks (nov. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des voyages long-courriers freinés",
+   "text": "Les prix élevés des billets d'avion et les capacités limitées sur certaines lignes pèsent sur la demande.",
+   "status": "Fait confirmé",
+   "source": "Zacks (nov. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Désintermédiation par l'IA",
+   "text": "Google, OpenAI et d'autres pourraient réserver directement auprès des hôtels, ou exiger une part des commissions.",
+   "status": "Risque significatif",
+   "source": "Zacks (nov. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Conjoncture et géopolitique",
+   "text": "Le voyage est sensible au pouvoir d'achat, aux prix du pétrole et aux conflits (Moyen-Orient).",
+   "status": "Risque significatif",
+   "source": "Conférence du T3 2026 (3 nov. 2026) ; Zacks, MarketBeat"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Régulation",
+   "text": "FTC aux États-Unis, règles européennes sur les grandes plateformes et contentieux sur les clauses tarifaires.",
+   "status": "Risque modéré",
+   "source": "24/7 Wall St. (nov. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Dépendance à Google",
+   "text": "Une part importante du trafic vient de la publicité sur Google, qui est aussi un concurrent potentiel.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires multiplié par 2,6 depuis 2021",
+   "text": "11,0 Md$ en 2021 (année de crise sanitaire), 26,9 Md$ en 2025 et 28,1 Md$ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge d'exploitation en hausse",
+   "text": "24 % en 2021, 28 % en 2022 et 2023, 32 % en 2024, 35 % en 2025 et 33 % sur 12 mois (charge de la FTC comprise).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre supérieur au bénéfice",
+   "text": "9,2 Md$ sur 12 mois pour 7,2 Md$ de bénéfice : Booking encaisse une partie des paiements avant les séjours.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des rachats massifs",
+   "text": "Nombre d'actions diluées passé de 1 034 millions (ajusté) en 2021 à 744 millions (−28 %).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La nature de la charge liée à la FTC",
+   "text": "Quel engagement a pris Booking, et y aura-t-il d'autres effets sur le chiffre d'affaires ?",
+   "status": "À creuser",
+   "source": "24/7 Wall St. (nov. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La tendance de début 2027",
+   "text": "Le ralentissement du quatrième trimestre est-il conjoncturel ou durable ? La direction donnera ses objectifs 2027 en février.",
+   "status": "À creuser",
+   "source": "Conférence du T3 2026 (3 nov. 2026) ; Zacks, MarketBeat"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les partenariats avec les acteurs de l'IA",
+   "text": "Booking est-il intégré aux assistants d'IA, et à quelles conditions de commission ?",
+   "status": "À creuser",
+   "source": ""
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Chiffre d'affaires sous la fourchette annoncée",
+   "text": "La baisse de 1 % contraste avec l'objectif de +4 à 6 %.",
+   "status": "Fait confirmé",
+   "source": "investinglive.com (nov. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Fonds propres négatifs",
+   "text": "−10,4 Md$ : les rachats dépassent les bénéfices accumulés ; la dette atteint 2,1 fois l'EBITDA.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écart entre bénéfice publié et ajusté",
+   "text": "3,61 $ publiés contre 4,66 $ ajustés au troisième trimestre.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (3 nov. 2026), communiqué 8-K ; Zacks, 24/7 Wall St., investinglive.com, stockhub.kr"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Bon marché par rapport à son histoire",
+   "text": "À environ 160 $, Booking vaut 17 fois le bénéfice publié, 13,6 fois le bénéfice attendu et 12,6 fois l'EBITDA, avec près de 8 % de rendement de cash-flow libre. C'est nettement sous ses niveaux de 2021 à 2025. Le cours est sous le scénario central du modèle d'actualisation, proche du scénario pessimiste : il intègre déjà un ralentissement durable.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Expedia et Airbnb ne sont pas suivis dans ce tableau : la comparaison chiffrée avec les pairs n'est pas disponible.",
+   "status": "Donnée partielle",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Objectif moyen d'environ 216 $ ; ce sont des opinions, pas des prévisions fiables.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels et objectifs 2027, vers fin février 2027",
+   "text": "La direction a renvoyé ses perspectives 2027 à cette date.",
+   "status": "Prochaine échéance",
+   "source": "Conférence du T3 2026 (3 nov. 2026) ; Zacks, MarketBeat"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Évolution du conflit au Moyen-Orient et des prix aériens",
+   "text": "Une détente soutiendrait les voyages internationaux.",
+   "status": "Partiellement intégré",
+   "source": "Conférence du T3 2026 (3 nov. 2026) ; Zacks, MarketBeat"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Une baisse des nuitées en 2027 ou une perte visible de trafic au profit des assistants d'IA.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "« Une croissance à deux chiffres des réservations, des marges en hausse et un bénéfice ajusté par action en hausse de 17 % ».",
+   "status": "",
+   "source": "24/7 Wall St. (nov. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "Quatrième trimestre : nuitées +1 à 3 %, réservations +2 à 4 %, chiffre d'affaires ajusté +0 à 2 %, EBITDA ajusté stable ; pas d'objectif 2027 avant février.",
+   "status": "",
+   "source": "Conférence du T3 2026 (3 nov. 2026) ; Zacks, MarketBeat"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Locations alternatives, paiements (75 % des réservations en mode marchand), voyages connectés, IA.",
+   "status": "",
+   "source": "Zacks ; stockhub.kr"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Incertitude géopolitique et macroéconomique ; demande en baisse en fin de trimestre ; hausse des investissements dans l'IA au quatrième trimestre.",
+   "status": "",
+   "source": "Conférence du T3 2026 (3 nov. 2026) ; Zacks, MarketBeat"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Prudent pour le court terme ; lecture à partir de résumés.",
+   "status": "",
+   "source": "Conférence du T3 2026 (3 nov. 2026) ; Zacks, MarketBeat"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels fin février 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Transactions d'initiés",
+   "text": "Les achats et ventes récents des dirigeants n'ont pas été vérifiés pour cette fiche.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Le ralentissement est passager, Booking s'intègre aux assistants d'IA et les rachats continuent à 5 % par an.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 5 à 8 % par an, marge stable autour de 35 % et rachats soutenus.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Les agents d'IA captent une partie des réservations et la conjoncture ralentit le voyage.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Nuitées",
+   "text": "+7 % au troisième trimestre, +1 à 3 % visés au quatrième.",
+   "status": "",
+   "source": "Résultats du T3 2026 (3 nov. 2026), communiqué 8-K ; Zacks, 24/7 Wall St., investinglive.com, stockhub.kr"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Réservations brutes",
+   "text": "54,5 Md$ au troisième trimestre (+10 %).",
+   "status": "",
+   "source": "Résultats du T3 2026 (3 nov. 2026), communiqué 8-K ; Zacks, 24/7 Wall St., investinglive.com, stockhub.kr"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Trafic venant de l'IA",
+   "text": "Encore très inférieur à 1 % des nuitées.",
+   "status": "",
+   "source": "Zacks (nov. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Rachats d'actions",
+   "text": "Environ 5 % du capital par an.",
+   "status": "",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "les nuitées réaccélèrent en 2027 et l'IA devient un canal d'acquisition rentable.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "les volumes reculent ou si les commissions baissent sous la pression des plateformes d'IA.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un effet de réseau solide, exposé à un nouveau type d'intermédiaire",
+   "text": "L'offre d'hébergements, la marque et l'échelle marketing font de Booking le leader du secteur. Les coûts de changement sont faibles pour les voyageurs, ce qui rend l'avantage vulnérable si les assistants d'IA prennent la place des moteurs de recherche.",
+   "status": "Opinion de l'analyse",
+   "source": "Conférence du T3 2026 (3 nov. 2026) ; Zacks, MarketBeat"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Point de départ",
+   "text": "Chiffre d'affaires des 12 derniers mois (28,1 Md$), qui inclut la réduction liée à la FTC ; la marge retenue (35 % au centre) l'exclut.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "Environ 5,2 Md$ (21,3 Md$ de dette moins 15,8 Md$ de trésorerie au 30 septembre 2026).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Lecture",
+   "text": "Le modèle donne environ 137 $, 215 $ et 311 $ par action : le cours actuel est entre les scénarios pessimiste et central. Ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

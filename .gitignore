@@ -1,0 +1,44 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Fichiers générés par update.py (reconstruits à chaque lancement)
+/data/
+/data.js
+/dashboard.html
+reports/*
+!reports/.gitkeep
+
+# Réglages et listes propres à chaque installation (créés depuis defaults/ au premier lancement)
+/actions.txt
+/symbols.json
+/config.json
+overrides/*
+!overrides/.gitkeep
+
+# Données téléchargées ou produites en local par les outils et par l'agent
+archive/*
+!archive/.gitkeep
+agenda/*.txt
+!agenda/LISEZMOI.txt
+analyses/*.json
+!analyses/MODELE.json
+nouvelles/*.json
+!nouvelles/MODELE.json
+estimations/*.txt
+!estimations/LISEZMOI.txt
+recap_ai/*
+!recap_ai/.gitkeep
+
+# État de l'agent OpenClaw (mémoire, identité) : propre à chaque machine
+memory/
+DREAMS.md
+IDENTITY.md
+SOUL.md
+USER.md
+MEMORY.md
+
+# Secrets éventuels
+.env

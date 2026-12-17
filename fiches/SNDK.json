@@ -1,0 +1,1224 @@
+{
+ "company": {
+  "ticker": "SNDK",
+  "name": "Sandisk",
+  "initials": "SD",
+  "listing": "Nasdaq : SNDK",
+  "currency": "USD",
+  "symbol": "$",
+  "as_of": "Novembre 2026",
+  "country": "États-Unis",
+  "tag": "Action américaine (hors PEA)",
+  "sector": "Mémoire flash NAND et stockage",
+  "price_basis": "Cours en dollars, clôtures mensuelles avant la division par huit du nombre d'actions (échange le 19 novembre 2026, cotation ajustée à partir du 20 novembre : divisez tous les cours par 8 pour les comparer ensuite). Cotée depuis février 2025 : l'historique est court, et les indicateurs techniques sont donc peu fiables. Le dernier point est la clôture du 13 novembre 2026 (885,01 $, stockanalysis.com).",
+  "shares_m": 154,
+  "net_debt_m": -7425,
+  "verdict": "Spéculatif",
+  "verdict_line": "Bénéfices record à un prix très bas, mais typiques d'un sommet de cycle de la mémoire",
+  "fund_note": "Exercices clos début juillet : « 2026 » couvre juillet 2025 à début juillet 2026. Les exercices 2022 à 2024 sont des comptes « carve-out » reconstitués avant la séparation de Western Digital en février 2025 (bilan non retrouvé). La ligne « 12 mois » cumule les quatre trimestres clos le 2 octobre 2026. Les multiples sont calculés avec 154 millions d'actions diluées ; l'EBITDA n'a pas été retrouvé : la colonne « valeur d'entreprise / EBITDA » est calculée sur le résultat d'exploitation (valeur d'entreprise / EBIT)."
+ },
+ "prices": [
+  {
+   "date": "2025-02-01",
+   "close": 46.85
+  },
+  {
+   "date": "2025-03-01",
+   "close": 47.61
+  },
+  {
+   "date": "2025-04-01",
+   "close": 32.11
+  },
+  {
+   "date": "2025-05-01",
+   "close": 37.69
+  },
+  {
+   "date": "2025-06-01",
+   "close": 45.35
+  },
+  {
+   "date": "2025-07-01",
+   "close": 42.92
+  },
+  {
+   "date": "2025-08-01",
+   "close": 52.47
+  },
+  {
+   "date": "2025-09-01",
+   "close": 112.2
+  },
+  {
+   "date": "2025-10-01",
+   "close": 199.33
+  },
+  {
+   "date": "2025-11-01",
+   "close": 223.28
+  },
+  {
+   "date": "2025-12-01",
+   "close": 237.38
+  },
+  {
+   "date": "2026-01-01",
+   "close": 576.25
+  },
+  {
+   "date": "2026-02-01",
+   "close": 635.36
+  },
+  {
+   "date": "2026-03-01",
+   "close": 635.34
+  },
+  {
+   "date": "2026-04-01",
+   "close": 1096.51
+  },
+  {
+   "date": "2026-05-01",
+   "close": 1694.98
+  },
+  {
+   "date": "2026-06-01",
+   "close": 2273.73
+  },
+  {
+   "date": "2026-07-01",
+   "close": 1214.83
+  },
+  {
+   "date": "2026-08-01",
+   "close": 1566.7
+  },
+  {
+   "date": "2026-09-01",
+   "close": 1739.89
+  },
+  {
+   "date": "2026-10-01",
+   "close": 1150.89
+  },
+  {
+   "date": "2026-11-01",
+   "close": 885.01
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2022",
+   "period_end": "2022-07-01",
+   "revenue": 9754,
+   "gross_profit": 3244,
+   "operating_income": 1200,
+   "net_income": 1064,
+   "eps": "",
+   "fcf": 741,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 33.26,
+   "op_margin": 12.3,
+   "net_margin": 10.91,
+   "fcf_margin": 7.6,
+   "pe": "",
+   "ps": "",
+   "ev_ebitda": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": "",
+   "roic": "",
+   "payout": "",
+   "buyback_yield": ""
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-06-30",
+   "revenue": 6086,
+   "gross_profit": 430,
+   "operating_income": -2035,
+   "net_income": -2143,
+   "eps": -14.78,
+   "fcf": -932,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 7.07,
+   "op_margin": -33.44,
+   "net_margin": -35.21,
+   "fcf_margin": -15.31,
+   "pe": "",
+   "ps": "",
+   "ev_ebitda": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": "",
+   "roic": "",
+   "payout": "",
+   "buyback_yield": ""
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-06-28",
+   "revenue": 6663,
+   "gross_profit": 1072,
+   "operating_income": -468,
+   "net_income": -672,
+   "eps": -4.63,
+   "fcf": -475,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 16.09,
+   "op_margin": -7.02,
+   "net_margin": -10.09,
+   "fcf_margin": -7.13,
+   "pe": "",
+   "ps": "",
+   "ev_ebitda": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "debt_equity": "",
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": "",
+   "roic": "",
+   "payout": "",
+   "buyback_yield": ""
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-06-27",
+   "revenue": 7355,
+   "gross_profit": 2212,
+   "operating_income": -1377,
+   "net_income": -1641,
+   "eps": -11.32,
+   "fcf": -120,
+   "ocf": 84,
+   "dividends_paid": 0,
+   "buybacks": 0,
+   "cash": 1481,
+   "lt_debt": 1849,
+   "equity": 9216,
+   "gross_margin": 30.07,
+   "op_margin": -18.72,
+   "net_margin": -22.31,
+   "fcf_margin": -1.63,
+   "pe": "",
+   "ps": 0.89,
+   "ev_ebitda": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "debt_equity": 0.2,
+   "debt_ebitda": "",
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": "",
+   "roic": "",
+   "payout": "",
+   "buyback_yield": ""
+  },
+  {
+   "period": "2026",
+   "period_end": "2026-07-03",
+   "revenue": 20248,
+   "gross_profit": 14472,
+   "operating_income": 12389,
+   "net_income": 11433,
+   "eps": 73.76,
+   "fcf": 11494,
+   "ocf": 11671,
+   "dividends_paid": 0,
+   "buybacks": 4524,
+   "cash": 6539,
+   "lt_debt": 0,
+   "equity": 15736,
+   "gross_margin": 71.47,
+   "op_margin": 61.19,
+   "net_margin": 56.46,
+   "fcf_margin": 56.77,
+   "pe": 31.22,
+   "ps": 17.63,
+   "ev_ebitda": 28.29,
+   "fcf_yield": 3.22,
+   "div_yield": 0,
+   "debt_equity": 0,
+   "debt_ebitda": 0,
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 91.64,
+   "roic": 118.27,
+   "payout": 0,
+   "buyback_yield": 1.27
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-10-02",
+   "revenue": 28971,
+   "gross_profit": 23163,
+   "operating_income": 20993,
+   "net_income": 19422,
+   "eps": 125.61,
+   "fcf": 17365,
+   "ocf": 17546,
+   "dividends_paid": 0,
+   "buybacks": 9524,
+   "cash": 7425,
+   "lt_debt": 0,
+   "equity": 18134,
+   "gross_margin": 79.95,
+   "op_margin": 72.46,
+   "net_margin": 67.04,
+   "fcf_margin": 59.94,
+   "pe": 7.05,
+   "ps": 4.7,
+   "ev_ebitda": 6.14,
+   "fcf_yield": 12.74,
+   "div_yield": 0,
+   "debt_equity": 0,
+   "debt_ebitda": 0,
+   "current_ratio": "",
+   "quick_ratio": "",
+   "roe": 114.69,
+   "roic": 170.35,
+   "payout": 0,
+   "buyback_yield": 6.99
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires",
+   "unit": "M$",
+   "q_label": "T1 FY27",
+   "q": 11031,
+   "prev_label": "T4 FY26",
+   "prev": 8965,
+   "yoy_label": "T1 FY26",
+   "yoy": 2308,
+   "good_when": "up"
+  },
+  {
+   "metric": "Centre de données",
+   "unit": "M$",
+   "q_label": "T1 FY27",
+   "q": 4802,
+   "prev_label": "T4 FY26",
+   "prev": 2977,
+   "yoy_label": "T1 FY26",
+   "yoy": 269,
+   "good_when": "up"
+  },
+  {
+   "metric": "Appareils (Edge)",
+   "unit": "M$",
+   "q_label": "T1 FY27",
+   "q": 5832,
+   "prev_label": "T4 FY26",
+   "prev": 5432,
+   "yoy_label": "T1 FY26",
+   "yoy": 1387,
+   "good_when": "up"
+  },
+  {
+   "metric": "Grand public",
+   "unit": "M$",
+   "q_label": "T1 FY27",
+   "q": 397,
+   "prev_label": "T4 FY26",
+   "prev": 556,
+   "yoy_label": "T1 FY26",
+   "yoy": 652,
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge brute (comptable)",
+   "unit": "%",
+   "q_label": "T1 FY27",
+   "q": 85.0,
+   "prev_label": "T4 FY26",
+   "prev": 84.6,
+   "yoy_label": "T1 FY26",
+   "yoy": 29.8,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat d'exploitation (comptable)",
+   "unit": "M$",
+   "q_label": "T1 FY27",
+   "q": 8780,
+   "prev_label": "T4 FY26",
+   "prev": 7037,
+   "yoy_label": "T1 FY26",
+   "yoy": 176,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net (comptable)",
+   "unit": "M$",
+   "q_label": "T1 FY27",
+   "q": 8101,
+   "prev_label": "T4 FY26",
+   "prev": 6903,
+   "yoy_label": "T1 FY26",
+   "yoy": 112,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net ajusté",
+   "unit": "M$",
+   "q_label": "T1 FY27",
+   "q": 7624,
+   "prev_label": "T4 FY26",
+   "prev": 6162,
+   "yoy_label": "T1 FY26",
+   "yoy": 181,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action dilué (comptable)",
+   "unit": "$",
+   "q_label": "T1 FY27",
+   "q": 52.6,
+   "prev_label": "T4 FY26",
+   "prev": 43.97,
+   "yoy_label": "T1 FY26",
+   "yoy": 0.75,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action dilué (ajusté)",
+   "unit": "$",
+   "q_label": "T1 FY27",
+   "q": 49.51,
+   "prev_label": "T4 FY26",
+   "prev": 39.25,
+   "yoy_label": "T1 FY26",
+   "yoy": 1.22,
+   "good_when": "up"
+  },
+  {
+   "metric": "Cash-flow d'exploitation",
+   "unit": "M$",
+   "q_label": "T1 FY27",
+   "q": 6363,
+   "prev_label": "T4 FY26",
+   "prev": 7126,
+   "yoy_label": "T1 FY26",
+   "yoy": 488,
+   "good_when": "up"
+  },
+  {
+   "metric": "Cash-flow libre",
+   "unit": "M$",
+   "q_label": "T1 FY27",
+   "q": 6309,
+   "prev_label": "T4 FY26",
+   "prev": 7083,
+   "yoy_label": "T1 FY26",
+   "yoy": 438,
+   "good_when": "up"
+  },
+  {
+   "metric": "Cash-flow libre ajusté",
+   "unit": "M$",
+   "q_label": "T1 FY27",
+   "q": 5696,
+   "prev_label": "T4 FY26",
+   "prev": 5035,
+   "yoy_label": "T1 FY26",
+   "yoy": 448,
+   "good_when": "up"
+  },
+  {
+   "metric": "Rachats d'actions",
+   "unit": "M$",
+   "q_label": "T1 FY27",
+   "q": 5000,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Créances clients",
+   "unit": "M$",
+   "q_label": "2 oct. 2026",
+   "q": 6585,
+   "prev_label": "3 juil. 2026",
+   "prev": 4708,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Stocks",
+   "unit": "M$",
+   "q_label": "2 oct. 2026",
+   "q": 3016,
+   "prev_label": "3 juil. 2026",
+   "prev": 2698,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Trésorerie",
+   "unit": "M$",
+   "q_label": "2 oct. 2026",
+   "q": 5136,
+   "prev_label": "3 juil. 2026",
+   "prev": 4762,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Objectif de chiffre d'affaires du T2 FY27",
+   "unit": "M$",
+   "q_label": "Milieu de l'objectif",
+   "q": 12400,
+   "prev_label": "Consensus avant publication",
+   "prev": 12000,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Sandisk",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 7.05,
+   "fwd_pe": 4.4,
+   "ps": 4.7,
+   "ev_sales": 4.45,
+   "ev_ebitda": 6.14,
+   "p_fcf": 7.85,
+   "fcf_yield": 12.74,
+   "div_yield": 0,
+   "source": "calcul de cette analyse (cours du 13 nov. 2026, comptes des 12 mois clos le 2 oct. 2026) ; PER prévisionnel : TIKR (5 nov. 2026) ; valeur d'entreprise / EBITDA calculée sur le résultat d'exploitation"
+  },
+  {
+   "company": "Micron",
+   "is_self": 0,
+   "basis": "Estimations de l'exercice en cours",
+   "as_of": "2026-11-05",
+   "pe": "",
+   "fwd_pe": 4.8,
+   "ps": "",
+   "ev_sales": "",
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": "",
+   "div_yield": "",
+   "source": "The Wealth Advisor, données Yahoo Finance (5 nov. 2026)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 44124,
+   "rev_growth": -15.0,
+   "op_margin": 25.0,
+   "tax_rate": 15.0,
+   "da_pct": 2.0,
+   "capex_pct": 3.0,
+   "nwc_pct": 15.0,
+   "other_pct": 0.0,
+   "wacc": 12.0,
+   "terminal_g": 0.0,
+   "rationale": "Le prix de la mémoire retombe avec l'arrivée de nouvelles capacités (SK hynix, Kioxia, producteurs chinois) : chiffre d'affaires de départ égal à quatre fois le dernier trimestre, en baisse de 15 % par an, et marge d'exploitation de 25 % (contre 80 % au dernier trimestre)."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 44124,
+   "rev_growth": -4.0,
+   "op_margin": 55.0,
+   "tax_rate": 15.0,
+   "da_pct": 2.0,
+   "capex_pct": 3.0,
+   "nwc_pct": 15.0,
+   "other_pct": 0.0,
+   "wacc": 11.0,
+   "terminal_g": 1.0,
+   "rationale": "Les contrats pluriannuels avec les clients (objectif de marge brute d'environ 80 % sur plus de la moitié des volumes) amortissent la normalisation : chiffre d'affaires en baisse de 4 % par an et marge d'exploitation de 55 %."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 44124,
+   "rev_growth": 4.0,
+   "op_margin": 68.0,
+   "tax_rate": 15.0,
+   "da_pct": 2.0,
+   "capex_pct": 3.0,
+   "nwc_pct": 12.0,
+   "other_pct": 0.0,
+   "wacc": 10.0,
+   "terminal_g": 2.0,
+   "rationale": "La demande d'IA reste supérieure à l'offre et les contrats longs verrouillent les prix : chiffre d'affaires en hausse de 4 % par an et marge d'exploitation de 68 %, proche du niveau des 12 derniers mois (72 %)."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 3,
+   "peer1": "Micron",
+   "peer1_score": 3,
+   "peer2": "Kioxia",
+   "peer2_score": 2,
+   "comment": "Marque SanDisk connue du grand public, mais le marché qui fait la valeur aujourd'hui (disques pour centres de données) se décide sur des tests de qualification, pas sur la notoriété."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 3,
+   "peer1": "Micron",
+   "peer1_score": 3,
+   "peer2": "Kioxia",
+   "peer2_score": 2,
+   "comment": "La qualification d'un disque par un grand client prend des mois, et les accords pluriannuels (plus de quatre ans en moyenne) accroissent la fidélité ; mais le client peut changer de fournisseur à l'échéance."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 1,
+   "peer1": "Micron",
+   "peer1_score": 1,
+   "peer2": "Kioxia",
+   "peer2_score": 1,
+   "comment": "Aucun effet de réseau."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 2,
+   "peer1": "Micron",
+   "peer1_score": 3,
+   "peer2": "Kioxia",
+   "peer2_score": 2,
+   "comment": "Marge brute de 85 % grâce à la pénurie actuelle, pas à un avantage durable : le prix de la mémoire est fixé par l'offre et la demande, et une baisse de 10 % du prix moyen retirerait environ 23 $ de bénéfice par action."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 4,
+   "peer1": "Micron",
+   "peer1_score": 3,
+   "peer2": "Kioxia",
+   "peer2_score": 2,
+   "comment": "Accès à tous les grands clients de centres de données, aux fabricants de téléphones et de PC et à une forte présence dans la distribution grand public."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 3,
+   "peer1": "Micron",
+   "peer1_score": 4,
+   "peer2": "Kioxia",
+   "peer2_score": 4,
+   "comment": "Les technologies de mémoire sont développées avec Kioxia au sein des coentreprises ; l'avantage propre à Sandisk est dans les contrôleurs, le micrologiciel et la mémoire à haute bande passante (premier circuit gravé en 2026)."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 3,
+   "peer1": "Micron",
+   "peer1_score": 4,
+   "peer2": "Kioxia",
+   "peer2_score": 3,
+   "comment": "Coût de production proche de celui de Kioxia (partenaire et fournisseur de toutes les plaquettes) ; Micron dispose de ses propres usines et d'une gamme plus large."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Des bénéfices exceptionnels à un prix très bas : le marché parie sur un sommet de cycle",
+   "text": "Sandisk a presque quadruplé son chiffre d'affaires en un an (11,0 Md$ au dernier trimestre) avec 85 % de marge brute, et vaut pourtant seulement 7 fois les bénéfices des 12 derniers mois, 4 à 5 fois ceux attendus. Le titre a perdu environ 62 % depuis son record de juin (2 335 $, contre 875 $ le 11 novembre). La raison : la mémoire flash est un marché très cyclique, où les marges extrêmes d'aujourd'hui ont toujours disparu quand de nouvelles capacités sont arrivées. La thèse tient à une seule question : les contrats pluriannuels signés avec les clients des centres de données (plus de la moitié des volumes de 2027) protègent-ils les prix cette fois-ci ?",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une croissance et des marges sans précédent",
+   "text": "Chiffre d'affaires de 11,0 Md$ (+378 % sur un an), marge brute de 85,0 %, résultat d'exploitation de 8,8 Md$ et cash-flow libre de 6,3 Md$ sur le seul premier trimestre de l'exercice 2027.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des contrats pluriannuels qui verrouillent une partie des prix",
+   "text": "Dix accords avec huit clients, d'une durée moyenne supérieure à quatre ans, couvrent plus de la moitié des volumes de l'exercice 2027 avec une marge brute cible d'environ 80 % ; deux accords signés après la clôture représentent 31,3 Md$.",
+   "status": "Fait confirmé",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un centre de données en plein essor",
+   "text": "Le chiffre d'affaires du centre de données atteint 4,8 Md$, contre 3,0 Md$ le trimestre précédent et 0,3 Md$ un an plus tôt : 43,5 % des ventes, contre 11,7 % un an plus tôt.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une direction qui prévoit de monter encore",
+   "text": "Objectif de 12,2 à 12,6 Md$ de chiffre d'affaires au deuxième trimestre, 85 % de marge brute et 55 à 57 $ de bénéfice ajusté par action, au-dessus du consensus d'environ 12,0 Md$.",
+   "status": "Annonce de la direction",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026) ; Earnings Whispers"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une valorisation de fin de cycle... ou de sous-évaluation",
+   "text": "PER prévisionnel de 4,4 selon TIKR, au plus bas de l'année (moyenne de 10,8) ; 13 % de rendement de cash-flow libre sur 12 mois ; aucun endettement et 7,4 Md$ de trésorerie et titres.",
+   "status": "Fait confirmé",
+   "source": "TIKR (5 nov. 2026) ; calcul de cette analyse"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un marché dont le prix peut s'effondrer",
+   "text": "Une baisse de 10 % du prix moyen de vente retirerait environ 23 $ de bénéfice par action (sur la base de 2026) ; en 2023, le chiffre d'affaires avait reculé de 38 % et l'exploitation était devenue négative (−2,0 Md$).",
+   "status": "Fait confirmé",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K ; stockanalysis.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "De nouvelles capacités arrivent",
+   "text": "SK hynix annonce une forte hausse de ses investissements, les fabricants chinois augmentent leur offre à bas prix et le programme Kioxia/Sandisk au Japon augmente les volumes : c'est la cause habituelle de l'effondrement des prix.",
+   "status": "Fait confirmé",
+   "source": "Barchart ; sec-api.io (analyse du 10-K)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des signaux de demande plus faible",
+   "text": "Un fabricant de puces de téléphones a vu son chiffre d'affaires baisser de 26 % en citant la « dynamique de la mémoire » (prix élevés) : Sandisk a perdu 14 % ce jour-là, et le grand public (−32 % sur un trimestre à l'été) recule.",
+   "status": "Fait confirmé",
+   "source": "TIKR (5 nov. 2026) ; Nasdaq.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des contrats jamais testés dans une baisse des prix",
+   "text": "Le 10-K signale que ces accords n'ont pas été éprouvés pendant un retournement du marché : des renégociations ou des défauts de clients sont possibles.",
+   "status": "Risque identifié",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des rachats d'actions à des prix bien supérieurs",
+   "text": "Sandisk a racheté environ 3 millions d'actions à environ 1 508 $ en moyenne pendant l'exercice 2026, puis 5 Md$ au premier trimestre de 2027 : le cours est depuis tombé à 885 $.",
+   "status": "Fait confirmé",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K ; Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Prix de la mémoire et cycle",
+   "text": "Le bénéfice dépend presque entièrement du prix de contrat de la mémoire NAND ; les marges de 80 % ne sont pas durables en l'absence d'une pénurie.",
+   "status": "Risque majeur",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Dépendance à Kioxia",
+   "text": "Toutes les plaquettes sont produites dans les coentreprises avec Kioxia (accords prolongés jusqu'en 2034) : exposition aux séismes japonais, et engagements de 6,6 Md$ liés aux coentreprises dont 2,6 Md$ à payer en 2026/27.",
+   "status": "Risque significatif",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Concentration des clients",
+   "text": "Les dix premiers clients pèsent 44 % du chiffre d'affaires de l'exercice 2026 (40 % un an plus tôt) ; trois clients représentent 19 %, 12 % et 10 % des créances.",
+   "status": "Risque significatif",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Fiscalité, droits de douane et réglementation",
+   "text": "Le taux d'impôt monte à 14,3 % (impôt minimum alternatif) et pourrait augmenter si les exonérations en Malaisie disparaissent ; des enquêtes sur les droits de douane (sections 232 et 301) sont en cours.",
+   "status": "Risque modéré",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K ; Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Écart de goodwill et dépréciations passées",
+   "text": "4,99 Md$ de goodwill après une dépréciation de 1,83 Md$ en 2025 ; un retournement du marché pourrait entraîner de nouvelles dépréciations.",
+   "status": "Risque modéré",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires stable pendant trois ans, puis triplé",
+   "text": "De 6,1 à 7,4 Md$ entre les exercices 2023 et 2025, puis 20,2 Md$ en 2026 (+175 %) et 29,0 Md$ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com ; Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge brute de 7 % à 80 %",
+   "text": "7 % en 2023, 16 % en 2024, 30 % en 2025, 71,5 % en 2026 et 80 % sur 12 mois : l'essentiel vient du prix, car le coût des plaquettes a à peine bougé (3,6 Md$ de paiements nets aux coentreprises en 2026 contre 3,4 Md$ les deux années précédentes).",
+   "status": "Fait confirmé",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Trois exercices de pertes avant le redressement",
+   "text": "−2,1, −0,7 puis −1,6 Md$ de 2023 à 2025 (comptes reconstitués), puis +11,4 Md$ en 2026 : le groupe n'a pas encore traversé de cycle complet comme société indépendante.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com ; Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bilan sans dette",
+   "text": "Le prêt à terme de 1,8 Md$ a été remboursé en mars 2026 ; trésorerie de 5,1 Md$ et titres de 2,3 Md$ au 2 octobre 2026 (dont la participation dans Nanya).",
+   "status": "Fait confirmé",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K ; Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des créances qui augmentent plus vite que les ventes",
+   "text": "6,6 Md$ au 2 octobre contre 4,7 Md$ au 3 juillet (+40 %), alors que le chiffre d'affaires trimestriel progresse de 23 %.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une forte rémunération en actions et des rachats",
+   "text": "Les rachats (5 Md$ au dernier trimestre) ont ramené le nombre d'actions de 146 à 144 millions en trois mois ; 154 millions d'actions diluées (151 attendues au prochain trimestre).",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La nature et la solidité des contrats pluriannuels",
+   "text": "Clauses de prix (fixes ou révisables), pénalités, droits de résiliation, dépôts et acomptes (1,5 Md$ de dépôts remboursables et 5,0 Md$ de garanties de tiers) : tout cela détermine si les marges résistent à un retournement.",
+   "status": "À creuser",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La part de marge due au prix",
+   "text": "Quelle part de la marge brute de 85 % vient des prix de contrat à court terme et quelle part des accords pluriannuels ?",
+   "status": "À creuser",
+   "source": "Conférence du T1 (29 oct. 2026) ; MarketBeat ; Nasdaq.com (conférence du T4)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les paiements aux coentreprises",
+   "text": "Les investissements des coentreprises avec Kioxia seront-ils relevés pour augmenter les volumes, et à quel prix ?",
+   "status": "À creuser",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "L'effet des plus-values sur participations",
+   "text": "Le résultat comptable inclut des gains sur la participation dans Nanya (804 M$ au quatrième trimestre, soit 12 % du résultat net) ; le résultat ajusté les exclut.",
+   "status": "À creuser",
+   "source": "Pulse 2.0 (août 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Sommet de cycle",
+   "text": "Marge brute de 85 % et résultat d'exploitation de 80 % du chiffre d'affaires : des niveaux jamais atteints dans la mémoire, rarement maintenus longtemps.",
+   "status": "Point de vigilance",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Délais de paiement qui s'allongent",
+   "text": "Créances +40 % en trois mois pour un chiffre d'affaires +23 % ; trois clients concentrent 41 % des créances.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026) ; Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écart entre cash-flow libre et ajusté",
+   "text": "6,3 Md$ de cash-flow libre contre 5,7 Md$ ajusté (acomptes de clients, activité des coentreprises) ; 1,9 Md$ d'acomptes avait déjà été retranché au trimestre précédent.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Historique de comptes reconstitués",
+   "text": "Les exercices antérieurs à février 2025 sont des comptes de Western Digital reconstitués, pas des comptes d'une société cotée.",
+   "status": "Fait confirmé",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Ventes d'initiés importantes",
+   "text": "Le directeur général a vendu 67 679 actions pour environ 105 M$ sur six mois, dont 33 841 actions (53 M$) le 17 septembre dans un plan prédéfini ; d'autres dirigeants (technologie, juridique, finances) ont vendu ; aucun achat.",
+   "status": "Fait confirmé",
+   "source": "Chartrow ; Quiver Quantitative ; InsiderTrades (2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Rachats d'actions au sommet",
+   "text": "Environ 9,5 Md$ de rachats sur 12 mois à des prix largement supérieurs au cours actuel.",
+   "status": "Fait confirmé",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K ; Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Très bon marché sur les bénéfices actuels, mais ce sont des bénéfices de sommet de cycle",
+   "text": "À 885 $, Sandisk vaut 7 fois les bénéfices comptables des 12 derniers mois, 4,7 fois le chiffre d'affaires et 6 fois le résultat d'exploitation, avec 13 % de rendement de cash-flow libre ; le PER prévisionnel est de 4 à 5. Micron est dans la même zone (4,8). Les multiples bas reflètent le marché : dans la mémoire, les actions se paient à des multiples faibles au plus haut des bénéfices et à des multiples élevés quand ceux-ci sont au plus bas. Le titre n'est donc bon marché que si les marges se maintiennent plusieurs années.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; digrin.com (cours) ; TIKR (5 nov. 2026) ; The Wealth Advisor (5 nov. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Historique très court",
+   "text": "Sandisk n'est cotée que depuis février 2025 : la comparaison avec la moyenne des exercices passés repose sur très peu de points, dont certains sur des pertes ; elle n'a pas de valeur.",
+   "status": "Limite",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Seul Micron a pu être comparé (PER prévisionnel de 4,8) ; Western Digital et Seagate, dont la valorisation est plus élevée, et Kioxia n'ont pas pu être actualisés à une date comparable.",
+   "status": "Donnée partielle",
+   "source": "The Wealth Advisor (5 nov. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Division par huit des actions",
+   "text": "L'échange du 19 novembre 2026 ne change pas la capitalisation ; les cours affichés ici sont avant division (885 $ avant, environ 111 $ après).",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Ce qui est intégré",
+   "text": "À 4 à 5 fois les bénéfices attendus, le cours intègre déjà un retour rapide des marges vers un niveau de milieu de cycle ; il n'intègre pas la persistance de marges supérieures à 70 % grâce aux contrats.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Division des actions, le 19-20 novembre",
+   "text": "Les actions sont échangées huit pour une : effet mécanique sur l'accessibilité, sans impact sur la valeur ; les cours ajustés apparaissent le 20 novembre.",
+   "status": "Prochaine échéance",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats du deuxième trimestre, vers le 25 janvier 2027",
+   "text": "Objectif de 12,2 à 12,6 Md$ de chiffre d'affaires et 85 % de marge brute ; date estimée, non confirmée.",
+   "status": "Prochaine échéance",
+   "source": "Equibles ; Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Prix de contrat de la mémoire",
+   "text": "Toute baisse des prix de contrat NAND (indicateurs mensuels du secteur) serait le signal d'alerte le plus rapide ; une hausse prolongerait le cycle.",
+   "status": "Non intégré",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Nouveaux contrats pluriannuels",
+   "text": "Chaque nouvel accord réduit la part des volumes exposée au prix spot ; la direction dit rester sélective.",
+   "status": "Partiellement intégré",
+   "source": "Conférence du T1 (29 oct. 2026) ; MarketBeat ; Nasdaq.com (conférence du T4)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Mémoire à haute bande passante (HBF)",
+   "text": "Premier circuit gravé au dernier trimestre : un nouveau marché dans l'IA, à échéance de plusieurs années.",
+   "status": "Non intégré",
+   "source": "Conférence du T1 (29 oct. 2026) ; MarketBeat ; Nasdaq.com (conférence du T4)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario de maintien des marges",
+   "text": "Une baisse des prix de contrat, la mise en service de nouvelles capacités chez SK hynix ou en Chine, ou le report de commandes de grands clients.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Résultats au-dessus de l'objectif, croissance du centre de données plus rapide que le reste de l'activité, rachats de 5 Md$ et près de la moitié des volumes de l'exercice 2027 déjà couverts par des contrats pluriannuels.",
+   "status": "",
+   "source": "Conférence du T1 (29 oct. 2026) ; MarketBeat ; Nasdaq.com (conférence du T4)"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "T2 : chiffre d'affaires de 12,2 à 12,6 Md$, marge brute de 84,5 à 85,5 % (ajustée), bénéfice ajusté de 55 à 57 $ par action (avant division), impôt de 14,3 %, environ 151 millions d'actions diluées.",
+   "status": "",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Demande d'inférence en IA, ventes de disques pour centres de données (+61 % sur un trimestre) et contrats pluriannuels.",
+   "status": "",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026) ; Conférence du T1 (29 oct. 2026) ; MarketBeat ; Nasdaq.com (conférence du T4)"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Affaiblissement du grand public ; la direction dit rester sélective dans la conclusion de nouveaux accords pour garder les prix.",
+   "status": "",
+   "source": "Conférence du T1 (29 oct. 2026) ; MarketBeat ; Nasdaq.com (conférence du T4)"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Les prix de contrat, la répartition des volumes sous contrat et les clauses des accords ne sont pas détaillés dans les résumés consultés.",
+   "status": "Non publié",
+   "source": "Conférence du T1 (29 oct. 2026) ; MarketBeat ; Nasdaq.com (conférence du T4)"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Confiant : le directeur général met en avant un modèle d'« accords pluriannuels » ; lecture à partir de résumés, pas de la transcription intégrale.",
+   "status": "",
+   "source": "Conférence du T1 (29 oct. 2026) ; MarketBeat ; Nasdaq.com (conférence du T4)"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats du deuxième trimestre (vers le 25 janvier 2027) et prix de contrat de la mémoire.",
+   "status": "",
+   "source": "Equibles"
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Ventes régulières de dirigeants",
+   "text": "Sur six mois, le directeur général a vendu environ 105 M$ (28 opérations), le directeur technique environ 11 M$, le directeur juridique environ 9 M$, la directrice administrative et le directeur financier quelques millions ; aucun achat. Des administrateurs ont aussi vendu.",
+   "status": "Fait confirmé",
+   "source": "Chartrow ; Quiver Quantitative ; InsiderTrades (2026)"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Plans prédéfinis",
+   "text": "La vente du directeur général du 17 septembre (53 M$) et celles du directeur juridique relèvent de plans « 10b5-1 » : elles sont programmées à l'avance.",
+   "status": "Routine",
+   "source": "Chartrow ; InsiderTrades"
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Des investisseurs institutionnels dominants",
+   "text": "Environ 82 % du capital est détenu par des institutions et 0,2 % par les dirigeants ; au dernier trimestre, 1 215 institutions ont augmenté leur position et 539 l'ont réduite.",
+   "status": "Fait confirmé",
+   "source": "Stock Unlock ; Quiver Quantitative"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "Les ventes ont eu lieu à des cours très supérieurs à l'actuel : elles ne disent rien de l'avis des dirigeants sur le niveau d'aujourd'hui.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "La demande des centres de données dépasse l'offre en 2027 et 2028, les contrats longs maintiennent des marges de près de 70 % et le titre se rapproche d'un multiple normal.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Normalisation graduelle des prix : chiffre d'affaires en baisse de 4 % par an, marge d'exploitation de 55 %, grâce aux contrats pluriannuels.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "Les nouvelles capacités font chuter les prix, les marges retombent à 25 % et les contrats sont renégociés.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Prix de contrat de la mémoire NAND",
+   "text": "Variation mensuelle des prix de contrat : l'indicateur le plus rapide de l'état du cycle.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Marge brute",
+   "text": "85 % attendus au T2 ; un recul sous 80 % signalerait la fin de l'excédent de demande.",
+   "status": "",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Créances et délais de paiement",
+   "text": "6,6 Md$ au 2 octobre : à surveiller par rapport au chiffre d'affaires.",
+   "status": "",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Part des volumes sous contrat",
+   "text": "Plus de la moitié des volumes de l'exercice 2027 ; à suivre pour 2028.",
+   "status": "",
+   "source": "Conférence du T1 (29 oct. 2026) ; MarketBeat ; Nasdaq.com (conférence du T4)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Investissements des concurrents",
+   "text": "SK hynix, Micron, Kioxia et les fabricants chinois : leurs annonces de capacité.",
+   "status": "",
+   "source": "Barchart"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Rachats d'actions",
+   "text": "5 Md$ au dernier trimestre ; à surveiller si le cours baisse encore.",
+   "status": "",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "les contrats pluriannuels tiennent leur marge brute d'environ 80 % pendant le prochain creux de prix et que la demande d'IA dépasse encore l'offre : un PER de 5 serait alors une vraie anomalie.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "les prix de contrat baissent, de nouvelles capacités arrivent chez SK hynix ou en Chine, ou un grand client renégocie ses engagements.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage étroit et dépendant d'un partenaire unique",
+   "text": "Sandisk a de bons clients et un savoir-faire de contrôleurs et de micrologiciels, mais ses plaquettes viennent de Kioxia, ses prix du marché et ses marges de la rareté. Les contrats pluriannuels sont la vraie nouveauté : ils sont censés convertir un avantage de cycle en avantage durable, ce qui reste à prouver lors d'un retournement.",
+   "status": "Opinion de l'analyse",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K ; Conférence du T1 (29 oct. 2026) ; MarketBeat ; Nasdaq.com (conférence du T4)"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Trésorerie nette retenue",
+   "text": "7,4 Md$ : 5,1 Md$ de trésorerie et 2,3 Md$ de titres de participation (dont Nanya) au 2 octobre 2026, sans dette.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T1 exercice 2027 (29 oct. 2026)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Un exercice de départ très élevé",
+   "text": "Le modèle part de quatre fois le chiffre d'affaires du dernier trimestre (44,1 Md$) et suppose une baisse progressive : il ne cherche pas à prolonger les marges de sommet.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Paiements aux coentreprises",
+   "text": "Les paiements nets aux coentreprises (3,6 Md$ en 2026) passent en grande partie par le coût des ventes ; seuls 3 % du chiffre d'affaires sont retenus en investissements.",
+   "status": "Hypothèse",
+   "source": "Résultats de l'exercice 2026 (5 août 2026) ; sec-api.io, analyse du 10-K"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Une dispersion très large",
+   "text": "Le résultat dépend presque entièrement du prix de la mémoire : les trois valeurs sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

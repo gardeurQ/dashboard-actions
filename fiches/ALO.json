@@ -1,0 +1,1948 @@
+{
+ "company": {
+  "ticker": "ALO",
+  "name": "Alstom",
+  "initials": "AL",
+  "listing": "Euronext Paris : ALO",
+  "currency": "EUR",
+  "symbol": "€",
+  "as_of": "Novembre 2026",
+  "country": "France",
+  "tag": "Éligible PEA",
+  "sector": "Matériel ferroviaire",
+  "price_basis": "Cours en euros reconstitués à partir du certificat américain ALSMY (10 certificats pour 1 action) converti au taux moyen mensuel euro-dollar ; ce certificat est peu échangé et l'écart avec les clôtures de Paris peut atteindre 5 %. Le dernier point (novembre 2026) est le cours de Paris du 18 novembre 2026 en séance (9,11 €, relevé par l'utilisateur), au lendemain des résultats semestriels complets. La fenêtre d'entrée est un score mécanique : une note élevée signifie seulement que le cours est très bas par rapport à son historique, pas que la baisse est terminée.",
+  "shares_m": 462.6,
+  "net_debt_m": 1300,
+  "verdict": "Spéculatif",
+  "verdict_line": "Perte de 954 M€ au semestre : carnet solide, mais redressement et financement à prouver",
+  "fund_note": "Exercices clos fin mars : « 2026 » couvre avril 2025 à mars 2026. La ligne « 12 mois » couvre octobre 2025 à septembre 2026 (calcul de cette analyse : exercice 2026 − premier semestre 2025/26 + premier semestre 2026/27) pour le chiffre d'affaires, le résultat net et le cash-flow libre ; le résultat d'exploitation de cette ligne est l'EBIT ajusté (environ 192 M€), et les ratios de bilan sont ceux de mars 2026. Multiples au cours du 18 novembre 2026 (9,11 €). Les lignes « dividendes » regroupent les dividendes et coupons versés selon stockanalysis.com."
+ },
+ "prices": [
+  {
+   "date": "2009-09-01",
+   "close": 51.05
+  },
+  {
+   "date": "2009-10-01",
+   "close": 47.9
+  },
+  {
+   "date": "2009-11-01",
+   "close": 50.58
+  },
+  {
+   "date": "2009-12-01",
+   "close": 49.32
+  },
+  {
+   "date": "2010-01-01",
+   "close": 49.07
+  },
+  {
+   "date": "2010-02-01",
+   "close": 47.08
+  },
+  {
+   "date": "2010-03-01",
+   "close": 47.9
+  },
+  {
+   "date": "2010-04-01",
+   "close": 44.57
+  },
+  {
+   "date": "2010-05-01",
+   "close": 37.73
+  },
+  {
+   "date": "2010-06-01",
+   "close": 36.82
+  },
+  {
+   "date": "2010-07-01",
+   "close": 39.03
+  },
+  {
+   "date": "2010-08-01",
+   "close": 36.04
+  },
+  {
+   "date": "2010-09-01",
+   "close": 38.54
+  },
+  {
+   "date": "2010-10-01",
+   "close": 36.26
+  },
+  {
+   "date": "2010-11-01",
+   "close": 29.66
+  },
+  {
+   "date": "2010-12-01",
+   "close": 36.0
+  },
+  {
+   "date": "2011-01-01",
+   "close": 41.73
+  },
+  {
+   "date": "2011-02-01",
+   "close": 43.64
+  },
+  {
+   "date": "2011-03-01",
+   "close": 42.23
+  },
+  {
+   "date": "2011-04-01",
+   "close": 46.06
+  },
+  {
+   "date": "2011-05-01",
+   "close": 43.11
+  },
+  {
+   "date": "2011-06-01",
+   "close": 42.77
+  },
+  {
+   "date": "2011-07-01",
+   "close": 36.99
+  },
+  {
+   "date": "2011-08-01",
+   "close": 32.44
+  },
+  {
+   "date": "2011-09-01",
+   "close": 24.22
+  },
+  {
+   "date": "2011-10-01",
+   "close": 27.53
+  },
+  {
+   "date": "2011-11-01",
+   "close": 25.52
+  },
+  {
+   "date": "2011-12-01",
+   "close": 23.11
+  },
+  {
+   "date": "2012-01-01",
+   "close": 29.51
+  },
+  {
+   "date": "2012-02-01",
+   "close": 32.63
+  },
+  {
+   "date": "2012-03-01",
+   "close": 29.45
+  },
+  {
+   "date": "2012-04-01",
+   "close": 27.13
+  },
+  {
+   "date": "2012-05-01",
+   "close": 22.65
+  },
+  {
+   "date": "2012-06-01",
+   "close": 22.96
+  },
+  {
+   "date": "2012-07-01",
+   "close": 27.12
+  },
+  {
+   "date": "2012-08-01",
+   "close": 28.7
+  },
+  {
+   "date": "2012-09-01",
+   "close": 27.24
+  },
+  {
+   "date": "2012-10-01",
+   "close": 26.28
+  },
+  {
+   "date": "2012-11-01",
+   "close": 28.36
+  },
+  {
+   "date": "2012-12-01",
+   "close": 30.26
+  },
+  {
+   "date": "2013-01-01",
+   "close": 33.3
+  },
+  {
+   "date": "2013-02-01",
+   "close": 33.12
+  },
+  {
+   "date": "2013-03-01",
+   "close": 31.42
+  },
+  {
+   "date": "2013-04-01",
+   "close": 31.48
+  },
+  {
+   "date": "2013-05-01",
+   "close": 29.04
+  },
+  {
+   "date": "2013-06-01",
+   "close": 24.78
+  },
+  {
+   "date": "2013-07-01",
+   "close": 25.75
+  },
+  {
+   "date": "2013-08-01",
+   "close": 26.36
+  },
+  {
+   "date": "2013-09-01",
+   "close": 26.64
+  },
+  {
+   "date": "2013-10-01",
+   "close": 27.26
+  },
+  {
+   "date": "2013-11-01",
+   "close": 27.28
+  },
+  {
+   "date": "2013-12-01",
+   "close": 26.55
+  },
+  {
+   "date": "2014-01-01",
+   "close": 20.85
+  },
+  {
+   "date": "2014-02-01",
+   "close": 19.76
+  },
+  {
+   "date": "2014-03-01",
+   "close": 19.74
+  },
+  {
+   "date": "2014-04-01",
+   "close": 29.62
+  },
+  {
+   "date": "2014-05-01",
+   "close": 28.75
+  },
+  {
+   "date": "2014-06-01",
+   "close": 26.77
+  },
+  {
+   "date": "2014-07-01",
+   "close": 26.6
+  },
+  {
+   "date": "2014-08-01",
+   "close": 26.59
+  },
+  {
+   "date": "2014-09-01",
+   "close": 26.53
+  },
+  {
+   "date": "2014-10-01",
+   "close": 27.45
+  },
+  {
+   "date": "2014-11-01",
+   "close": 28.06
+  },
+  {
+   "date": "2014-12-01",
+   "close": 26.36
+  },
+  {
+   "date": "2015-01-01",
+   "close": 28.24
+  },
+  {
+   "date": "2015-02-01",
+   "close": 29.16
+  },
+  {
+   "date": "2015-03-01",
+   "close": 28.47
+  },
+  {
+   "date": "2015-04-01",
+   "close": 29.01
+  },
+  {
+   "date": "2015-05-01",
+   "close": 27.94
+  },
+  {
+   "date": "2015-06-01",
+   "close": 25.21
+  },
+  {
+   "date": "2015-07-01",
+   "close": 26.92
+  },
+  {
+   "date": "2015-08-01",
+   "close": 27.84
+  },
+  {
+   "date": "2015-09-01",
+   "close": 27.43
+  },
+  {
+   "date": "2015-10-01",
+   "close": 29.12
+  },
+  {
+   "date": "2015-11-01",
+   "close": 28.71
+  },
+  {
+   "date": "2015-12-01",
+   "close": 28.1
+  },
+  {
+   "date": "2016-01-01",
+   "close": 24.6
+  },
+  {
+   "date": "2016-02-01",
+   "close": 19.74
+  },
+  {
+   "date": "2016-03-01",
+   "close": 22.99
+  },
+  {
+   "date": "2016-04-01",
+   "close": 22.47
+  },
+  {
+   "date": "2016-05-01",
+   "close": 22.19
+  },
+  {
+   "date": "2016-06-01",
+   "close": 20.66
+  },
+  {
+   "date": "2016-07-01",
+   "close": 22.25
+  },
+  {
+   "date": "2016-08-01",
+   "close": 23.56
+  },
+  {
+   "date": "2016-09-01",
+   "close": 23.53
+  },
+  {
+   "date": "2016-10-01",
+   "close": 24.33
+  },
+  {
+   "date": "2016-11-01",
+   "close": 25.11
+  },
+  {
+   "date": "2016-12-01",
+   "close": 26.17
+  },
+  {
+   "date": "2017-01-01",
+   "close": 26.52
+  },
+  {
+   "date": "2017-02-01",
+   "close": 25.54
+  },
+  {
+   "date": "2017-03-01",
+   "close": 27.97
+  },
+  {
+   "date": "2017-04-01",
+   "close": 29.59
+  },
+  {
+   "date": "2017-05-01",
+   "close": 31.67
+  },
+  {
+   "date": "2017-06-01",
+   "close": 31.07
+  },
+  {
+   "date": "2017-07-01",
+   "close": 30.96
+  },
+  {
+   "date": "2017-08-01",
+   "close": 30.05
+  },
+  {
+   "date": "2017-09-01",
+   "close": 35.59
+  },
+  {
+   "date": "2017-10-01",
+   "close": 34.45
+  },
+  {
+   "date": "2017-11-01",
+   "close": 35.17
+  },
+  {
+   "date": "2017-12-01",
+   "close": 35.06
+  },
+  {
+   "date": "2018-01-01",
+   "close": 36.07
+  },
+  {
+   "date": "2018-02-01",
+   "close": 34.04
+  },
+  {
+   "date": "2018-03-01",
+   "close": 36.48
+  },
+  {
+   "date": "2018-04-01",
+   "close": 37.08
+  },
+  {
+   "date": "2018-05-01",
+   "close": 39.92
+  },
+  {
+   "date": "2018-06-01",
+   "close": 39.3
+  },
+  {
+   "date": "2018-07-01",
+   "close": 38.43
+  },
+  {
+   "date": "2018-08-01",
+   "close": 38.28
+  },
+  {
+   "date": "2018-09-01",
+   "close": 38.31
+  },
+  {
+   "date": "2018-10-01",
+   "close": 38.13
+  },
+  {
+   "date": "2018-11-01",
+   "close": 38.63
+  },
+  {
+   "date": "2018-12-01",
+   "close": 35.41
+  },
+  {
+   "date": "2019-01-01",
+   "close": 35.3
+  },
+  {
+   "date": "2019-02-01",
+   "close": 38.33
+  },
+  {
+   "date": "2019-03-01",
+   "close": 38.33
+  },
+  {
+   "date": "2019-04-01",
+   "close": 39.08
+  },
+  {
+   "date": "2019-05-01",
+   "close": 40.67
+  },
+  {
+   "date": "2019-06-01",
+   "close": 41.08
+  },
+  {
+   "date": "2019-07-01",
+   "close": 38.71
+  },
+  {
+   "date": "2019-08-01",
+   "close": 38.46
+  },
+  {
+   "date": "2019-09-01",
+   "close": 37.6
+  },
+  {
+   "date": "2019-10-01",
+   "close": 39.07
+  },
+  {
+   "date": "2019-11-01",
+   "close": 39.45
+  },
+  {
+   "date": "2019-12-01",
+   "close": 42.65
+  },
+  {
+   "date": "2020-01-01",
+   "close": 47.85
+  },
+  {
+   "date": "2020-02-01",
+   "close": 44.73
+  },
+  {
+   "date": "2020-03-01",
+   "close": 37.84
+  },
+  {
+   "date": "2020-04-01",
+   "close": 37.62
+  },
+  {
+   "date": "2020-05-01",
+   "close": 38.6
+  },
+  {
+   "date": "2020-06-01",
+   "close": 41.3
+  },
+  {
+   "date": "2020-07-01",
+   "close": 48.57
+  },
+  {
+   "date": "2020-08-01",
+   "close": 47.08
+  },
+  {
+   "date": "2020-09-01",
+   "close": 42.26
+  },
+  {
+   "date": "2020-10-01",
+   "close": 38.07
+  },
+  {
+   "date": "2020-11-01",
+   "close": 50.57
+  },
+  {
+   "date": "2020-12-01",
+   "close": 46.84
+  },
+  {
+   "date": "2021-01-01",
+   "close": 44.75
+  },
+  {
+   "date": "2021-02-01",
+   "close": 41.51
+  },
+  {
+   "date": "2021-03-01",
+   "close": 42.01
+  },
+  {
+   "date": "2021-04-01",
+   "close": 45.72
+  },
+  {
+   "date": "2021-05-01",
+   "close": 46.52
+  },
+  {
+   "date": "2021-06-01",
+   "close": 41.92
+  },
+  {
+   "date": "2021-07-01",
+   "close": 35.11
+  },
+  {
+   "date": "2021-08-01",
+   "close": 36.54
+  },
+  {
+   "date": "2021-09-01",
+   "close": 32.38
+  },
+  {
+   "date": "2021-10-01",
+   "close": 30.69
+  },
+  {
+   "date": "2021-11-01",
+   "close": 31.01
+  },
+  {
+   "date": "2021-12-01",
+   "close": 31.41
+  },
+  {
+   "date": "2022-01-01",
+   "close": 28.36
+  },
+  {
+   "date": "2022-02-01",
+   "close": 22.65
+  },
+  {
+   "date": "2022-03-01",
+   "close": 21.51
+  },
+  {
+   "date": "2022-04-01",
+   "close": 20.64
+  },
+  {
+   "date": "2022-05-01",
+   "close": 25.74
+  },
+  {
+   "date": "2022-06-01",
+   "close": 21.39
+  },
+  {
+   "date": "2022-07-01",
+   "close": 23.21
+  },
+  {
+   "date": "2022-08-01",
+   "close": 20.44
+  },
+  {
+   "date": "2022-09-01",
+   "close": 16.57
+  },
+  {
+   "date": "2022-10-01",
+   "close": 20.91
+  },
+  {
+   "date": "2022-11-01",
+   "close": 25.12
+  },
+  {
+   "date": "2022-12-01",
+   "close": 23.04
+  },
+  {
+   "date": "2023-01-01",
+   "close": 27.37
+  },
+  {
+   "date": "2023-02-01",
+   "close": 27.56
+  },
+  {
+   "date": "2023-03-01",
+   "close": 25.39
+  },
+  {
+   "date": "2023-04-01",
+   "close": 22.9
+  },
+  {
+   "date": "2023-05-01",
+   "close": 25.21
+  },
+  {
+   "date": "2023-06-01",
+   "close": 27.49
+  },
+  {
+   "date": "2023-07-01",
+   "close": 27.74
+  },
+  {
+   "date": "2023-08-01",
+   "close": 25.39
+  },
+  {
+   "date": "2023-09-01",
+   "close": 22.4
+  },
+  {
+   "date": "2023-10-01",
+   "close": 12.78
+  },
+  {
+   "date": "2023-11-01",
+   "close": 11.46
+  },
+  {
+   "date": "2023-12-01",
+   "close": 12.38
+  },
+  {
+   "date": "2024-01-01",
+   "close": 11.74
+  },
+  {
+   "date": "2024-02-01",
+   "close": 12.42
+  },
+  {
+   "date": "2024-03-01",
+   "close": 14.08
+  },
+  {
+   "date": "2024-04-01",
+   "close": 14.83
+  },
+  {
+   "date": "2024-05-01",
+   "close": 18.04
+  },
+  {
+   "date": "2024-06-01",
+   "close": 15.61
+  },
+  {
+   "date": "2024-07-01",
+   "close": 18.07
+  },
+  {
+   "date": "2024-08-01",
+   "close": 18.51
+  },
+  {
+   "date": "2024-09-01",
+   "close": 18.73
+  },
+  {
+   "date": "2024-10-01",
+   "close": 20.01
+  },
+  {
+   "date": "2024-11-01",
+   "close": 21.18
+  },
+  {
+   "date": "2024-12-01",
+   "close": 21.29
+  },
+  {
+   "date": "2025-01-01",
+   "close": 19.22
+  },
+  {
+   "date": "2025-02-01",
+   "close": 21.03
+  },
+  {
+   "date": "2025-03-01",
+   "close": 20.35
+  },
+  {
+   "date": "2025-04-01",
+   "close": 21.46
+  },
+  {
+   "date": "2025-05-01",
+   "close": 20.05
+  },
+  {
+   "date": "2025-06-01",
+   "close": 20.11
+  },
+  {
+   "date": "2025-07-01",
+   "close": 20.22
+  },
+  {
+   "date": "2025-08-01",
+   "close": 20.18
+  },
+  {
+   "date": "2025-09-01",
+   "close": 21.81
+  },
+  {
+   "date": "2025-10-01",
+   "close": 20.96
+  },
+  {
+   "date": "2025-11-01",
+   "close": 22.32
+  },
+  {
+   "date": "2025-12-01",
+   "close": 24.85
+  },
+  {
+   "date": "2026-01-01",
+   "close": 26.74
+  },
+  {
+   "date": "2026-02-01",
+   "close": 27.82
+  },
+  {
+   "date": "2026-03-01",
+   "close": 24.31
+  },
+  {
+   "date": "2026-04-01",
+   "close": 16.67
+  },
+  {
+   "date": "2026-05-01",
+   "close": 16.69
+  },
+  {
+   "date": "2026-06-01",
+   "close": 14.68
+  },
+  {
+   "date": "2026-07-01",
+   "close": 15.58
+  },
+  {
+   "date": "2026-08-01",
+   "close": 15.96
+  },
+  {
+   "date": "2026-09-01",
+   "close": 14.25
+  },
+  {
+   "date": "2026-10-01",
+   "close": 15.18
+  },
+  {
+   "date": "2026-11-01",
+   "close": 9.11
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2022",
+   "period_end": "2022-03-31",
+   "revenue": 15471,
+   "gross_profit": 1725,
+   "operating_income": 103,
+   "net_income": -581,
+   "eps": -1.56,
+   "fcf": -1005,
+   "ocf": -577,
+   "dividends_paid": 45,
+   "buybacks": 0,
+   "cash": 810,
+   "lt_debt": 2663,
+   "equity": 9024,
+   "gross_margin": 11.15,
+   "op_margin": 0.67,
+   "net_margin": -3.76,
+   "fcf_margin": -6.5,
+   "pe": "",
+   "ps": 0.51,
+   "ev_ebitda": 14.71,
+   "fcf_yield": "",
+   "div_yield": 1.27,
+   "debt_equity": 0.41,
+   "debt_ebitda": 4.04,
+   "current_ratio": 0.8,
+   "quick_ratio": 0.51,
+   "roe": -6.12,
+   "roic": 0.91,
+   "payout": "",
+   "buyback_yield": -41.4
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-03-31",
+   "revenue": 16507,
+   "gross_profit": 1966,
+   "operating_income": 264,
+   "net_income": -132,
+   "eps": -0.35,
+   "fcf": 175,
+   "ocf": 606,
+   "dividends_paid": 43,
+   "buybacks": 0,
+   "cash": 826,
+   "lt_debt": 2657,
+   "equity": 9102,
+   "gross_margin": 11.91,
+   "op_margin": 1.6,
+   "net_margin": -0.8,
+   "fcf_margin": 1.06,
+   "pe": "",
+   "ps": 0.58,
+   "ev_ebitda": 13.62,
+   "fcf_yield": 1.83,
+   "div_yield": 1.07,
+   "debt_equity": 0.41,
+   "debt_ebitda": 3.46,
+   "current_ratio": 0.83,
+   "quick_ratio": 0.51,
+   "roe": -1.15,
+   "roic": 2.21,
+   "payout": "",
+   "buyback_yield": -1.38
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-03-31",
+   "revenue": 17619,
+   "gross_profit": 2213,
+   "operating_income": 465,
+   "net_income": -309,
+   "eps": -0.81,
+   "fcf": -567,
+   "ocf": -82,
+   "dividends_paid": 61,
+   "buybacks": 0,
+   "cash": 976,
+   "lt_debt": 2694,
+   "equity": 8778,
+   "gross_margin": 12.56,
+   "op_margin": 2.64,
+   "net_margin": -1.75,
+   "fcf_margin": -3.22,
+   "pe": "",
+   "ps": 0.31,
+   "ev_ebitda": 9.2,
+   "fcf_yield": "",
+   "div_yield": "",
+   "debt_equity": 0.53,
+   "debt_ebitda": 3.88,
+   "current_ratio": 0.86,
+   "quick_ratio": 0.51,
+   "roe": -3.1,
+   "roic": 3.81,
+   "payout": "",
+   "buyback_yield": -1.37
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-03-31",
+   "revenue": 18489,
+   "gross_profit": 2304,
+   "operating_income": 628,
+   "net_income": 138,
+   "eps": 0.3,
+   "fcf": 490,
+   "ocf": 972,
+   "dividends_paid": 11,
+   "buybacks": 0,
+   "cash": 2274,
+   "lt_debt": 2709,
+   "equity": 10577,
+   "gross_margin": 12.46,
+   "op_margin": 3.4,
+   "net_margin": 0.75,
+   "fcf_margin": 2.65,
+   "pe": 68.16,
+   "ps": 0.51,
+   "ev_ebitda": 9.01,
+   "fcf_yield": 5.21,
+   "div_yield": "",
+   "debt_equity": 0.34,
+   "debt_ebitda": 2.53,
+   "current_ratio": 0.97,
+   "quick_ratio": 0.64,
+   "roe": 1.89,
+   "roic": 2.59,
+   "payout": 7.38,
+   "buyback_yield": -17.91
+  },
+  {
+   "period": "2026",
+   "period_end": "2026-03-31",
+   "revenue": 19171,
+   "gross_profit": 2352,
+   "operating_income": 665,
+   "net_income": 280,
+   "eps": 0.6,
+   "fcf": 324,
+   "ocf": 891,
+   "dividends_paid": 44,
+   "buybacks": 0,
+   "cash": 2297,
+   "lt_debt": 1980,
+   "equity": 10784,
+   "gross_margin": 12.27,
+   "op_margin": 3.47,
+   "net_margin": 1.46,
+   "fcf_margin": 1.69,
+   "pe": 40.03,
+   "ps": 0.59,
+   "ev_ebitda": 11.7,
+   "fcf_yield": 2.89,
+   "div_yield": "",
+   "debt_equity": 0.33,
+   "debt_ebitda": 2.66,
+   "current_ratio": 0.94,
+   "quick_ratio": 0.63,
+   "roe": 3.41,
+   "roic": 3.59,
+   "payout": 13.58,
+   "buyback_yield": -3.04
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-09-30",
+   "revenue": 19442,
+   "gross_profit": "",
+   "operating_income": 192,
+   "net_income": -850,
+   "eps": -1.84,
+   "fcf": -184,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 1625,
+   "lt_debt": 1980,
+   "equity": "",
+   "gross_margin": "",
+   "op_margin": 0.99,
+   "net_margin": -4.37,
+   "fcf_margin": -0.95,
+   "pe": "",
+   "ps": 0.22,
+   "ev_ebitda": "",
+   "fcf_yield": -4.37,
+   "div_yield": "",
+   "debt_equity": 0.33,
+   "debt_ebitda": "",
+   "current_ratio": 0.94,
+   "quick_ratio": 0.63,
+   "roe": "",
+   "roic": "",
+   "payout": "",
+   "buyback_yield": ""
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Commandes reçues du semestre",
+   "unit": "M€",
+   "q_label": "S1 2026/27",
+   "q": 10971,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025/26",
+   "yoy": 10470,
+   "good_when": "up"
+  },
+  {
+   "metric": "Chiffre d'affaires du semestre",
+   "unit": "M€",
+   "q_label": "S1 2026/27",
+   "q": 9330,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025/26",
+   "yoy": 9059,
+   "good_when": "up"
+  },
+  {
+   "metric": "Croissance organique du chiffre d'affaires",
+   "unit": "%",
+   "q_label": "S1 2026/27",
+   "q": 2,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025/26",
+   "yoy": 8,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat d'exploitation ajusté",
+   "unit": "M€",
+   "q_label": "S1 2026/27",
+   "q": -396,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025/26",
+   "yoy": 580,
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge d'exploitation ajustée",
+   "unit": "%",
+   "q_label": "S1 2026/27",
+   "q": -4.2,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025/26",
+   "yoy": 6.4,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net part du groupe",
+   "unit": "M€",
+   "q_label": "S1 2026/27",
+   "q": -954,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025/26",
+   "yoy": 220,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat net ajusté",
+   "unit": "M€",
+   "q_label": "S1 2026/27",
+   "q": -822,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025/26",
+   "yoy": 338,
+   "good_when": "up"
+  },
+  {
+   "metric": "Cash-flow libre",
+   "unit": "M€",
+   "q_label": "S1 2026/27",
+   "q": -1248,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "S1 2025/26",
+   "yoy": -740,
+   "good_when": "up"
+  },
+  {
+   "metric": "Dette nette",
+   "unit": "M€",
+   "q_label": "30 sept. 2026",
+   "q": 1104,
+   "prev_label": "31 mars 2026",
+   "prev": 404,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Trésorerie",
+   "unit": "M€",
+   "q_label": "30 sept. 2026",
+   "q": 1625,
+   "prev_label": "31 mars 2026",
+   "prev": 2297,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Marge brute du carnet de commandes",
+   "unit": "%",
+   "q_label": "30 sept. 2026",
+   "q": 18.1,
+   "prev_label": "31 mars 2026",
+   "prev": 18.0,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Objectif de marge ajustée 2026/27",
+   "unit": "%",
+   "q_label": "Objectif confirmé",
+   "q": 1,
+   "prev_label": "Objectif de mai 2026",
+   "prev": 6.5,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Objectif de cash-flow libre 2026/27",
+   "unit": "M€",
+   "q_label": "Objectif confirmé",
+   "q": -1500,
+   "prev_label": "Objectif de mai 2026 : positif",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Alstom",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-18",
+   "pe": "",
+   "fwd_pe": "",
+   "ps": 0.22,
+   "ev_sales": 0.27,
+   "ev_ebitda": "",
+   "p_fcf": "",
+   "fcf_yield": -4.37,
+   "div_yield": "",
+   "source": "calcul de cette analyse (cours du 18 nov. 2026 en séance, 12 mois à fin septembre 2026)"
+  },
+  {
+   "company": "Siemens",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-10-05",
+   "pe": 27.6,
+   "fwd_pe": 21.17,
+   "ps": 2.61,
+   "ev_sales": 3.18,
+   "ev_ebitda": 18.56,
+   "p_fcf": 17.9,
+   "fcf_yield": 5.59,
+   "div_yield": 1.96,
+   "source": "stockanalysis.com"
+  },
+  {
+   "company": "Wabtec",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-10-26",
+   "pe": 34.62,
+   "fwd_pe": 22.97,
+   "ps": 3.82,
+   "ev_sales": 4.34,
+   "ev_ebitda": 19.14,
+   "p_fcf": 26.17,
+   "fcf_yield": 3.82,
+   "div_yield": 0.45,
+   "source": "stockanalysis.com"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 19171,
+   "rev_growth": 2.0,
+   "op_margin": 3.0,
+   "tax_rate": 30.0,
+   "da_pct": 2.6,
+   "capex_pct": 3.0,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 10.0,
+   "terminal_g": 1.0,
+   "rationale": "Les difficultés d'exécution durent : marge d'exploitation proche du niveau de 2025 (3,4 %), croissance limitée et taux d'actualisation élevé pour une société endettée."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 19171,
+   "rev_growth": 4.0,
+   "op_margin": 4.5,
+   "tax_rate": 30.0,
+   "da_pct": 2.6,
+   "capex_pct": 3.0,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 1.5,
+   "rationale": "Retour progressif vers la marge ajustée de 6,5 % visée au second semestre, soit environ 4,5 % après amortissement des actifs réévalués ; croissance de 4 %, dans la fourchette des objectifs."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 19171,
+   "rev_growth": 5.0,
+   "op_margin": 6.0,
+   "tax_rate": 30.0,
+   "da_pct": 2.6,
+   "capex_pct": 3.0,
+   "nwc_pct": 10.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 2.0,
+   "rationale": "Le carnet de commandes se convertit en marge : marge ajustée de 8 % environ, bas de la cible de moyen terme de 8 à 10 %, avec une croissance de 5 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 3,
+   "peer1": "Siemens (Mobility)",
+   "peer1_score": 4,
+   "peer2": "CAF",
+   "peer2_score": 2,
+   "comment": "Réputation technique solide (TGV, Avelia, Coradia), mais les retards et rappels récents abîment la confiance des clients."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 4,
+   "peer1": "Siemens (Mobility)",
+   "peer1_score": 4,
+   "peer2": "CAF",
+   "peer2_score": 3,
+   "comment": "Homologations, plateformes spécifiques et contrats de maintenance de 20 à 30 ans : un client change rarement de constructeur en cours de flotte."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 1,
+   "peer1": "Siemens (Mobility)",
+   "peer1_score": 1,
+   "peer2": "CAF",
+   "peer2_score": 1,
+   "comment": "Aucun effet de réseau au sens strict."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 2,
+   "peer1": "Siemens (Mobility)",
+   "peer1_score": 3,
+   "peer2": "CAF",
+   "peer2_score": 2,
+   "comment": "Appels d'offres publics à prix largement fixés ; les retards se paient en pénalités, pas en hausses de prix."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 4,
+   "peer1": "Siemens (Mobility)",
+   "peer1_score": 4,
+   "peer2": "CAF",
+   "peer2_score": 3,
+   "comment": "Présence dans près de 70 pays et usines locales, exigées par de nombreux appels d'offres."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 4,
+   "peer1": "Siemens (Mobility)",
+   "peer1_score": 5,
+   "peer2": "CAF",
+   "peer2_score": 3,
+   "comment": "Plateformes, traction et signalisation ; Siemens dispose d'un portefeuille plus large dans l'électronique et les logiciels."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 2,
+   "peer1": "Siemens (Mobility)",
+   "peer1_score": 4,
+   "peer2": "CAF",
+   "peer2_score": 3,
+   "comment": "Marge brute de 12 % et marge d'exploitation ajustée de 6,1 % en 2025/26 : l'échelle ne protège pas des dérapages d'exécution."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Un carnet de commandes record, une perte de 954 M€ et un financement à reconstruire",
+   "text": "Les comptes définitifs du 17 novembre confirment l'avertissement du 2 novembre : perte nette de 954 M€ au premier semestre 2026/27, résultat d'exploitation ajusté de −396 M€ (−4,2 %), cash-flow libre de −1 248 M€ et dette nette de 1,1 Md€. Les objectifs annuels dégradés sont maintenus. Alstom garde 18 % de marge brute dans son carnet de commandes et vaut environ 0,22 fois ses ventes. Mais le groupe doit réduire sa dette d'environ 2 Md€ d'ici septembre 2027 et n'exclut pas un financement en capital, donc une dilution. Moody's a placé sa note sous perspective négative. Le dossier reste spéculatif tant que la marge du second semestre et les moyens du désendettement ne sont pas connus.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un carnet de commandes exceptionnel",
+   "text": "104,4 Md€ au 31 mars 2026, dont une marge brute de 18 % ; 27,6 Md€ de commandes sur l'exercice 2025/26 (ratio de 1,4) et 11,0 Md€ au premier semestre 2026/27, avec un ratio de 1,8 au deuxième trimestre.",
+   "status": "Fait confirmé",
+   "source": "Communiqué des résultats 2025/26 (13 mai 2026) ; Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un écart de marge à combler",
+   "text": "La marge brute du carnet (18 %) est très supérieure à la marge d'exploitation ajustée publiée (6,1 %) : si les contrats s'exécutent comme prévu, la rentabilité a de la marge pour progresser. La direction maintient la cible de 8 à 10 % à moyen terme.",
+   "status": "Fait confirmé, cible non garantie",
+   "source": "Communiqué des résultats 2025/26 (13 mai 2026) ; Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une liquidité confortable",
+   "text": "1,625 Md€ de trésorerie au 30 septembre 2026, plus 2,5 Md€ et 1,75 Md€ de lignes non tirées (échéance 2029) et une nouvelle ligne de 2,0 Md€ signée le 1er novembre, sans clause financière.",
+   "status": "Fait confirmé",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des actionnaires de référence",
+   "text": "La Caisse de dépôt et placement du Québec (17,5 %) et Bpifrance (7,6 %) sont au capital et au conseil ; le communiqué indique qu'ils soutiennent la revue des options de désendettement.",
+   "status": "Fait confirmé",
+   "source": "zonebourse.com, actionnariat (5 août 2026) ; Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une décote très marquée",
+   "text": "Environ 0,25 fois le chiffre d'affaires et 0,47 fois les fonds propres comptables au dernier cours reconstitué, contre 2,6 fois les ventes pour Siemens : le marché prête peu de valeur à la conversion du carnet.",
+   "status": "Fait confirmé",
+   "source": "Calcul de cette analyse ; stockanalysis.com"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une perte lourde au premier semestre",
+   "text": "Résultat d'exploitation ajusté de −396 M€ (−4,2 %) contre +580 M€ un an plus tôt, perte nette de 954 M€ contre un bénéfice de 220 M€, perte nette ajustée de 822 M€ ; six projets de la plateforme Coradia Max sont touchés par des retards.",
+   "status": "Fait confirmé",
+   "source": "Résultats semestriels définitifs (17 nov. 2026) ; Le Conseil Patrimoine, ABC Bourse, Option Finance"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un cash-flow libre qui s'effondre",
+   "text": "−1 248 M€ au semestre contre −740 M€ un an plus tôt ; l'objectif annuel passe de « positif » à environ −1,5 Md€, car des paiements d'étapes glissent vers les exercices suivants avec le retard des homologations.",
+   "status": "Fait confirmé",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une crédibilité entamée",
+   "text": "Deuxième avertissement en sept mois : le 16 avril, le groupe avait déjà retiré son objectif de 1,5 Md€ de cash-flow libre cumulé et renoncé à une marge de 8 à 10 % pour 2026/27. Le titre a perdu 26 % le 2 novembre et plus de la moitié depuis janvier.",
+   "status": "Fait confirmé",
+   "source": "Communiqué préliminaire du 16 avr. 2026 ; Presse (AFP, Reuters, Investing.com), 2 au 4 nov. 2026"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un second semestre très exigeant",
+   "text": "L'objectif annuel de 1 % suppose environ 6,5 % de marge au second semestre, après −4 % au premier ; la production prévue passe de 4 400-4 500 à environ 4 000 voitures.",
+   "status": "Fait confirmé, atteinte incertaine",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Une dette qui triple et un désendettement à préciser",
+   "text": "Dette nette de 1 104 M€ au 30 septembre contre 404 M€ en mars ; objectif de la réduire d'environ 2 Md€ d'ici septembre 2027 par des mesures opérationnelles, des cessions d'actifs ou un financement en capital. Aucune mesure n'est décidée.",
+   "status": "Fait confirmé",
+   "source": "Résultats semestriels définitifs (17 nov. 2026) ; Le Conseil Patrimoine, ABC Bourse, Option Finance"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Exécution des projets",
+   "text": "Coradia Max (homologation, industrialisation) et d'autres projets liés à l'Allemagne ; les revues de risque projet par projet ne seront terminées qu'au 31 mars 2027, d'autres révisions de marge restent possibles.",
+   "status": "Risque majeur",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Trésorerie et endettement",
+   "text": "Un cash-flow de −1,5 Md€ sur l'exercice, des paiements d'étapes qui reculent et une dette brute à court terme à surveiller ; le groupe veut préserver une notation de qualité « investment grade », sans qu'aucune action de notation ne soit mentionnée dans le communiqué.",
+   "status": "Risque majeur",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Pénalités de retard",
+   "text": "Selon la presse, les pénalités versées aux régions clientes rendent la marge brute négative sur l'ensemble des contrats Coradia ; le montant n'est pas publié.",
+   "status": "Risque significatif",
+   "source": "Presse (AFP, Reuters, Investing.com), 2 au 4 nov. 2026"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Dilution possible",
+   "text": "Le plan de désendettement mentionne explicitement un « financement en capital ou instruments assimilés » parmi les options ; les actions en circulation ont déjà augmenté de 24 % depuis 2022.",
+   "status": "Risque significatif",
+   "source": "Résultats semestriels définitifs (17 nov. 2026) ; Le Conseil Patrimoine, ABC Bourse, Option Finance ; stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Notation",
+   "text": "Moody's a maintenu la note Baa3 le 9 novembre, mais avec une perspective négative : une dégradation sortirait Alstom de la catégorie « investment grade ».",
+   "status": "Risque significatif",
+   "source": "Résultats semestriels définitifs (17 nov. 2026) ; Le Conseil Patrimoine, ABC Bourse, Option Finance"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Droits de douane, change et direction",
+   "text": "Le groupe cite sa capacité à atténuer les droits de douane ; les effets de change ont déjà pesé en 2025/26 ; le directeur général, Martin Sion, est en poste depuis peu.",
+   "status": "Risque modéré",
+   "source": "Communiqué des résultats 2025/26 (13 mai 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des ventes en hausse régulière",
+   "text": "15,5 Md€ pour l'exercice clos en mars 2022, 19,2 Md€ pour celui de mars 2026 (+24 %), avec une croissance organique de 7,2 % en 2025/26.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios ; Communiqué des résultats 2025/26 (13 mai 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge brute qui reste autour de 12 %",
+   "text": "11,2 % en 2022 et 12,3 % en 2026 : très peu de levier opérationnel malgré la hausse des ventes, ce qui explique la fragilité de la rentabilité.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre cumulé négatif sur cinq exercices",
+   "text": "−1 005, +175, −567, +490 et +324 M€ : environ −0,6 Md€ au total selon stockanalysis.com (le groupe publie 336 M€ pour 2025/26 avec sa propre définition). Le résultat ajusté ne s'est pas transformé en trésorerie.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios ; Communiqué des résultats 2025/26 (13 mai 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des résultats nets irréguliers",
+   "text": "−581, −132 et −309 M€ de 2022 à 2024, puis +138 et +280 M€ : le bénéfice reste faible face à 1,2 Md€ de résultat d'exploitation ajusté, à cause des amortissements d'actifs réévalués, des coûts non courants et d'un impôt effectif très élevé.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios ; Communiqué des résultats 2025/26 (13 mai 2026)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Des capitaux propres largement reconstitués par augmentation de capital",
+   "text": "Les actions en circulation passent de 373 millions (2022) à 462 millions (2025), après une émission d'environ 1,7 Md€ en 2024/25 ; la dette brute est revenue de 4,7 à 3,6 Md€ en deux ans.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un bilan dominé par les actifs de contrat",
+   "text": "10,6 Md€ de créances et 4,3 Md€ de stocks pour 35 Md€ d'actifs, contre 10,8 Md€ de fonds propres : la rentabilité dépend de l'encaissement de ces contrats.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les provisions et pénalités liées à Coradia Max",
+   "text": "Même les comptes définitifs ne chiffrent pas de provision spécifique : les révisions de marge sur les contrats allemands passent principalement par le compte de résultat. Le montant restant à risque n'est pas connu.",
+   "status": "À creuser",
+   "source": "Résultats semestriels définitifs (17 nov. 2026) ; Le Conseil Patrimoine, ABC Bourse, Option Finance"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La dette nette réelle",
+   "text": "Le groupe publie 0,4 Md€ en mars 2026 ; stockanalysis.com calcule 1,26 Md€ (dette totale moins trésorerie). Les titres hybrides perpétuels, comptés en fonds propres, ne figurent dans aucun de ces chiffres.",
+   "status": "À creuser",
+   "source": "Communiqué des résultats 2025/26 (13 mai 2026) ; stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Les paiements d'étapes qui glissent",
+   "text": "Quels montants reviendront sur 2027/28, et quelle part de la perte de cash est réellement décalée plutôt que perdue ?",
+   "status": "À creuser",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La nature du plan de désendettement de 2 Md€",
+   "text": "Cessions d'actifs, partenariats ou augmentation de capital : l'impact sur la valeur par action est très différent. Aucune option n'est retenue à ce stade.",
+   "status": "À creuser",
+   "source": "Résultats semestriels définitifs (17 nov. 2026) ; Le Conseil Patrimoine, ABC Bourse, Option Finance"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le retour à un dividende",
+   "text": "Les données consultées ne montrent plus de dividende ordinaire après 2023 ; la politique de distribution n'est pas abordée dans le communiqué de novembre.",
+   "status": "À creuser",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026) ; stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Deux avertissements en sept mois",
+   "text": "Le 16 avril puis le 2 novembre 2026 : objectifs de marge et de trésorerie révisés à la baisse deux fois sur le même exercice.",
+   "status": "Fait confirmé",
+   "source": "Communiqué préliminaire du 16 avr. 2026 ; Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Cash-flow libre cumulé négatif",
+   "text": "Environ −0,6 Md€ sur cinq exercices selon stockanalysis.com, malgré un résultat d'exploitation ajusté supérieur à 1 Md€ par an.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Écart entre résultat ajusté et résultat publié",
+   "text": "Résultat d'exploitation ajusté de 1 168 M€ contre 544 M€ de résultat d'exploitation publié en 2025/26 : près de 600 M€ d'amortissements d'actifs réévalués et de coûts exclus de l'indicateur ajusté.",
+   "status": "Fait confirmé",
+   "source": "Communiqué des résultats 2025/26 (13 mai 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Marge brute négative sur Coradia",
+   "text": "Information rapportée par la presse (AFP) : le groupe n'a pas publié le chiffre dans son communiqué.",
+   "status": "Rapporté par la presse",
+   "source": "Presse (AFP, Reuters, Investing.com), 2 au 4 nov. 2026"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dilution",
+   "text": "Les actions en circulation ont augmenté de 24 % depuis 2022, après une émission d'environ 1,7 Md€.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Créances et stocks",
+   "text": "10,6 Md€ de créances et 4,3 Md€ de stocks, en hausse chaque année : à rapprocher des paiements d'étapes qui glissent.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dette hors bilan et hybrides",
+   "text": "Les titres perpétuels (dont 700 M€ émis en juin 2026 à 5,25 %) sont comptés en fonds propres : l'endettement économique est supérieur à la dette nette publiée.",
+   "status": "Point de vigilance",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Ventes d'initiés",
+   "text": "Les transactions individuelles des dirigeants déclarées à l'AMF n'ont pas été passées en revue.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "Très décotée sur les ventes, sans bénéfice à valoriser",
+   "text": "À 9,11 €, Alstom vaut environ 4,2 Md€, soit 0,22 fois ses ventes des 12 derniers mois, contre 2,6 fois pour Siemens et 3,8 fois pour Wabtec. Le PER n'a plus de sens après une perte de 850 M€ environ sur 12 mois. Le modèle part d'un exercice normalisé à partir de 2027/28 : la valeur dépend presque entièrement du retour de la marge et du mode de désendettement.",
+   "status": "Opinion de l'analyse",
+   "source": "Calcul de cette analyse ; stockanalysis.com (5 et 26 oct. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Valeurs de référence anciennes",
+   "text": "Le PER prévisionnel de 9,6 relevé par stockanalysis.com avant l'avertissement (cours de 16,13 €) n'est plus valable : les estimations des analystes sont en cours de révision.",
+   "status": "Donnée périmée",
+   "source": "stockanalysis.com (16 oct. 2026)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Siemens et Wabtec ne sont pas des comparables directs : leurs marges et leur diversification sont très supérieures. CAF, le comparable le plus proche, n'a pas pu être actualisé (données de 2025).",
+   "status": "Limite",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Rendements négatifs écartés",
+   "text": "Les rendements de cash-flow libre négatifs (2022 et 2024) ne sont pas retenus dans la moyenne historique, qui n'aurait pas de sens.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Ce qui est intégré",
+   "text": "Le marché paraît déjà intégrer l'essentiel du cash-flow négatif de l'exercice (équivalent à environ 20 % de la capitalisation selon Citigroup avant la chute) ; il n'intègre pas un retour à 8-10 % de marge.",
+   "status": "Opinion de l'analyse",
+   "source": "Presse (AFP, Reuters, Investing.com), 2 au 4 nov. 2026"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Commandes et chiffre d'affaires du troisième trimestre, le 19 janvier 2027",
+   "text": "Première lecture de l'activité après la perte du semestre.",
+   "status": "Prochaine échéance",
+   "source": "Résultats semestriels définitifs (17 nov. 2026) ; Le Conseil Patrimoine, ABC Bourse, Option Finance"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels, le 12 mai 2027",
+   "text": "Preuve du retour à environ 6,5 % de marge au second semestre et du cash-flow annuel d'environ −1,5 Md€.",
+   "status": "Prochaine échéance",
+   "source": "Résultats semestriels définitifs (17 nov. 2026) ; Le Conseil Patrimoine, ABC Bourse, Option Finance"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Plan de désendettement de 2 Md€ d'ici septembre 2027",
+   "text": "Cessions d'actifs ou autres options ; une opération claire et peu dilutive soulagerait le bilan, une augmentation de capital pèserait sur le titre.",
+   "status": "Partiellement intégré",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Homologation et mise en service de Coradia Max",
+   "text": "Elle conditionne le déblocage des paiements d'étapes et la fin des pénalités ; un nouveau glissement aggraverait le cash-flow.",
+   "status": "Non intégré",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Décision de Moody's",
+   "text": "La perspective négative peut déboucher sur une dégradation si le désendettement tarde.",
+   "status": "Non intégré",
+   "source": "Résultats semestriels définitifs (17 nov. 2026) ; Le Conseil Patrimoine, ABC Bourse, Option Finance"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Journée des investisseurs au deuxième trimestre 2027",
+   "text": "Présentation du plan de long terme et des objectifs de moyen terme, après les décisions d'organisation attendues début 2027.",
+   "status": "Non intégré",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario de redressement",
+   "text": "Une nouvelle révision de marge, des pénalités qui s'ajoutent ou un désendettement passant par une augmentation de capital à prix décoté.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "Commandes de 11,0 Md€ au semestre (ratio de 1,8 au deuxième trimestre) et objectif de moyen terme maintenu à 8-10 % ; retour à une performance normale attendu à partir de 2027/28.",
+   "status": "",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions révisées",
+   "text": "Marge ajustée d'environ 1 % (contre 6,5 %), cash-flow libre de −1,5 Md€ (contre positif), production d'environ 4 000 voitures, croissance organique « faible à moyenne » ; ratio commandes sur ventes toujours supérieur à 1.",
+   "status": "",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Un ratio commandes sur ventes de 1,2 au semestre, soutenu par de grands contrats en Pologne et ailleurs en Europe, et la conversion du carnet de commandes.",
+   "status": "",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Industrialisation et homologation de Coradia Max, risques d'exécution supplémentaires sur les grands projets, retards de paiement d'étapes.",
+   "status": "",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "avoid",
+   "title": "Ce qui n'a pas été donné",
+   "text": "Le communiqué ne chiffre ni provisions, ni pénalités, ni marge du carnet à fin septembre, ni politique de dividende, ni investissements, ni mesures de désendettement nommées.",
+   "status": "Non publié",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Direction qui confirme les objectifs dégradés sans en ajouter de nouveaux ; lecture à partir de résumés de presse des comptes définitifs, pas de la transcription de la conférence.",
+   "status": "",
+   "source": "Résultats semestriels définitifs (17 nov. 2026) ; Le Conseil Patrimoine, ABC Bourse, Option Finance"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Chiffres du troisième trimestre le 19 janvier 2027, résultats annuels le 12 mai 2027, journée investisseurs au deuxième trimestre 2027.",
+   "status": "",
+   "source": "Résultats semestriels définitifs (17 nov. 2026) ; Le Conseil Patrimoine, ABC Bourse, Option Finance"
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Trois actionnaires de référence",
+   "text": "Caisse de dépôt et placement du Québec 17,5 % (avec un censeur au conseil), Causeway Capital 10,1 % et Bpifrance 7,6 % (représenté au conseil) ; les salariés détiennent 2,0 %.",
+   "status": "Fait confirmé",
+   "source": "zonebourse.com, actionnariat (5 août 2026)"
+  },
+  {
+   "section": "insiders",
+   "kind": "routine",
+   "title": "Mouvements de gérants au premier semestre",
+   "text": "Artisan Partners a franchi le seuil de 5 % à la hausse le 8 juillet 2026 ; Goldman Sachs a franchi 5 % à la hausse puis à la baisse en juin et juillet, surtout sur des contrats dérivés : ces mouvements ne signalent pas une conviction.",
+   "status": "Donnée indicative",
+   "source": "AMF, déclarations de franchissement de seuil (juin-juillet 2026)"
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Dirigeants",
+   "text": "Les transactions individuelles déclarées à l'AMF n'ont pas été passées en revue ; l'actionnariat des dirigeants est négligeable selon stockanalysis.com.",
+   "status": "Non vérifié",
+   "source": "stockanalysis.com, états financiers et ratios"
+  },
+  {
+   "section": "insiders",
+   "kind": "caveat",
+   "title": "Limite",
+   "text": "Les gros actionnaires soutiennent la revue du désendettement selon le communiqué, mais aucun n'a annoncé de participation à une augmentation de capital : cela reste à confirmer.",
+   "status": "Hypothèse",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "Coradia Max est homologué, les marges reviennent vers 8 % et le désendettement passe par des cessions utiles.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Retour progressif à environ 4,5 % de marge d'exploitation (6,5 % ajustée) et croissance de 4 %, sans augmentation de capital.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "D'autres projets dérapent, les marges restent proches de 3 % et le groupe doit recapitaliser.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Marge d'exploitation ajustée du second semestre",
+   "text": "Environ 6,5 % nécessaires pour atteindre 1 % sur l'année, après −4 % au premier semestre.",
+   "status": "",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cash-flow libre annuel",
+   "text": "Objectif de −1,5 Md€ ; une dérive supérieure remettrait en cause le financement.",
+   "status": "",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Dette nette",
+   "text": "1,1 Md€ au 30 septembre ; réduction visée d'environ 2 Md€ d'ici septembre 2027.",
+   "status": "",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Commandes et carnet",
+   "text": "Le ratio commandes sur ventes doit rester supérieur à 1 ; carnet de 102,8 Md€ au 30 juin 2026.",
+   "status": "",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Notation et désendettement",
+   "text": "Baa3 sous perspective négative ; moyens du plan de 2 Md€ à préciser.",
+   "status": "",
+   "source": "Résultats semestriels définitifs (17 nov. 2026) ; Le Conseil Patrimoine, ABC Bourse, Option Finance"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la marge revient vers 6,5 % au second semestre, Coradia Max est homologué et le désendettement passe par des cessions sans augmentation de capital : la décote sur le carnet serait alors injustifiée.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "de nouveaux projets dérapent, si les paiements d'étapes glissent encore ou si le groupe doit lever du capital à un cours bas.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un avantage solide sur le papier, sapé par l'exécution",
+   "text": "Les coûts de changement (homologations, contrats de maintenance de 20 à 30 ans), la distribution mondiale et la propriété intellectuelle protègent le carnet, mais ni le prix ni les coûts ne sont maîtrisés : la marge ajustée de 6,1 % en 2025/26 puis −4 % au premier semestre 2026/27 montre que l'avantage ne protège pas de la mauvaise exécution.",
+   "status": "Opinion de l'analyse",
+   "source": "Communiqué des résultats 2025/26 (13 mai 2026) ; Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "1,3 Md€ : projection de cette analyse à fin mars 2027 (0,4 Md€ en mars 2026, plus le cash-flow libre de −1,5 Md€, les coupons et les loyers, moins l'émission hybride de 700 M€). Ce n'est pas un chiffre publié ; les hybrides ne sont pas déduits.",
+   "status": "Hypothèse",
+   "source": "Communiqué préliminaire du S1 2026/27 (2 nov. 2026)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Calage du modèle",
+   "text": "Le modèle part d'un exercice normalisé (année 1 = avril 2027) : il ne contient pas l'accident de 2026/27, déjà pris dans la dette de départ. La marge retenue est celle après amortissement des actifs réévalués (environ 2 points sous la marge ajustée).",
+   "status": "Hypothèse",
+   "source": "Communiqué des résultats 2025/26 (13 mai 2026)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Une dispersion très large",
+   "text": "Avec une marge aussi fine, un point de marge change la valeur par action de plusieurs euros : la plage entre scénarios est volontairement large. Les valeurs sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Limite",
+   "source": ""
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "date": "AAAA-MM-JJ",
+ "verdict": "Neutre",
+ "verdict_line": "Une phrase qui résume l'avis (un des libellés : Positif, Positif prudent, Neutre, Négatif, Spéculatif).",
+ "sections": {
+  "thesis": [{"title": "La thèse en une phrase", "text": "3 à 5 phrases : ce que fait la société, pourquoi elle peut créer de la valeur, ce que le cours intègre déjà.", "source": "rapport annuel 2025"}],
+  "bull": [{"title": "Argument haussier chiffré", "text": "Fait daté et chiffré.", "status": "Fait confirmé", "source": "communiqué du AAAA-MM-JJ"}],
+  "bear": [{"title": "Argument baissier chiffré", "text": "Fait daté et chiffré.", "status": "Point de vigilance", "source": "..."}],
+  "risks": [{"title": "Risque", "text": "Ce qui pourrait arriver et son effet.", "status": "Risque significatif", "source": "..."}],
+  "catalysts": [{"title": "Résultats annuels, le 26 février 2027", "text": "Ce qu'il faudra regarder.", "status": "Prochaine échéance", "source": "agenda financier de la société"}],
+  "scenarios": [
+   {"kind": "bull", "title": "Scénario optimiste", "text": "..."},
+   {"kind": "base", "title": "Scénario central", "text": "..."},
+   {"kind": "bear", "title": "Scénario pessimiste", "text": "..."}],
+  "monitor": [{"title": "Indicateur à suivre", "text": "Valeur actuelle et seuil qui changerait l'avis."}],
+  "invalidation": [
+   {"kind": "up", "title": "La thèse serait trop prudente si…", "text": "..."},
+   {"kind": "down", "title": "La thèse serait trop optimiste si…", "text": "..."}],
+  "call": [
+   {"kind": "emph", "title": "Ce que la direction a mis en avant", "text": "...", "source": "conférence du AAAA-MM-JJ"},
+   {"kind": "guid", "title": "Prévisions", "text": "..."},
+   {"kind": "grow", "title": "Moteurs de croissance", "text": "..."},
+   {"kind": "conc", "title": "Inquiétudes reconnues", "text": "..."},
+   {"kind": "tone", "title": "Ton général", "text": "..."}],
+  "insiders": [{"kind": "signal", "title": "Actionnariat", "text": "...", "status": "Fait confirmé", "source": "..."}],
+  "redflags": [{"title": "Point de vigilance comptable ou de gouvernance", "text": "...", "status": "Point de vigilance", "source": "..."}],
+  "investigate": [{"title": "Question à creuser", "text": "..."}],
+  "valuation": [{"kind": "verdict", "title": "Lecture de la valorisation", "text": "..."}],
+  "moat_verdict": [{"kind": "verdict", "title": "Avantage concurrentiel : large / étroit / faible", "text": "..."}]
+ },
+ "moat": [
+  {"dimension": "Marque", "score": 3, "peer1": "Concurrent 1", "peer1_score": 3, "peer2": "Concurrent 2", "peer2_score": 3, "comment": "Pourquoi cette note."},
+  {"dimension": "Coûts de changement", "score": 3, "peer1": "Concurrent 1", "peer1_score": 3, "peer2": "Concurrent 2", "peer2_score": 3, "comment": "..."},
+  {"dimension": "Pouvoir de fixation des prix", "score": 3, "peer1": "Concurrent 1", "peer1_score": 3, "peer2": "Concurrent 2", "peer2_score": 3, "comment": "..."},
+  {"dimension": "Avantage de coûts", "score": 3, "peer1": "Concurrent 1", "peer1_score": 3, "peer2": "Concurrent 2", "peer2_score": 3, "comment": "..."},
+  {"dimension": "Effets de réseau", "score": 3, "peer1": "Concurrent 1", "peer1_score": 3, "peer2": "Concurrent 2", "peer2_score": 3, "comment": "..."},
+  {"dimension": "Propriété intellectuelle", "score": 3, "peer1": "Concurrent 1", "peer1_score": 3, "peer2": "Concurrent 2", "peer2_score": 3, "comment": "..."},
+  {"dimension": "Distribution", "score": 3, "peer1": "Concurrent 1", "peer1_score": 3, "peer2": "Concurrent 2", "peer2_score": 3, "comment": "..."}
+ ]
+}

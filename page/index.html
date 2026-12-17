@@ -1,0 +1,656 @@
+<meta name="dash-one-writer">
+<style>
+#dash-root { --dash-gutter: 0; }
+.sa { --sa-fg:#f4f1ea; --sa-mut:#b0a798; --sa-line:rgba(255,255,255,.10); --sa-card:rgba(255,255,255,.04); --sa-red:#ff5a4f; --sa-green:#3ecf8e; --sa-gold:#e8b04a; --sa-blue:#4d9bff; --sa-orange:#f5a623; --sa-purple:#a78bfa; --sa-teal:#2dd4bf;
+  color:var(--sa-fg); font-family:var(--font-anthropic-sans, system-ui, sans-serif); font-size:14px; line-height:1.45;
+  background:radial-gradient(1200px 500px at 85% -10%, #4a3516 0%, rgba(74,53,22,0) 60%), radial-gradient(900px 500px at 0% 0%, #2b2114 0%, rgba(43,33,20,0) 55%), #12100c;
+  padding:20px clamp(12px, 3vw, 28px) 28px; }
+.sa-head { display:flex; flex-wrap:wrap; gap:16px 24px; align-items:center; justify-content:space-between; }
+.sa-id { display:flex; gap:16px; align-items:center; min-width:0; flex:1 1 320px; }
+.sa-logo { width:68px; height:68px; flex:none; border-radius:16px; background:linear-gradient(145deg,#fff,#e9e4da); color:#1a1610; display:grid; place-items:center; font-weight:800; font-size:26px; letter-spacing:-.02em; }
+.sa-chips { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:4px; }
+.sa-chip { display:inline-flex; align-items:center; gap:6px; padding:3px 10px; border:1px solid var(--sa-line); border-radius:999px; font-size:12px; color:var(--sa-fg); background:rgba(0,0,0,.25); white-space:nowrap; }
+.sa-chip-ok { border-color:rgba(62,207,142,.5); color:var(--sa-green); }
+.sa-chip-bad { border-color:rgba(255,90,79,.5); color:var(--sa-red); background:rgba(255,90,79,.12); }
+.sa-chip-good { border-color:rgba(62,207,142,.5); color:var(--sa-green); background:rgba(62,207,142,.12); }
+.sa-dot { width:7px; height:7px; border-radius:50%; background:var(--sa-red); }
+.sa-name { font-size:clamp(26px,5vw,38px); font-weight:800; letter-spacing:-.02em; line-height:1.1; margin:0; color:var(--sa-fg); }
+.sa-tk { font-size:13px; font-weight:600; color:var(--sa-mut); letter-spacing:.08em; margin-left:8px; }
+.sa-sub { color:var(--sa-mut); font-size:12.5px; margin:4px 0 0; }
+.sa-gauges { display:flex; gap:18px; align-items:flex-start; }
+.sa-gauge { width:118px; text-align:center; }
+.sa-gauge-box { min-height:84px; }
+.sa-gauge-cap { font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--sa-mut); margin-top:2px; }
+.sa-pick { display:flex; align-items:center; gap:8px; font-size:12px; color:var(--sa-mut); }
+.sa .dash-select { background-color:rgba(0,0,0,.35); color:var(--sa-fg); border-color:var(--sa-line); }
+.sa-lead { margin:14px 0 0; color:var(--sa-fg); font-size:14px; }
+.sa-lead-b { font-weight:700; color:var(--sa-gold); font-variant-numeric:tabular-nums; }
+.sa-tabs { display:flex; gap:6px; flex-wrap:wrap; margin:18px 0 14px; border-bottom:1px solid var(--sa-line); }
+.sa-tab { appearance:none; border:0; background:none; color:var(--sa-mut); font:inherit; font-weight:600; padding:8px 12px; border-bottom:2px solid transparent; cursor:pointer; margin-bottom:-1px; }
+.sa-tab[aria-selected="true"] { color:var(--sa-fg); border-bottom-color:var(--sa-red); }
+.sa-tab:focus-visible { outline:2px solid var(--sa-gold); outline-offset:2px; }
+.sa-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr)); gap:14px; }
+.sa-card { background:var(--sa-card); border:1px solid var(--sa-line); border-radius:18px; padding:16px 16px 14px; min-width:0; margin-bottom:14px; }
+.sa-grid > .sa-card { margin-bottom:0; }
+.sa-grid { margin-bottom:14px; }
+.sa-card-head { display:flex; flex-wrap:wrap; gap:8px; justify-content:space-between; align-items:center; margin-bottom:8px; }
+.sa-h2 { font-size:19px; font-weight:800; margin:0; letter-spacing:-.01em; color:var(--sa-fg); }
+.sa-h3 { font-size:13px; font-weight:700; margin:14px 0 6px; color:var(--sa-fg); letter-spacing:.02em; }
+.sa-red { color:var(--sa-red); font-style:normal; }
+.sa-note { color:var(--sa-mut); font-size:12px; margin:6px 0 0; }
+.sa-chart { position:relative; width:100%; }
+.sa-h-reg { min-height:330px; } .sa-h-fib { min-height:280px; } .sa-h-ind { min-height:140px; } .sa-h-bar { min-height:230px; } .sa-h-dcf { min-height:150px; }
+.sa-svg { display:block; width:100%; overflow:visible; }
+.sa-axis text { fill:var(--sa-mut); font-size:11px; font-family:inherit; }
+.sa-axis line, .sa-axis path { stroke:rgba(255,255,255,.12); }
+.sa-tip { position:absolute; pointer-events:none; background:#1d1912; border:1px solid var(--sa-line); border-radius:10px; padding:6px 9px; font-size:12px; color:var(--sa-fg); box-shadow:0 6px 20px rgba(0,0,0,.45); white-space:nowrap; z-index:2; }
+.sa-tip-h { color:var(--sa-mut); font-size:11px; }
+.sa-legend { display:flex; flex-wrap:wrap; gap:4px 14px; font-size:11.5px; color:var(--sa-mut); margin-top:4px; }
+.sa-key { display:inline-flex; align-items:center; gap:5px; }
+.sa-sw { width:14px; height:3px; border-radius:2px; display:inline-block; }
+.sa-tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin-bottom:14px; }
+.sa-tile { background:var(--sa-card); border:1px solid var(--sa-line); border-radius:14px; padding:12px 14px; }
+.sa-tile-l { font-size:11.5px; color:var(--sa-mut); }
+.sa-tile-v { font-size:24px; font-weight:700; font-variant-numeric:tabular-nums; letter-spacing:-.01em; }
+.sa-tile-c { font-size:11.5px; color:var(--sa-mut); font-variant-numeric:tabular-nums; }
+.sa-scroll { overflow-x:auto; }
+.sa-table { width:100%; border-collapse:collapse; font-size:13px; font-variant-numeric:tabular-nums; }
+.sa-th { text-align:right; font-weight:600; color:var(--sa-mut); font-size:11.5px; padding:6px 8px; border-bottom:1px solid var(--sa-line); white-space:nowrap; }
+.sa-th-l { text-align:left; }
+.sa-td { text-align:right; padding:6px 8px; border-bottom:1px solid rgba(255,255,255,.05); white-space:nowrap; color:var(--sa-fg); }
+.sa-td-l { text-align:left; white-space:normal; }
+.sa-td-strong { font-weight:700; }
+.sa-pos { color:var(--sa-green); } .sa-neg { color:var(--sa-red); }
+.sa-meter { display:inline-block; width:54px; height:6px; border-radius:3px; background:rgba(255,255,255,.1); margin-left:8px; vertical-align:middle; overflow:hidden; }
+.sa-meter-f { display:block; height:100%; background:var(--sa-gold); }
+.sa-list { display:grid; gap:10px; }
+.sa-item { border-left:3px solid var(--sa-line); padding:2px 0 2px 12px; }
+.sa-item-t { font-weight:700; color:var(--sa-fg); }
+.sa-item-x { color:var(--sa-fg); opacity:.92; margin-top:2px; }
+.sa-item-m { display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; margin-top:5px; font-size:11.5px; color:var(--sa-mut); }
+.sa-tag { padding:1px 8px; border-radius:999px; border:1px solid var(--sa-line); font-size:11px; color:var(--sa-fg); }
+.sa-k-bull { border-left-color:var(--sa-green); } .sa-k-bear { border-left-color:var(--sa-red); } .sa-k-risk { border-left-color:var(--sa-orange); }
+.sa-k-base, .sa-k-thesis, .sa-k-verdict { border-left-color:var(--sa-gold); } .sa-k-flag { border-left-color:var(--sa-orange); } .sa-k-cat { border-left-color:var(--sa-blue); }
+.sa-hero { font-size:15px; }
+.sa-sens { border-collapse:separate; border-spacing:3px; font-size:12.5px; font-variant-numeric:tabular-nums; margin-top:4px; }
+.sa-sens-h { color:var(--sa-mut); font-weight:600; padding:4px 8px; text-align:center; font-size:11.5px; }
+.sa-sens-c { padding:6px 10px; text-align:center; border-radius:6px; color:var(--sa-fg); }
+.sa-sens-up { background:rgba(62,207,142,.22); } .sa-sens-dn { background:rgba(255,90,79,.20); } .sa-sens-mid { outline:1.5px solid var(--sa-gold); }
+.sa-scn { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:8px 0 12px; }
+.sa-scn-b { border:1px solid var(--sa-line); border-radius:12px; padding:10px 12px; background:rgba(0,0,0,.2); }
+.sa-scn-v { font-size:22px; font-weight:700; font-variant-numeric:tabular-nums; }
+.sa-details { margin-top:16px; color:var(--sa-mut); font-size:12.5px; }
+.sa-summary { cursor:pointer; color:var(--sa-fg); font-weight:600; }
+.sa-foot { margin-top:14px; color:var(--sa-mut); font-size:11.5px; }
+.sa [data-dash-source-state=refreshing] { opacity:.5; }
+
+/* ---------- onglet Vue d'ensemble ---------- */
+.ov-hero { display:grid; grid-template-columns:1fr auto; gap:18px 26px; align-items:center; background:linear-gradient(135deg, rgba(232,176,74,.08), rgba(91,141,239,.06) 60%, var(--sa-card)); }
+@media (max-width:720px) { .ov-hero { grid-template-columns:1fr; } }
+.ov-badges { display:flex; flex-wrap:wrap; gap:8px 22px; font-size:13px; color:var(--sa-mut); }
+.ov-badge { display:inline-flex; align-items:center; gap:8px; }
+.ov-badge b { color:var(--sa-fg); }
+.ov-marks { display:inline-flex; gap:3px; }
+.ov-marks i { display:inline-block; background:rgba(255,255,255,.12); }
+.ov-shield i { width:11px; height:13px; border-radius:2px 2px 6px 6px; }
+.ov-coin i { width:11px; height:11px; border-radius:50%; }
+.ov-bar i { width:14px; height:5px; border-radius:3px; }
+.ov-marks i.on { background:var(--sa-gold); }
+.ov-bar i.on { background:var(--sa-green); }
+.ov-thesis { margin-top:12px; }
+.ov-thesis-t { font-size:17px; font-weight:800; letter-spacing:-.01em; }
+.ov-thesis-p { margin:6px 0 0; color:var(--sa-fg); opacity:.9; font-size:13.5px; max-width:78ch; }
+.ov-verdict { margin-top:10px; font-size:12.5px; color:var(--sa-mut); }
+.ov-score { text-align:center; }
+.ov-ring { width:150px; height:150px; display:block; margin:0 auto; }
+.ov-ring-v { font-size:34px; font-weight:800; fill:var(--sa-fg); font-variant-numeric:tabular-nums; }
+.ov-ring-s { font-size:12px; fill:var(--sa-mut); }
+.ov-score-cap { font-size:11px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; margin-top:4px; }
+.ov-score-sub { font-size:12px; color:var(--sa-mut); margin-top:2px; }
+.ov-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr)); align-items:start; }
+.ov-col > .sa-card:last-child { margin-bottom:0; }
+.ov-group { margin-top:14px; }
+.ov-gh { display:flex; align-items:center; gap:10px; margin-bottom:8px; }
+.ov-gt { font-size:11.5px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+.ov-dots { display:inline-flex; gap:4px; }
+.ov-dots i { width:9px; height:9px; border-radius:50%; background:rgba(255,255,255,.12); }
+.c-g { --ov-c:var(--sa-green); } .c-p { --ov-c:var(--sa-purple); } .c-d { --ov-c:var(--sa-gold); } .c-h { --ov-c:var(--sa-blue); }
+.ov-gt { color:var(--ov-c); } .ov-dots i.on { background:var(--ov-c); }
+.ov-tiles { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.ov-tiles-3 { grid-template-columns:repeat(3,1fr); margin-top:12px; }
+.ov-tile { background:rgba(0,0,0,.28); border-radius:12px; padding:9px 12px 9px 14px; border-left:3px solid var(--ov-c, var(--sa-line)); min-width:0; }
+.ov-group .ov-tile { border-left-color:var(--ov-c); }
+.ov-tv { font-size:20px; font-weight:800; font-variant-numeric:tabular-nums; letter-spacing:-.01em; }
+.ov-tl { font-size:11.5px; color:var(--sa-mut); margin-top:1px; }
+.ov-nc { font-size:15px; color:var(--sa-mut); } .ov-why { font-size:11px; color:var(--sa-gold); margin-top:3px; }
+.ov-chart { width:100%; height:auto; display:block; margin-top:8px; }
+.ov-ax { font-size:11px; fill:var(--sa-mut); font-variant-numeric:tabular-nums; }
+.ov-ax-b { fill:var(--sa-fg); font-weight:700; }
+.ov-ax-m { font-size:10.5px; }
+.ov-bar { cursor:default; outline:none; }
+.ov-bar:hover, .ov-bar:focus { filter:brightness(1.25); }
+.ov-legend { display:flex; gap:18px; font-size:12px; color:var(--sa-mut); margin-top:4px; }
+.ov-legend div { display:flex; align-items:center; gap:6px; }
+.ov-legend .sw { width:12px; height:12px; border-radius:3px; display:inline-block; }
+.ov-q-grid { display:grid; grid-template-columns:1.25fr 1fr; gap:18px; margin-top:10px; align-items:center; }
+@media (max-width:560px) { .ov-q-grid { grid-template-columns:1fr; } }
+.ov-slider { margin:0 0 14px; }
+.ov-sl-h { display:flex; justify-content:space-between; gap:10px; font-size:12.5px; margin-bottom:6px; }
+.ov-sl-h b { font-variant-numeric:tabular-nums; white-space:nowrap; }
+.ov-sl-h b.pos { color:var(--sa-green); } .ov-sl-h b.neg { color:var(--sa-red); }
+.ov-track { position:relative; height:8px; border-radius:4px; background:linear-gradient(90deg, #c0453d 0 33%, #c9962f 33% 66%, #2f9e6d 66% 100%); outline:none; }
+.ov-knob { position:absolute; top:50%; width:16px; height:16px; margin:-8px 0 0 -8px; border-radius:50%; background:#f4f1ea; box-shadow:0 0 0 2px #1c1813; }
+.ov-q-right { text-align:center; }
+.ov-ring-s2 { width:128px; height:128px; }
+.ov-ring-v2 { font-size:24px; font-weight:800; fill:var(--sa-fg); }
+.ov-q-cap { font-weight:700; font-size:13px; margin-top:4px; }
+.ov-roic { text-align:left; margin-top:14px; }
+.ov-rbar { position:relative; height:12px; border-radius:6px; background:rgba(255,255,255,.08); outline:none; }
+.ov-rfill { position:absolute; left:0; top:0; bottom:0; border-radius:6px; }
+.ov-rfill.pos { background:var(--sa-green); } .ov-rfill.neg { background:var(--sa-red); }
+.ov-rwacc { position:absolute; top:-3px; bottom:-3px; width:2px; background:#f4f1ea; box-shadow:0 0 0 2px #1c1813; }
+.ov-rleg { display:flex; justify-content:space-between; font-size:11px; color:var(--sa-mut); margin-top:4px; }
+.ov-zl { display:flex; justify-content:space-between; font-size:11.5px; font-weight:700; margin:16px 0 4px; }
+.ov-zl .g { color:var(--sa-green); } .ov-zl .y { color:var(--sa-gold); } .ov-zl .r { color:var(--sa-red); }
+.ov-fscale { position:relative; height:112px; margin:0 6px; }
+.ov-zones { position:absolute; left:0; right:0; top:46px; height:18px; }
+.ov-zones i { position:absolute; top:0; bottom:0; }
+.ov-zones .z-g { left:0; background:rgba(62,207,142,.55); border-radius:9px 0 0 9px; }
+.ov-zones .z-y { background:rgba(232,176,74,.6); }
+.ov-zones .z-r { background:rgba(255,90,79,.55); border-radius:0 9px 9px 0; }
+.ov-fmark { position:absolute; transform:translateX(-50%); text-align:center; white-space:nowrap; outline:none; }
+.ov-fmark b { display:block; font-size:15px; font-variant-numeric:tabular-nums; }
+.ov-fmark span { display:block; font-size:10.5px; color:var(--sa-mut); }
+.ov-fmark::after { content:""; position:absolute; left:50%; width:3px; margin-left:-1.5px; background:#f4f1ea; box-shadow:0 0 0 2px #1c1813; border-radius:2px; }
+.ov-fmark.fv { top:0; } .ov-fmark.fv::after { top:100%; height:30px; margin-top:2px; }
+.ov-fmark.px { top:76px; } .ov-fmark.px::after { bottom:100%; height:30px; margin-bottom:2px; background:var(--sa-fg); }
+.ov-fmark.px b { color:var(--sa-fg); }
+.ov-fmark.sc { top:48px; width:0; } .ov-fmark.sc::after { top:0; height:14px; width:2px; margin-left:-1px; background:rgba(0,0,0,.55); box-shadow:none; }
+.ov-chips { display:flex; gap:6px; flex-wrap:wrap; }
+.ov-strip { margin-top:16px; }
+.ov-st-t { font-weight:700; }
+.ov-st-track { position:relative; height:26px; border-radius:13px; background:rgba(255,255,255,.05); }
+.ov-st-range { position:absolute; top:7px; height:12px; border-radius:6px; background:rgba(91,141,239,.35); outline:none; }
+.ov-st-med { position:absolute; top:3px; width:3px; height:20px; margin-left:-1.5px; background:var(--sa-gold); border-radius:2px; outline:none; }
+.ov-st-now { position:absolute; top:4px; width:18px; height:18px; margin-left:-9px; border-radius:50%; background:#f4f1ea; box-shadow:0 0 0 2px #1c1813; outline:none; }
+.ov-st-now.hi { background:var(--sa-red); } .ov-st-now.lo { background:var(--sa-green); }
+.ov-st-ax { display:flex; justify-content:space-between; font-size:10.5px; color:var(--sa-mut); margin-top:3px; }
+.ov-st-leg { font-size:12px; color:var(--sa-mut); }
+.ov-st-key { display:flex; flex-wrap:wrap; gap:6px 16px; font-size:11.5px; color:var(--sa-mut); margin-top:14px; }
+.ov-st-key div { display:flex; align-items:center; gap:6px; }
+.ov-st-key i { display:inline-block; }
+.ov-st-key .k-range { width:18px; height:8px; border-radius:4px; background:rgba(91,141,239,.35); }
+.ov-st-key .k-med { width:3px; height:12px; background:var(--sa-gold); }
+.ov-st-key .k-now { width:11px; height:11px; border-radius:50%; background:#f4f1ea; }
+.ov-tip { position:fixed; z-index:50; max-width:280px; background:#0f0d0a; color:#f4f1ea; border:1px solid rgba(255,255,255,.18); border-radius:8px; padding:6px 9px; font:12px/1.4 system-ui, sans-serif; pointer-events:none; box-shadow:0 6px 18px rgba(0,0,0,.5); }
+.ov-foot { margin-top:4px; }
+.ct-badges { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:4px 0 10px; font-size:13px; color:var(--sa-mut); }
+.ct-lines { margin:0 0 6px; padding-left:18px; line-height:1.55; font-size:14px; }
+.ct-lines li { margin-bottom:4px; }
+.ct-tiles { grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); }
+.ct-sub { font-size:11.5px; color:var(--sa-mut); margin-top:2px; }
+.ct-span { display:flex; gap:6px; }
+.ct-btn { cursor:pointer; }
+.ct-btn.on { background:var(--sa-fg); color:#14110c; border-color:var(--sa-fg); }
+.ct-legend { display:flex; flex-wrap:wrap; gap:14px; font-size:12px; color:var(--sa-mut); margin:2px 0 6px; }
+.ct-lg { display:inline-flex; align-items:center; gap:6px; }
+.ct-lg i { display:inline-block; width:18px; border-top:2px solid; }
+.ct-lg i.dash { border-top-style:dashed; }
+.ct-table td, .ct-table th { white-space:nowrap; }
+.ct-lv td:last-child { white-space:normal; color:var(--sa-mut); font-size:12px; min-width:180px; }
+.ct-now td { font-weight:700; background:rgba(255,255,255,.05); }
+.ct-tag { display:inline-block; min-width:22px; text-align:center; border-radius:5px; font-weight:700; font-size:11px; padding:1px 4px; }
+.ct-tag.sup { color:#3ecf8e; background:rgba(62,207,142,.18); }
+.ct-tag.res { color:#ff5a4f; background:rgba(255,90,79,.18); }
+.ct-move { margin:0 0 8px; font-size:13.5px; }
+.nv-resume { background:rgba(255,255,255,.05); border-left:3px solid var(--sa-gold); padding:10px 12px; border-radius:6px; margin-bottom:12px; line-height:1.5; }
+.nv-ev { border:1px solid var(--sa-line); border-radius:10px; padding:12px 14px; margin-bottom:10px; }
+.nv-ev-h, .nv-item-h { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:6px; }
+.nv-date { font-size:12px; color:var(--sa-mut); }
+.nv-b { display:inline-block; font-size:11px; font-weight:700; border-radius:999px; padding:2px 8px; border:1px solid var(--sa-line); color:var(--sa-mut); }
+.nv-b.imp.hi { color:#ffb020; border-color:rgba(255,176,32,.5); }
+.nv-b.imp.md { color:var(--sa-fg); }
+.nv-b.cat { color:var(--sa-fg); background:rgba(255,255,255,.06); }
+.nv-kv { display:grid; grid-template-columns:150px 1fr; gap:10px; font-size:13.5px; line-height:1.5; margin:4px 0; }
+.nv-kv b { color:var(--sa-mut); font-weight:600; }
+.nv-kv.good b { color:#3ecf8e; } .nv-kv.bad b { color:#ff5a4f; }
+.nv-cl { margin-bottom:4px; }
+.nv-two { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:8px 0; }
+.nv-col ul { margin:4px 0 0; padding-left:18px; font-size:13.5px; line-height:1.5; }
+.nv-col.good h3 { color:#3ecf8e; } .nv-col.bad h3 { color:#ff5a4f; }
+.nv-watch { font-size:13px; color:var(--sa-mut); margin:6px 0; }
+.nv-foot { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:10px; }
+.nv-an { display:flex; flex-wrap:wrap; align-items:center; gap:8px; font-size:13.5px; padding:6px 0; border-bottom:1px solid var(--sa-line); }
+.nv-item { padding:10px 0; border-bottom:1px solid var(--sa-line); }
+.nv-t { font-weight:600; font-size:14.5px; margin-bottom:4px; }
+.nv-t a { color:var(--sa-fg); text-decoration:underline; text-decoration-color:rgba(255,255,255,.3); text-underline-offset:3px; }
+.nv-t a:hover { text-decoration-color:var(--sa-gold); }
+.nv-ex { margin:4px 0; font-size:13.5px; line-height:1.5; }
+@media (max-width:640px) { .nv-kv { grid-template-columns:1fr; gap:2px; } .nv-two { grid-template-columns:1fr; } }
+.ov-adj.unk { color:var(--sa-mut); border-color:var(--sa-line); background:rgba(255,255,255,.04); }
+.ov-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; margin-top:12px; }
+.sa-md h3 { font-size:15px; margin:14px 0 6px; } .sa-md p { margin:0 0 8px; } .sa-md ul { margin:0 0 8px; padding-left:20px; }
+.rc-head-g { display:grid; grid-template-columns:auto 1fr; gap:18px 28px; align-items:start; }
+@media (max-width:640px) { .rc-head-g { grid-template-columns:1fr; } }
+.rc-score { text-align:center; min-width:130px; padding:10px 0; }
+.rc-big { font-size:54px; font-weight:800; line-height:1; color:var(--sa-gold); font-variant-numeric:tabular-nums; }
+.rc-of { color:var(--sa-mut); font-size:13px; } .rc-alt { font-size:12.5px; margin-top:4px; }
+.rc-cap { font-size:11px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; margin-top:8px; }
+.rc-bal { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 12px; }
+.rc-hz { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr)); gap:10px; }
+.rc-h { background:rgba(0,0,0,.28); border-radius:14px; padding:12px 14px; border-top:3px solid var(--sa-line); }
+.rc-h.good { border-top-color:var(--sa-green); } .rc-h.mid { border-top-color:var(--sa-gold); } .rc-h.bad { border-top-color:var(--sa-red); }
+.rc-h-n { font-size:12px; color:var(--sa-mut); font-weight:600; }
+.rc-h-v b { font-size:28px; font-weight:800; font-variant-numeric:tabular-nums; } .rc-h-v span { color:var(--sa-mut); margin-left:3px; }
+.rc-h-l { font-weight:700; }
+.rc-h.good .rc-h-l { color:var(--sa-green); } .rc-h.mid .rc-h-l { color:var(--sa-gold); } .rc-h.bad .rc-h-l { color:var(--sa-red); }
+.rc-h-b { font-size:11.5px; color:var(--sa-mut); margin-top:6px; }
+.rc-sw { display:grid; gap:4px; margin-top:12px; font-size:13px; }
+.rc-fan { width:100%; height:auto; display:block; margin-top:8px; }
+.rc-fan-l { fill:var(--sa-fg); font-weight:600; }
+.rc-sw-h { background:#c9c2b6; } .rc-sw-m { background:var(--sa-gold); } .rc-sw-b { background:rgba(232,176,74,.25); }
+.rc-tbl td { vertical-align:top; } .rc-ret { font-size:11.5px; margin-top:2px; } .rc-ret.pos { color:var(--sa-green); } .rc-ret.neg { color:var(--sa-red); }
+.rc-an { margin:12px 0 0; font-size:13px; } .rc-an-n { color:var(--sa-gold); font-size:12.5px; margin-top:4px; }
+.rc-1000 { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0; }
+.rc-1000-t { font-weight:700; }
+.rc-hyp { margin:6px 0 0; padding-left:20px; font-size:12.5px; } .rc-hyp li { margin:4px 0; }
+.rc-rk { margin:12px 0 0; }
+.rc-flags { color:var(--sa-red); font-size:12.5px; margin:12px 0 0; }
+.rc-sec { margin-top:18px; }
+.rc-sec-t { font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:var(--sa-gold); margin:0 0 6px; }
+.rc-it { padding:10px 0; border-bottom:1px solid rgba(255,255,255,.06); }
+.rc-it-h { display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; }
+.rc-it-n { font-weight:700; min-width:200px; } .rc-it-v { font-variant-numeric:tabular-nums; }
+.rc-it-w { font-size:12px; color:var(--sa-mut); margin-top:3px; }
+.rc-it-y { font-size:13px; margin-top:3px; }
+
+.ov-legend .sw-h { background:repeating-linear-gradient(45deg, #5b8def 0 2px, rgba(91,141,239,.25) 2px 4px); }
+.ov-score-row { margin:0 0 14px; }
+.ov-sn { font-weight:700; }
+.ov-sv { display:inline-flex; align-items:center; gap:8px; }
+.ov-adj { font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px; border:1px solid; white-space:nowrap; }
+.ov-adj.good { color:var(--sa-green); border-color:rgba(62,207,142,.5); background:rgba(62,207,142,.1); }
+.ov-adj.mid { color:var(--sa-gold); border-color:rgba(232,176,74,.5); background:rgba(232,176,74,.1); }
+.ov-adj.bad { color:var(--sa-red); border-color:rgba(255,90,79,.5); background:rgba(255,90,79,.1); }
+.ov-sr-l { font-size:11.5px; color:var(--sa-mut); margin-top:5px; }
+.ov-q-empty { background:rgba(0,0,0,.25); border:1px dashed var(--sa-line); border-radius:12px; padding:12px 14px; font-size:13px; }
+.ov-q-empty p { margin:6px 0 0; color:var(--sa-mut); }
+.ov-q-others { display:grid; grid-template-columns:1fr 1fr; gap:4px 22px; margin-top:16px; padding-top:14px; border-top:1px solid var(--sa-line); }
+@media (max-width:560px) { .ov-q-others { grid-template-columns:1fr; } }
+.ov-est-top { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:18px 28px; margin-top:12px; }
+.ov-tg-track { position:relative; height:26px; border-radius:13px; background:rgba(255,255,255,.05); }
+.ov-tg-range { position:absolute; top:7px; height:12px; border-radius:6px; background:rgba(91,141,239,.35); outline:none; }
+.ov-tg-mean { position:absolute; top:3px; width:3px; height:20px; margin-left:-1.5px; background:var(--sa-gold); border-radius:2px; outline:none; }
+.ov-tg-px { position:absolute; top:4px; width:18px; height:18px; margin-left:-9px; border-radius:50%; background:#f4f1ea; box-shadow:0 0 0 2px #1c1813; outline:none; }
+.ov-reco { display:flex; gap:2px; height:14px; border-radius:7px; overflow:hidden; }
+.ov-reco i { display:block; min-width:4px; outline:none; }
+.ov-reco-leg { flex-wrap:wrap; gap:6px 14px; margin-top:8px; }
+.ov-tbl-wrap { overflow-x:auto; margin-top:16px; }
+.ov-tbl { border-collapse:collapse; width:100%; font-size:12.5px; font-variant-numeric:tabular-nums; }
+.ov-tbl th { text-align:left; color:var(--sa-mut); font-weight:600; font-size:11.5px; padding:6px 8px; border-bottom:1px solid var(--sa-line); white-space:nowrap; }
+.ov-tbl td { padding:7px 8px; border-bottom:1px solid rgba(255,255,255,.05); white-space:nowrap; }
+.ov-tbl td:first-child { font-weight:700; }
+.ov-changes, .ov-pub { margin-top:16px; }
+.ov-ch, .ov-pub-h { display:flex; flex-wrap:wrap; align-items:center; gap:4px 10px; font-size:12.5px; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.05); }
+.ov-ch-d { color:var(--sa-mut); font-variant-numeric:tabular-nums; min-width:88px; }
+.ov-pub-i { border-bottom:1px solid rgba(255,255,255,.05); padding-bottom:6px; }
+.ov-pub-i .ov-pub-h { border-bottom:0; }
+.ov-pub-w { margin:0 0 0 98px; font-size:12.5px; color:var(--sa-fg); opacity:.9; }
+.ov-pub-w a { color:var(--sa-gold); }
+@media (max-width:560px) { .ov-pub-w { margin-left:0; } }
+.ov-tip { white-space:pre-line; }
+
+.sa-chip[hidden] { display:none; }
+.sa-cta { display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; padding:12px 16px; margin:0 0 14px; border-radius:14px; border:1px solid var(--sa-line); background:rgba(0,0,0,.22); font-size:13px; }
+.sa-cta.empty { border:1px dashed var(--sa-gold); background:rgba(232,176,74,.07); padding:18px; }
+.sa-cta.empty b { font-size:15px; }
+.sa-cta p { margin:4px 0 0; color:var(--sa-mut); }
+.sa-alert { cursor:pointer; font:inherit; font-size:inherit; } .sa-alert.att { color:#1a1610; background:var(--sa-gold); border-color:var(--sa-gold); font-weight:700; } .sa-alert.inf { color:var(--sa-mut); background:transparent; }
+.sa-al { padding:10px 0; border-bottom:1px solid rgba(255,255,255,.07); } .sa-al b { display:block; } .sa-al span { font-size:13px; }
+.sa-namerow { display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; }
+.sa-btn { appearance:none; font:inherit; font-size:12.5px; font-weight:600; color:var(--sa-fg); background:rgba(0,0,0,.35); border:1px solid var(--sa-line); border-radius:999px; padding:5px 12px; cursor:pointer; white-space:nowrap; }
+.sa-btn:hover { border-color:var(--sa-gold); color:var(--sa-gold); }
+.sa-btn:focus-visible { outline:2px solid var(--sa-gold); outline-offset:2px; }
+.sa-btn[disabled] { opacity:.45; cursor:progress; }
+.sa-btn-main { background:var(--sa-gold); color:#1a1610; border-color:var(--sa-gold); }
+.sa-btn-main:hover { color:#1a1610; filter:brightness(1.08); }
+.sa-btn-danger:hover { border-color:var(--sa-red); color:var(--sa-red); }
+.sa-pick { flex-wrap:wrap; }
+.sa-pick .sa-btn { margin-left:2px; }
+.sa-modal { max-width:min(920px, 94vw); width:100%; border:1px solid var(--sa-line); border-radius:18px; background:#1a1610; color:var(--sa-fg); padding:0; box-shadow:0 20px 60px rgba(0,0,0,.6); }
+.sa-modal::backdrop { background:rgba(0,0,0,.6); }
+.sa-modal-h { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:14px 18px; border-bottom:1px solid var(--sa-line); }
+.sa-modal-b { padding:16px 18px 18px; max-height:75vh; overflow:auto; }
+.sa-modal-b p { margin:0 0 10px; }
+.sa-log { white-space:pre-wrap; font:12px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; color:var(--sa-mut); background:rgba(0,0,0,.35); border-radius:10px; padding:10px 12px; margin:10px 0 0; max-height:260px; overflow:auto; }
+.sa-input { font:inherit; color:var(--sa-fg); background:rgba(0,0,0,.35); border:1px solid var(--sa-line); border-radius:10px; padding:7px 10px; min-width:min(320px, 70vw); }
+.sa-results { display:grid; gap:6px; margin-top:12px; }
+.sa-result { text-align:left; border-radius:12px; padding:8px 12px; }
+.sa-frame { width:100%; height:68vh; border:0; border-radius:12px; background:#fff; }
+.sa-spin { display:inline-block; width:14px; height:14px; border:2px solid var(--sa-line); border-top-color:var(--sa-gold); border-radius:50%; animation:sa-rot .8s linear infinite; vertical-align:-2px; margin-right:8px; }
+@keyframes sa-rot { to { transform:rotate(360deg); } }
+.sa-ev { display:grid; grid-template-columns:118px 1fr; gap:4px 14px; padding:9px 0; border-bottom:1px solid rgba(255,255,255,.06); }
+.sa-ev-d { font-weight:700; font-variant-numeric:tabular-nums; color:var(--sa-gold); }
+.sa-ev-in { color:var(--sa-mut); font-size:12px; font-weight:400; }
+.sa-ev-t { font-weight:600; }
+.sa-ev-s { grid-column:2; font-size:11.5px; color:var(--sa-mut); }
+.sa-news a { color:var(--sa-fg); text-decoration:none; font-weight:600; }
+.sa-news a:hover { color:var(--sa-gold); text-decoration:underline; }
+.sa-offline { font-size:12px; color:var(--sa-mut); }
+
+</style>
+
+<div class="sa" lang="fr">
+  <header class="sa-head" id="entete">
+    <div class="sa-id">
+      <div class="sa-logo" data-draw="v" data-s="companies" data-f="initials" data-fmt="text" aria-hidden="true">—</div>
+      <div>
+        <div class="sa-chips">
+          <span class="sa-chip"><span class="sa-dot"></span><span data-draw="v" data-s="companies" data-f="as_of" data-fmt="text">—</span></span>
+          <span class="sa-chip" data-draw="v" data-s="companies" data-f="country" data-fmt="text">—</span>
+          <span class="sa-chip sa-chip-ok" data-draw="v" data-s="companies" data-f="tag" data-fmt="text">—</span>
+          <span class="sa-chip" data-draw="nextdate"></span>
+          <button type="button" class="sa-chip sa-alert" id="sa-alerts" data-draw="alertchip" style="display:none"></button>
+        </div>
+        <div class="sa-namerow"><h1 class="sa-name"><span data-draw="v" data-s="companies" data-f="name" data-fmt="text">—</span><span class="sa-tk" data-draw="v" data-s="companies" data-f="ticker" data-fmt="text">—</span></h1>
+          <button class="sa-btn sa-btn-main" id="sa-refresh" type="button" title="Télécharger les derniers cours, chiffres, dates et nouvelles de cette action">⟳ Actualiser</button></div>
+        <p class="sa-sub"><span data-draw="v" data-s="companies" data-f="sector" data-fmt="text">—</span> · <span data-draw="v" data-s="companies" data-f="listing" data-fmt="text">—</span></p>
+      </div>
+    </div>
+    <div class="sa-gauges">
+      <div class="sa-gauge" id="jauge-entree">
+        <div class="sa-gauge-box" data-draw="gauge" data-kind="entry" data-source="synthese_technique"></div>
+        <div class="sa-gauge-cap">Fenêtre d'entrée</div>
+      </div>
+      <div class="sa-gauge" id="jauge-momentum">
+        <div class="sa-gauge-box" data-draw="gauge" data-kind="momentum" data-source="synthese_technique"></div>
+        <div class="sa-gauge-cap">Momentum 12 mois</div>
+      </div>
+    </div>
+  </header>
+
+  <p class="sa-lead" id="resume">Dernier cours <b class="sa-lead-b" data-draw="v" data-s="synthese_technique" data-f="last" data-fmt="money2">—</b>,
+    soit un écart de <b class="sa-lead-b" data-draw="v" data-s="synthese_technique" data-f="sigma_gap" data-fmt="sigma">—</b> par rapport à la tendance des
+    <span data-draw="v" data-s="synthese_technique" data-f="years" data-fmt="int">—</span> dernières années.
+    Avis de l'analyse : <b class="sa-lead-b" data-draw="v" data-s="companies" data-f="verdict" data-fmt="text">—</b>
+    (<span data-draw="v" data-s="companies" data-f="verdict_line" data-fmt="text">—</span>).</p>
+
+  <div class="sa-pick"><label for="sa-ticker">Action analysée</label>
+    <select id="sa-ticker" class="dash-select" data-draw="ticker" data-source="companies" aria-label="Action analysée"></select>
+    <button class="sa-btn" id="sa-add" type="button">＋ Ajouter une action</button>
+    <button class="sa-btn sa-btn-danger" id="sa-remove" type="button">Supprimer cette action</button>
+    <button class="sa-btn" id="sa-report" type="button">Rapport à jour</button>
+    <span class="sa-offline" id="sa-offline" hidden>Boutons inactifs : la page est ouverte sans le serveur (lancez start.sh, puis http://localhost:8765).</span>
+  </div>
+
+  <nav class="sa-tabs" role="tablist" aria-label="Volets de l'analyse">
+    <button class="sa-tab" role="tab" data-tab="vue" aria-selected="true">Vue d'ensemble</button>
+    <button class="sa-tab" role="tab" data-tab="technique" aria-selected="false">Technique</button>
+    <button class="sa-tab" role="tab" data-tab="court" aria-selected="false">Court terme</button>
+    <button class="sa-tab" role="tab" data-tab="fondamentaux" aria-selected="false">Fondamentaux</button>
+    <button class="sa-tab" role="tab" data-tab="valorisation" aria-selected="false">Valorisation</button>
+    <button class="sa-tab" role="tab" data-tab="qualitatif" aria-selected="false">Qualitatif</button>
+    <button class="sa-tab" role="tab" data-tab="these" aria-selected="false">Thèse</button>
+    <button class="sa-tab" role="tab" data-tab="agenda" aria-selected="false">Agenda et nouvelles</button>
+    <button class="sa-tab" role="tab" data-tab="recap" aria-selected="false">Récap</button>
+  </nav>
+
+  <!-- ================= TECHNIQUE ================= -->
+  <section id="vue" data-page>
+    <div data-draw="overview"></div>
+  </section>
+
+  <section id="court" data-page hidden>
+    <div data-draw="court"></div>
+  </section>
+
+  <section id="technique" data-page hidden>
+    <div class="sa-card" id="regression">
+      <div class="sa-card-head">
+        <h2 class="sa-h2">Droite de <em class="sa-red">régression</em></h2>
+        <div class="sa-chips">
+          <span class="sa-chip" data-tone="trend">Tendance <span data-draw="v" data-s="synthese_technique" data-f="trend_pct" data-fmt="pct1s">—</span> par an</span>
+          <span class="sa-chip" data-tone="gap">Écart <span data-draw="v" data-s="synthese_technique" data-f="sigma_gap" data-fmt="sigma">—</span></span>
+        </div>
+      </div>
+      <div class="sa-chart sa-h-reg" data-draw="reg" data-source="technique"></div>
+      <div class="sa-legend">
+        <span class="sa-key"><i class="sa-sw" style="background:var(--sa-blue)"></i>Cours mensuel</span>
+        <span class="sa-key"><i class="sa-sw" style="background:#fff"></i>Tendance</span>
+        <span class="sa-key"><i class="sa-sw" style="background:var(--sa-red)"></i>+1 et +2 écarts-types</span>
+        <span class="sa-key"><i class="sa-sw" style="background:var(--sa-green)"></i>−1 et −2 écarts-types</span>
+      </div>
+      <p class="sa-note">Un écart supérieur à +2 écarts-types signifie que le cours est historiquement loin au-dessus de sa tendance ; ce n'est pas une prévision de baisse.</p>
+    </div>
+
+    <div class="sa-grid">
+      <div class="sa-card" id="fibonacci">
+        <div class="sa-card-head"><h2 class="sa-h2">Retracement <em class="sa-red">Fibo</em></h2>
+          <span class="sa-chip">Du plus bas <span data-draw="v" data-s="synthese_technique" data-f="swing_low" data-fmt="money1">—</span> au plus haut <span data-draw="v" data-s="synthese_technique" data-f="swing_high" data-fmt="money1">—</span></span></div>
+        <div class="sa-chart sa-h-fib" data-draw="fib" data-source="technique fibonacci profil_prix"></div>
+        <div class="sa-legend">
+          <span class="sa-key"><i class="sa-sw" style="background:var(--sa-teal)"></i>Cours mensuel</span>
+          <span class="sa-key"><i class="sa-sw" style="background:var(--sa-orange)"></i>Moyenne mobile 50 mois</span>
+          <span class="sa-key"><i class="sa-sw" style="background:rgba(255,255,255,.35);height:8px"></i>Mois passés à ce niveau de cours</span>
+        </div>
+      </div>
+      <div class="sa-card" id="indicateurs">
+        <div class="sa-card-head"><h2 class="sa-h2">Indicateurs <em class="sa-red">clés</em></h2></div>
+        <h3 class="sa-h3">MACD mensuel (12, 26, 9)</h3>
+        <div class="sa-chart sa-h-ind" data-draw="macd" data-source="technique"></div>
+        <h3 class="sa-h3">RSI 14 mois <span class="sa-chip"><span data-draw="v" data-s="synthese_technique" data-f="rsi" data-fmt="d1">—</span></span> <span class="sa-chip">moyenne 9 mois <span data-draw="v" data-s="synthese_technique" data-f="rsi_avg" data-fmt="d1">—</span></span></h3>
+        <div class="sa-chart sa-h-ind" data-draw="rsi" data-source="technique"></div>
+      </div>
+    </div>
+    <p class="sa-note"><span data-draw="v" data-s="companies" data-f="price_basis" data-fmt="text">—</span> Le volume n'étant pas disponible, l'indicateur d'accumulation de Chaikin est remplacé par le MACD et le profil de volume par le temps passé à chaque niveau de cours.</p>
+  </section>
+
+  <!-- ================= FONDAMENTAUX ================= -->
+  <section id="fondamentaux" data-page hidden>
+    <div class="sa-tiles" id="chiffres-cles">
+      <div class="sa-tile"><div class="sa-tile-l">Chiffre d'affaires, 12 mois</div><div class="sa-tile-v"><span data-draw="v" data-s="fondamentaux" data-f="revenue" data-k="12 mois" data-fmt="bn">—</span></div><div class="sa-tile-c">2025 : <span data-draw="v" data-s="fondamentaux" data-f="revenue" data-k="2025" data-fmt="bn">—</span></div></div>
+      <div class="sa-tile"><div class="sa-tile-l">Marge opérationnelle, 12 mois</div><div class="sa-tile-v"><span data-draw="v" data-s="fondamentaux" data-f="op_margin" data-k="12 mois" data-fmt="pct1">—</span></div><div class="sa-tile-c">2025 : <span data-draw="v" data-s="fondamentaux" data-f="op_margin" data-k="2025" data-fmt="pct1">—</span></div></div>
+      <div class="sa-tile"><div class="sa-tile-l">Résultat net, 12 mois</div><div class="sa-tile-v"><span data-draw="v" data-s="fondamentaux" data-f="net_income" data-k="12 mois" data-fmt="bn">—</span></div><div class="sa-tile-c">2025 : <span data-draw="v" data-s="fondamentaux" data-f="net_income" data-k="2025" data-fmt="bn">—</span></div></div>
+      <div class="sa-tile"><div class="sa-tile-l">Cash-flow libre, 12 mois</div><div class="sa-tile-v"><span data-draw="v" data-s="fondamentaux" data-f="fcf" data-k="12 mois" data-fmt="bn">—</span></div><div class="sa-tile-c">2025 : <span data-draw="v" data-s="fondamentaux" data-f="fcf" data-k="2025" data-fmt="bn">—</span></div></div>
+      <div class="sa-tile"><div class="sa-tile-l">ROE, 12 mois</div><div class="sa-tile-v"><span data-draw="v" data-s="fondamentaux" data-f="roe" data-k="12 mois" data-fmt="pct1">—</span></div><div class="sa-tile-c">2025 : <span data-draw="v" data-s="fondamentaux" data-f="roe" data-k="2025" data-fmt="pct1">—</span></div></div>
+      <div class="sa-tile"><div class="sa-tile-l">Dette / EBITDA, 12 mois</div><div class="sa-tile-v"><span data-draw="v" data-s="fondamentaux" data-f="debt_ebitda" data-k="12 mois" data-fmt="x2">—</span></div><div class="sa-tile-c">2025 : <span data-draw="v" data-s="fondamentaux" data-f="debt_ebitda" data-k="2025" data-fmt="x2">—</span></div></div>
+    </div>
+
+    <div class="sa-grid">
+      <div class="sa-card" id="ca-marge"><div class="sa-card-head"><h2 class="sa-h2">Chiffre d'affaires et <em class="sa-red">marge</em></h2></div>
+        <div class="sa-chart sa-h-bar" data-draw="rev" data-source="fondamentaux"></div>
+        <div class="sa-legend"><span class="sa-key"><i class="sa-sw" style="background:var(--sa-blue);height:8px"></i>Chiffre d'affaires, en milliards</span><span class="sa-key"><i class="sa-sw" style="background:var(--sa-gold)"></i>Marge opérationnelle</span></div></div>
+      <div class="sa-card" id="cash-distributions"><div class="sa-card-head"><h2 class="sa-h2">Cash-flow libre et <em class="sa-red">distributions</em></h2></div>
+        <div class="sa-chart sa-h-bar" data-draw="cash" data-source="fondamentaux"></div>
+        <div class="sa-legend"><span class="sa-key"><i class="sa-sw" style="background:var(--sa-teal);height:8px"></i>Cash-flow libre, en milliards</span><span class="sa-key"><i class="sa-sw" style="background:var(--sa-orange);height:8px"></i>Dividendes et rachats, en milliards</span></div></div>
+    </div>
+
+    <div class="sa-card" id="etats-financiers">
+      <div class="sa-card-head"><h2 class="sa-h2">Cinq ans d'états <em class="sa-red">financiers</em></h2></div>
+      <h3 class="sa-h3">Compte de résultat (montants en milliards)</h3>
+      <div class="sa-scroll"><table class="sa-table" data-source="fondamentaux" data-row-key="row_id"><thead><tr>
+        <th class="sa-th sa-th-l" data-field="period">Période</th><th class="sa-th" data-field="revenue" data-fmt="amt">Chiffre d'affaires</th><th class="sa-th" data-field="operating_income" data-fmt="amt">Résultat opérationnel</th><th class="sa-th" data-field="net_income" data-fmt="amt">Résultat net</th><th class="sa-th" data-field="eps" data-fmt="d2">Bénéfice par action</th><th class="sa-th" data-field="gross_margin" data-fmt="pct1">Marge brute</th><th class="sa-th" data-field="op_margin" data-fmt="pct1">Marge opérationnelle</th><th class="sa-th" data-field="net_margin" data-fmt="pct1">Marge nette</th>
+      </tr></thead><tbody data-draw="rows"></tbody></table></div>
+      <h3 class="sa-h3">Flux de trésorerie et distributions (montants en milliards)</h3>
+      <div class="sa-scroll"><table class="sa-table" data-source="fondamentaux" data-row-key="row_id"><thead><tr>
+        <th class="sa-th sa-th-l" data-field="period">Période</th><th class="sa-th" data-field="ocf" data-fmt="amt">Flux d'exploitation</th><th class="sa-th" data-field="fcf" data-fmt="amt">Cash-flow libre</th><th class="sa-th" data-field="fcf_conversion" data-fmt="pct0">Cash-flow libre / résultat net</th><th class="sa-th" data-field="dividends_paid" data-fmt="amt">Dividendes</th><th class="sa-th" data-field="buybacks" data-fmt="amt">Rachats</th><th class="sa-th" data-field="returns" data-fmt="amt">Total distribué</th><th class="sa-th" data-field="payout" data-fmt="pct0">Taux de distribution</th>
+      </tr></thead><tbody data-draw="rows"></tbody></table></div>
+      <h3 class="sa-h3">Bilan et rentabilité</h3>
+      <div class="sa-scroll"><table class="sa-table" data-source="fondamentaux" data-row-key="row_id"><thead><tr>
+        <th class="sa-th sa-th-l" data-field="period">Période</th><th class="sa-th" data-field="cash" data-fmt="amt">Trésorerie (milliards)</th><th class="sa-th" data-field="lt_debt" data-fmt="amt">Dette long terme (milliards)</th><th class="sa-th" data-field="debt_equity" data-fmt="x2">Dette / fonds propres</th><th class="sa-th" data-field="debt_ebitda" data-fmt="x2">Dette / EBITDA</th><th class="sa-th" data-field="current_ratio" data-fmt="d2">Liquidité générale</th><th class="sa-th" data-field="quick_ratio" data-fmt="d2">Liquidité immédiate</th><th class="sa-th" data-field="roe" data-fmt="pct1">ROE</th><th class="sa-th" data-field="roic" data-fmt="pct1">ROIC</th>
+      </tr></thead><tbody data-draw="rows"></tbody></table></div>
+      <p class="sa-note">« 12 mois » désigne les douze derniers mois publiés à la date d'arrêté indiquée dans les sources. <span data-draw="v" data-s="companies" data-f="fund_note" data-fmt="text">—</span></p>
+    </div>
+
+    <div class="sa-card" id="dernier-trimestre">
+      <div class="sa-card-head"><h2 class="sa-h2">Dernier <em class="sa-red">trimestre</em></h2></div>
+      <div class="sa-scroll"><table class="sa-table" data-source="quarter" data-row-key="row_id"><thead><tr>
+        <th class="sa-th sa-th-l" data-field="metric">Indicateur</th><th class="sa-th sa-th-l" data-field="unit">Unité</th><th class="sa-th sa-th-l" data-field="q_label">Trimestre</th><th class="sa-th" data-field="q" data-fmt="auto">Valeur</th><th class="sa-th sa-th-l" data-field="prev_label">Précédent</th><th class="sa-th" data-field="prev" data-fmt="auto">Valeur</th><th class="sa-th sa-th-l" data-field="yoy_label">Un an avant</th><th class="sa-th" data-field="yoy" data-fmt="auto">Valeur</th>
+      </tr></thead><tbody data-draw="rows"></tbody></table></div>
+    </div>
+
+    <div class="sa-grid">
+      <div class="sa-card" id="tendances"><div class="sa-card-head"><h2 class="sa-h2">Ce que disent les <em class="sa-red">cinq ans</em></h2></div>
+        <div class="sa-list" data-draw="list" data-source="analysis" data-section="fund_obs"></div></div>
+      <div class="sa-card" id="a-creuser"><div class="sa-card-head"><h2 class="sa-h2">Ce qu'un analyste <em class="sa-red">creuserait</em></h2></div>
+        <div class="sa-list" data-draw="list" data-source="analysis" data-section="investigate"></div></div>
+    </div>
+    <div class="sa-card" id="signaux-alerte"><div class="sa-card-head"><h2 class="sa-h2">Signaux d'alerte, faits et <em class="sa-red">soupçons</em></h2></div>
+      <p class="sa-note">Chaque ligne indique si le point est un fait confirmé par les comptes, un point de vigilance ou un sujet non vérifié.</p>
+      <div class="sa-list" data-draw="list" data-source="analysis" data-section="redflags"></div></div>
+  </section>
+
+  <!-- ================= VALORISATION ================= -->
+  <section id="valorisation" data-page hidden>
+    <div class="sa-card" id="verdict-valorisation"><div class="sa-card-head"><h2 class="sa-h2">Chère, correcte ou <em class="sa-red">décotée</em> ?</h2></div>
+      <div class="sa-list" data-draw="list" data-source="analysis" data-section="valuation"></div></div>
+
+    <div class="sa-grid">
+      <div class="sa-card" id="multiples-historique"><div class="sa-card-head"><h2 class="sa-h2">Multiples face à leur <em class="sa-red">historique</em></h2></div>
+        <div class="sa-scroll"><table class="sa-table" data-source="moyennes_valorisation" data-row-key="row_id"><thead><tr>
+          <th class="sa-th sa-th-l" data-field="label">Multiple</th><th class="sa-th" data-field="current" data-fmt="d2">12 derniers mois</th><th class="sa-th" data-field="average" data-fmt="d2">Moyenne des exercices passés</th><th class="sa-th" data-field="gap_pct" data-fmt="pct0s">Écart</th>
+        </tr></thead><tbody data-draw="rows"></tbody></table></div>
+        <p class="sa-note">Pour les rendements, un écart négatif signale une action plus chère qu'en moyenne.</p></div>
+      <div class="sa-card" id="multiples-pairs"><div class="sa-card-head"><h2 class="sa-h2">Face aux <em class="sa-red">pairs</em></h2></div>
+        <h3 class="sa-h3">Sur les 12 derniers mois</h3>
+        <div class="sa-scroll"><table class="sa-table" data-source="peers" data-row-key="row_id"><thead><tr>
+          <th class="sa-th sa-th-l" data-field="company">Société</th><th class="sa-th" data-field="pe" data-fmt="d2">PER</th><th class="sa-th" data-field="fwd_pe" data-fmt="d2">PER prévisionnel</th><th class="sa-th" data-field="ps" data-fmt="d2">Cours / CA</th><th class="sa-th" data-field="ev_ebitda" data-fmt="d2">EV / EBITDA</th><th class="sa-th" data-field="fcf_yield" data-fmt="pct2">Rendement du cash-flow libre</th><th class="sa-th" data-field="div_yield" data-fmt="pct2">Rendement du dividende</th>
+        </tr></thead><tbody data-draw="rows" data-filter="basis=12 derniers mois"></tbody></table></div>
+        <h3 class="sa-h3">Sur les estimations 2026 du consensus</h3>
+        <div class="sa-scroll"><table class="sa-table" data-source="peers" data-row-key="row_id"><thead><tr>
+          <th class="sa-th sa-th-l" data-field="company">Société</th><th class="sa-th" data-field="pe" data-fmt="d2">PER</th><th class="sa-th" data-field="ev_sales" data-fmt="d2">EV / CA</th><th class="sa-th" data-field="ev_ebitda" data-fmt="d2">EV / EBITDA</th><th class="sa-th" data-field="div_yield" data-fmt="pct2">Rendement du dividende</th>
+        </tr></thead><tbody data-draw="rows" data-filter="basis=Estimations 2026"></tbody></table></div></div>
+    </div>
+
+    <div class="sa-card" id="dcf">
+      <div class="sa-card-head"><h2 class="sa-h2">Flux de trésorerie <em class="sa-red">actualisés</em></h2>
+        <span class="sa-chip">Dernier cours <span data-draw="v" data-s="synthese_technique" data-f="last" data-fmt="money2">—</span></span></div>
+      <div class="sa-scn">
+        <div class="sa-scn-b"><div class="sa-tile-l">Scénario pessimiste</div><div class="sa-scn-v sa-neg"><span data-draw="v" data-s="dcf" data-f="per_share" data-k="bear" data-fmt="money0">—</span></div><div class="sa-tile-c">Écart avec le cours : <span data-draw="v" data-s="dcf" data-f="gap_pct" data-k="bear" data-fmt="pct0s">—</span></div></div>
+        <div class="sa-scn-b"><div class="sa-tile-l">Scénario central</div><div class="sa-scn-v"><span data-draw="v" data-s="dcf" data-f="per_share" data-k="base" data-fmt="money0">—</span></div><div class="sa-tile-c">Écart avec le cours : <span data-draw="v" data-s="dcf" data-f="gap_pct" data-k="base" data-fmt="pct0s">—</span></div></div>
+        <div class="sa-scn-b"><div class="sa-tile-l">Scénario optimiste</div><div class="sa-scn-v sa-pos"><span data-draw="v" data-s="dcf" data-f="per_share" data-k="bull" data-fmt="money0">—</span></div><div class="sa-tile-c">Écart avec le cours : <span data-draw="v" data-s="dcf" data-f="gap_pct" data-k="bull" data-fmt="pct0s">—</span></div></div>
+      </div>
+      <div class="sa-chart sa-h-dcf" data-draw="dcfbar" data-source="dcf"></div>
+
+      <h3 class="sa-h3">Hypothèses (en % ; chiffre d'affaires de départ en millions)</h3>
+      <div class="sa-scroll"><table class="sa-table" data-source="dcf_inputs" data-row-key="row_id"><thead><tr>
+        <th class="sa-th sa-th-l" data-field="label">Scénario</th><th class="sa-th" data-field="revenue0_m" data-fmt="int">CA de départ</th><th class="sa-th" data-field="rev_growth" data-fmt="d1s">Croissance du CA</th><th class="sa-th" data-field="op_margin" data-fmt="d1">Marge opérationnelle</th><th class="sa-th" data-field="tax_rate" data-fmt="d1">Impôt</th><th class="sa-th" data-field="da_pct" data-fmt="d1">Amortissements / CA</th><th class="sa-th" data-field="capex_pct" data-fmt="d1">Investissements / CA</th><th class="sa-th" data-field="nwc_pct" data-fmt="d1">BFR / variation du CA</th><th class="sa-th" data-field="other_pct" data-fmt="d1">Autres flux / CA</th><th class="sa-th" data-field="wacc" data-fmt="d1">Taux d'actualisation</th><th class="sa-th" data-field="terminal_g" data-fmt="d1">Croissance terminale</th>
+      </tr></thead><tbody data-draw="rows"></tbody></table></div>
+      <div class="sa-scroll"><table class="sa-table" data-source="dcf_inputs" data-row-key="row_id"><thead><tr>
+        <th class="sa-th sa-th-l" data-field="label">Scénario</th><th class="sa-th sa-th-l" data-field="rationale">Ce que le scénario suppose</th>
+      </tr></thead><tbody data-draw="rows"></tbody></table></div>
+
+      <h3 class="sa-h3">Résultats (montants en milliards, valeur par action dans la devise du cours)</h3>
+      <div class="sa-scroll"><table class="sa-table" data-source="dcf" data-row-key="row_id"><thead><tr>
+        <th class="sa-th sa-th-l" data-field="label">Scénario</th><th class="sa-th" data-field="fcf_y1" data-fmt="amt">Flux année 1</th><th class="sa-th" data-field="fcf_y5" data-fmt="amt">Flux année 5</th><th class="sa-th" data-field="pv_flows" data-fmt="amt">Flux actualisés</th><th class="sa-th" data-field="pv_terminal" data-fmt="amt">Valeur terminale actualisée</th><th class="sa-th" data-field="terminal_share" data-fmt="pct0">Part de la valeur terminale</th><th class="sa-th" data-field="ev" data-fmt="amt">Valeur d'entreprise</th><th class="sa-th" data-field="net_debt" data-fmt="amt">Dette nette</th><th class="sa-th" data-field="equity" data-fmt="amt">Fonds propres</th><th class="sa-th" data-field="per_share" data-fmt="int">Par action</th>
+      </tr></thead><tbody data-draw="rows"></tbody></table></div>
+
+      <div class="sa-grid" style="margin-top:14px">
+        <div id="dcf-sensibilite"><h3 class="sa-h3">Sensibilité du scénario central : valeur par action</h3>
+          <p class="sa-note">En ligne le taux d'actualisation, en colonne la croissance terminale. En vert, les cas où la valeur dépasse le dernier cours.</p>
+          <div class="sa-scroll" data-draw="sens" data-source="dcf_sensibilite"></div></div>
+        <div id="dcf-impact"><h3 class="sa-h3">Hypothèses qui pèsent le plus (scénario central)</h3>
+          <div class="sa-scroll"><table class="sa-table" data-source="dcf_impact" data-row-key="row_id"><thead><tr>
+            <th class="sa-th sa-th-l" data-field="label">Hypothèse</th><th class="sa-th" data-field="minus_1pt" data-fmt="int">−1 point</th><th class="sa-th" data-field="plus_1pt" data-fmt="int">+1 point</th><th class="sa-th" data-field="spread" data-fmt="int">Amplitude</th>
+          </tr></thead><tbody data-draw="rows"></tbody></table></div>
+          <p class="sa-note">Valeur par action quand une seule hypothèse bouge d'un point de pourcentage.</p></div>
+      </div>
+      <div class="sa-list" style="margin-top:14px" data-draw="list" data-source="analysis" data-section="dcf_notes"></div>
+    </div>
+  </section>
+
+  <!-- ================= QUALITATIF ================= -->
+  <section id="qualitatif" data-page hidden>
+    <div data-draw="analysis-cta"></div>
+    <div class="sa-card" id="moat"><div class="sa-card-head"><h2 class="sa-h2">Avantage <em class="sa-red">concurrentiel</em></h2></div>
+      <div class="sa-scroll"><table class="sa-table" data-source="moat" data-row-key="row_id"><thead><tr>
+        <th class="sa-th sa-th-l" data-field="dimension">Dimension</th><th class="sa-th" data-field="score" data-fmt="score">Note sur 5</th><th class="sa-th sa-th-l" data-field="peer1">Concurrent 1</th><th class="sa-th" data-field="peer1_score" data-fmt="score">Note sur 5</th><th class="sa-th sa-th-l" data-field="peer2">Concurrent 2</th><th class="sa-th" data-field="peer2_score" data-fmt="score">Note sur 5</th><th class="sa-th sa-th-l" data-field="comment">Commentaire</th>
+      </tr></thead><tbody data-draw="rows"></tbody></table></div>
+      <div class="sa-list" style="margin-top:12px" data-draw="list" data-source="analysis" data-section="moat_verdict"></div></div>
+
+    <div class="sa-grid">
+      <div class="sa-card" id="catalyseurs"><div class="sa-card-head"><h2 class="sa-h2">Catalyseurs à <em class="sa-red">1–3 ans</em></h2></div>
+        <p class="sa-note">L'étiquette indique si le marché semble déjà intégrer le catalyseur.</p>
+        <div class="sa-list" data-draw="list" data-source="analysis" data-section="catalysts"></div></div>
+      <div class="sa-card" id="conference"><div class="sa-card-head"><h2 class="sa-h2">Dernière conférence de <em class="sa-red">résultats</em></h2></div>
+        <div class="sa-list" data-draw="list" data-source="analysis" data-section="call"></div></div>
+    </div>
+    <div class="sa-card" id="inities"><div class="sa-card-head"><h2 class="sa-h2">Initiés et <em class="sa-red">institutionnels</em></h2></div>
+      <div class="sa-list" data-draw="list" data-source="analysis" data-section="insiders"></div></div>
+  </section>
+
+  <!-- ================= THESE ================= -->
+  <section id="these" data-page hidden>
+    <div data-draw="analysis-cta"></div>
+    <div class="sa-card" id="these-investissement"><div class="sa-card-head"><h2 class="sa-h2">Thèse d'<em class="sa-red">investissement</em></h2>
+      <span class="sa-chip">Avis : <span data-draw="v" data-s="companies" data-f="verdict" data-fmt="text">—</span></span></div>
+      <div class="sa-list sa-hero" data-draw="list" data-source="analysis" data-section="thesis"></div></div>
+
+    <div class="sa-card" id="scenarios"><div class="sa-card-head"><h2 class="sa-h2">Trois <em class="sa-red">scénarios</em></h2>
+      <span class="sa-chip">Dernier cours <span data-draw="v" data-s="synthese_technique" data-f="last" data-fmt="money2">—</span></span></div>
+      <div class="sa-scn">
+        <div class="sa-scn-b"><div class="sa-tile-l">Pessimiste, valeur par action</div><div class="sa-scn-v sa-neg"><span data-draw="v" data-s="dcf" data-f="per_share" data-k="bear" data-fmt="money0">—</span></div></div>
+        <div class="sa-scn-b"><div class="sa-tile-l">Central, valeur par action</div><div class="sa-scn-v"><span data-draw="v" data-s="dcf" data-f="per_share" data-k="base" data-fmt="money0">—</span></div></div>
+        <div class="sa-scn-b"><div class="sa-tile-l">Optimiste, valeur par action</div><div class="sa-scn-v sa-pos"><span data-draw="v" data-s="dcf" data-f="per_share" data-k="bull" data-fmt="money0">—</span></div></div>
+      </div>
+      <div class="sa-list" data-draw="list" data-source="analysis" data-section="scenarios"></div>
+      <p class="sa-note">Les valeurs par action viennent du modèle de flux actualisés de l'onglet Valorisation ; ce sont des estimations qui dépendent des hypothèses, pas des prévisions.</p></div>
+
+    <div class="sa-grid">
+      <div class="sa-card" id="arguments-haussiers"><div class="sa-card-head"><h2 class="sa-h2">Arguments <em class="sa-red">haussiers</em></h2></div>
+        <div class="sa-list" data-draw="list" data-source="analysis" data-section="bull"></div></div>
+      <div class="sa-card" id="arguments-baissiers"><div class="sa-card-head"><h2 class="sa-h2">Arguments <em class="sa-red">baissiers</em></h2></div>
+        <div class="sa-list" data-draw="list" data-source="analysis" data-section="bear"></div></div>
+    </div>
+    <div class="sa-grid">
+      <div class="sa-card" id="risques"><div class="sa-card-head"><h2 class="sa-h2">Risques <em class="sa-red">majeurs</em></h2></div>
+        <div class="sa-list" data-draw="list" data-source="analysis" data-section="risks"></div></div>
+      <div class="sa-card" id="a-suivre"><div class="sa-card-head"><h2 class="sa-h2">Indicateurs à <em class="sa-red">suivre</em></h2></div>
+        <div class="sa-list" data-draw="list" data-source="analysis" data-section="monitor"></div></div>
+    </div>
+    <div class="sa-card" id="invalidation"><div class="sa-card-head"><h2 class="sa-h2">Ce qui donnerait tort à la <em class="sa-red">thèse</em></h2></div>
+      <div class="sa-list" data-draw="list" data-source="analysis" data-section="invalidation"></div></div>
+  </section>
+
+  <section id="agenda" data-page hidden>
+    <div class="sa-card" id="attendus"><div class="sa-card-head"><h2 class="sa-h2">Ce que le marché <em class="sa-red">attend</em></h2>
+      <span class="sa-chip">prochains rendez-vous</span></div>
+      <div data-draw="attendus"></div></div>
+    <div class="sa-grid">
+      <div class="sa-card" id="prochaines-dates"><div class="sa-card-head"><h2 class="sa-h2">Prochaines <em class="sa-red">dates</em></h2>
+        <span class="sa-chip" data-draw="v" data-s="companies" data-f="as_of" data-fmt="text">—</span></div>
+        <div data-draw="agenda"></div>
+        <p class="sa-note">Résultats et dividende : dates relevées sur Yahoo Finance au dernier clic sur « Actualiser » (une fourchette = date pas encore confirmée par la société). Assemblées générales, journées investisseurs : ajoutez-les dans le fichier <code>agenda/<span data-draw="v" data-s="companies" data-f="ticker" data-fmt="text">—</span>.txt</code>, une ligne « AAAA-MM-JJ | événement | source », ou demandez à l'agent /infos-action.</p></div>
+      <div class="sa-card" id="avis-analystes"><div class="sa-card-head"><h2 class="sa-h2">Avis d'analystes <em class="sa-red">récents</em></h2></div>
+        <div data-draw="analystes"></div>
+        <p class="sa-note">Changements d'avis et d'objectifs des 4 derniers mois relevés sur Yahoo Finance (souvent incomplet pour les valeurs européennes).</p></div>
+    </div>
+    <div class="sa-card" id="nouvelles"><div class="sa-card-head"><h2 class="sa-h2">Dernières <em class="sa-red">nouvelles</em></h2></div>
+      <div data-draw="nouvelles"></div></div>
+    <div class="sa-card" id="catalyseurs-agenda"><div class="sa-card-head"><h2 class="sa-h2">Catalyseurs notés dans la <em class="sa-red">fiche</em></h2></div>
+      <div class="sa-list" data-draw="list" data-source="analysis" data-section="catalysts"></div></div>
+  </section>
+
+  <section id="recap" data-page hidden>
+    <div data-draw="recap"></div>
+  </section>
+
+  <details class="sa-details" id="methode">
+    <summary class="sa-summary">Méthode : comment les scores et la tendance sont calculés</summary>
+    <p>La tendance est une régression linéaire du logarithme des clôtures mensuelles sur le temps ; les bandes sont placées à un et deux écarts-types des résidus.</p>
+    <p>La fenêtre d'entrée, de 0 à 100, combine trois mesures : la probabilité de se trouver plus haut par rapport à la tendance (50 %), 100 moins le RSI 14 mois (25 %) et 100 moins la position du cours entre le plus bas et le plus haut du retracement (25 %). Plus la note est élevée, plus le cours est bas par rapport à son historique.</p>
+    <p>Le momentum est la variation du cours sur douze mois. Les niveaux de Fibonacci vont du plus bas des 120 derniers mois au plus haut atteint depuis.</p>
+  </details>
+  <dialog class="sa-modal" id="sa-modal"><div class="sa-modal-h"><h2 class="sa-h2" id="sa-modal-t">—</h2><button class="sa-btn" id="sa-modal-x" type="button">Fermer</button></div>
+  <div class="sa-modal-b" id="sa-modal-b"></div></dialog>
+  <p class="sa-foot">Document d'information, qui ne constitue pas un conseil en investissement. Investir comporte un risque de perte en capital. Les scénarios et valorisations sont des estimations, pas des prévisions.</p>
+</div>
+
+<script src="calc.js"></script>
+<script src="core.js"></script>
+<script src="charts.js"></script>
+<script src="overview.js"></script>
+<script src="recap.js"></script>
+<script src="court.js"></script>
+<script src="nouvelles.js"></script>
+<script src="live.js"></script>

@@ -1,0 +1,5 @@
+# Avis et estimations publiés pour une valeur : estimations/<CODE>.txt (ex. estimations/ASML.txt).
+# Une ligne par avis : AAAA-MM-JJ | source | type | avis | objectif de cours | argument | lien
+# type : banque, fonds, média, investisseur, agence, consensus, analyste, autre
+# Exemple (fictif) :
+# 2026-10-16 | Nom de la banque | banque | Achat | 1500 | carnet de commandes EUV supérieur aux attentes | https://...

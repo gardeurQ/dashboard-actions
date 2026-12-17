@@ -1,0 +1,1335 @@
+{
+ "company": {
+  "ticker": "META",
+  "name": "Meta Platforms",
+  "initials": "ME",
+  "listing": "Nasdaq : META",
+  "currency": "USD",
+  "symbol": "$",
+  "as_of": "Novembre 2026",
+  "country": "États-Unis",
+  "tag": "Action américaine (hors PEA)",
+  "sector": "Réseaux sociaux, publicité et IA",
+  "price_basis": "Cours en dollars : clôtures mensuelles de digrin.com (« real price », non ajustées des dividendes) depuis janvier 2018 ; le dernier point est la clôture du 13 novembre 2026 (641,69 $).",
+  "shares_m": 2560,
+  "net_debt_m": 32390,
+  "verdict": "Positif prudent",
+  "verdict_line": "Une croissance de 26 % pour moins de 20 fois le bénéfice attendu, mais un cash-flow libre absorbé par l'IA",
+  "fund_note": "Exercices calendaires. La ligne « 12 mois » couvre octobre 2025 à septembre 2026, avec des multiples au cours du 13 novembre 2026. Le bénéfice 2025 inclut une charge fiscale exceptionnelle d'environ 16 Md$ (troisième trimestre 2025) ; les 12 derniers mois incluent une charge de 9,89 Md$ liée à l'accord avec les procureurs généraux des États (troisième trimestre 2026). Les montants annuels de dividendes et de rachats ne sont pas détaillés ici."
+ },
+ "prices": [
+  {
+   "date": "2018-01-01",
+   "close": 186.89
+  },
+  {
+   "date": "2018-02-01",
+   "close": 178.32
+  },
+  {
+   "date": "2018-03-01",
+   "close": 159.79
+  },
+  {
+   "date": "2018-04-01",
+   "close": 172.0
+  },
+  {
+   "date": "2018-05-01",
+   "close": 191.78
+  },
+  {
+   "date": "2018-06-01",
+   "close": 194.32
+  },
+  {
+   "date": "2018-07-01",
+   "close": 172.58
+  },
+  {
+   "date": "2018-08-01",
+   "close": 175.73
+  },
+  {
+   "date": "2018-09-01",
+   "close": 164.46
+  },
+  {
+   "date": "2018-10-01",
+   "close": 151.79
+  },
+  {
+   "date": "2018-11-01",
+   "close": 140.61
+  },
+  {
+   "date": "2018-12-01",
+   "close": 131.09
+  },
+  {
+   "date": "2019-01-01",
+   "close": 166.69
+  },
+  {
+   "date": "2019-02-01",
+   "close": 161.45
+  },
+  {
+   "date": "2019-03-01",
+   "close": 166.69
+  },
+  {
+   "date": "2019-04-01",
+   "close": 193.4
+  },
+  {
+   "date": "2019-05-01",
+   "close": 177.47
+  },
+  {
+   "date": "2019-06-01",
+   "close": 193.0
+  },
+  {
+   "date": "2019-07-01",
+   "close": 194.23
+  },
+  {
+   "date": "2019-08-01",
+   "close": 185.67
+  },
+  {
+   "date": "2019-09-01",
+   "close": 178.08
+  },
+  {
+   "date": "2019-10-01",
+   "close": 191.65
+  },
+  {
+   "date": "2019-11-01",
+   "close": 201.64
+  },
+  {
+   "date": "2019-12-01",
+   "close": 205.25
+  },
+  {
+   "date": "2020-01-01",
+   "close": 201.91
+  },
+  {
+   "date": "2020-02-01",
+   "close": 192.47
+  },
+  {
+   "date": "2020-03-01",
+   "close": 166.8
+  },
+  {
+   "date": "2020-04-01",
+   "close": 204.71
+  },
+  {
+   "date": "2020-05-01",
+   "close": 225.09
+  },
+  {
+   "date": "2020-06-01",
+   "close": 227.07
+  },
+  {
+   "date": "2020-07-01",
+   "close": 253.67
+  },
+  {
+   "date": "2020-08-01",
+   "close": 293.2
+  },
+  {
+   "date": "2020-09-01",
+   "close": 261.9
+  },
+  {
+   "date": "2020-10-01",
+   "close": 263.11
+  },
+  {
+   "date": "2020-11-01",
+   "close": 276.97
+  },
+  {
+   "date": "2020-12-01",
+   "close": 273.16
+  },
+  {
+   "date": "2021-01-01",
+   "close": 258.33
+  },
+  {
+   "date": "2021-02-01",
+   "close": 257.62
+  },
+  {
+   "date": "2021-03-01",
+   "close": 294.53
+  },
+  {
+   "date": "2021-04-01",
+   "close": 325.08
+  },
+  {
+   "date": "2021-05-01",
+   "close": 328.73
+  },
+  {
+   "date": "2021-06-01",
+   "close": 347.71
+  },
+  {
+   "date": "2021-07-01",
+   "close": 356.3
+  },
+  {
+   "date": "2021-08-01",
+   "close": 379.38
+  },
+  {
+   "date": "2021-09-01",
+   "close": 339.39
+  },
+  {
+   "date": "2021-10-01",
+   "close": 323.57
+  },
+  {
+   "date": "2021-11-01",
+   "close": 324.46
+  },
+  {
+   "date": "2021-12-01",
+   "close": 336.35
+  },
+  {
+   "date": "2022-01-01",
+   "close": 313.26
+  },
+  {
+   "date": "2022-02-01",
+   "close": 211.03
+  },
+  {
+   "date": "2022-03-01",
+   "close": 222.36
+  },
+  {
+   "date": "2022-04-01",
+   "close": 200.47
+  },
+  {
+   "date": "2022-05-01",
+   "close": 193.64
+  },
+  {
+   "date": "2022-06-01",
+   "close": 161.25
+  },
+  {
+   "date": "2022-07-01",
+   "close": 159.1
+  },
+  {
+   "date": "2022-08-01",
+   "close": 162.93
+  },
+  {
+   "date": "2022-09-01",
+   "close": 135.68
+  },
+  {
+   "date": "2022-10-01",
+   "close": 93.16
+  },
+  {
+   "date": "2022-11-01",
+   "close": 118.1
+  },
+  {
+   "date": "2022-12-01",
+   "close": 120.34
+  },
+  {
+   "date": "2023-01-01",
+   "close": 148.97
+  },
+  {
+   "date": "2023-02-01",
+   "close": 174.94
+  },
+  {
+   "date": "2023-03-01",
+   "close": 211.94
+  },
+  {
+   "date": "2023-04-01",
+   "close": 240.32
+  },
+  {
+   "date": "2023-05-01",
+   "close": 264.72
+  },
+  {
+   "date": "2023-06-01",
+   "close": 286.98
+  },
+  {
+   "date": "2023-07-01",
+   "close": 318.6
+  },
+  {
+   "date": "2023-08-01",
+   "close": 295.89
+  },
+  {
+   "date": "2023-09-01",
+   "close": 300.21
+  },
+  {
+   "date": "2023-10-01",
+   "close": 301.27
+  },
+  {
+   "date": "2023-11-01",
+   "close": 327.15
+  },
+  {
+   "date": "2023-12-01",
+   "close": 353.96
+  },
+  {
+   "date": "2024-01-01",
+   "close": 390.14
+  },
+  {
+   "date": "2024-02-01",
+   "close": 490.13
+  },
+  {
+   "date": "2024-03-01",
+   "close": 485.58
+  },
+  {
+   "date": "2024-04-01",
+   "close": 430.17
+  },
+  {
+   "date": "2024-05-01",
+   "close": 466.83
+  },
+  {
+   "date": "2024-06-01",
+   "close": 504.22
+  },
+  {
+   "date": "2024-07-01",
+   "close": 474.83
+  },
+  {
+   "date": "2024-08-01",
+   "close": 521.31
+  },
+  {
+   "date": "2024-09-01",
+   "close": 572.44
+  },
+  {
+   "date": "2024-10-01",
+   "close": 567.58
+  },
+  {
+   "date": "2024-11-01",
+   "close": 574.32
+  },
+  {
+   "date": "2024-12-01",
+   "close": 585.51
+  },
+  {
+   "date": "2025-01-01",
+   "close": 689.18
+  },
+  {
+   "date": "2025-02-01",
+   "close": 668.2
+  },
+  {
+   "date": "2025-03-01",
+   "close": 576.36
+  },
+  {
+   "date": "2025-04-01",
+   "close": 549.0
+  },
+  {
+   "date": "2025-05-01",
+   "close": 647.49
+  },
+  {
+   "date": "2025-06-01",
+   "close": 738.09
+  },
+  {
+   "date": "2025-07-01",
+   "close": 773.44
+  },
+  {
+   "date": "2025-08-01",
+   "close": 738.7
+  },
+  {
+   "date": "2025-09-01",
+   "close": 734.38
+  },
+  {
+   "date": "2025-10-01",
+   "close": 648.35
+  },
+  {
+   "date": "2025-11-01",
+   "close": 647.95
+  },
+  {
+   "date": "2025-12-01",
+   "close": 660.09
+  },
+  {
+   "date": "2026-01-01",
+   "close": 716.5
+  },
+  {
+   "date": "2026-02-01",
+   "close": 648.18
+  },
+  {
+   "date": "2026-03-01",
+   "close": 572.13
+  },
+  {
+   "date": "2026-04-01",
+   "close": 611.91
+  },
+  {
+   "date": "2026-05-01",
+   "close": 632.51
+  },
+  {
+   "date": "2026-06-01",
+   "close": 563.29
+  },
+  {
+   "date": "2026-07-01",
+   "close": 556.71
+  },
+  {
+   "date": "2026-08-01",
+   "close": 572.34
+  },
+  {
+   "date": "2026-09-01",
+   "close": 725.18
+  },
+  {
+   "date": "2026-10-01",
+   "close": 614.99
+  },
+  {
+   "date": "2026-11-01",
+   "close": 641.69
+  }
+ ],
+ "fundamentals": [
+  {
+   "period": "2021",
+   "period_end": "2021-12-31",
+   "revenue": 117929,
+   "gross_profit": 95280,
+   "operating_income": 46753,
+   "net_income": 39370,
+   "eps": 13.77,
+   "fcf": 38993,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 80.79,
+   "op_margin": 39.65,
+   "net_margin": 33.38,
+   "fcf_margin": 33.06,
+   "pe": 23.77,
+   "ps": 7.93,
+   "ev_ebitda": 16.28,
+   "fcf_yield": 4.17,
+   "div_yield": "",
+   "debt_equity": 0.11,
+   "debt_ebitda": 0.25,
+   "current_ratio": 3.15,
+   "quick_ratio": 2.94,
+   "roe": 31.1,
+   "roic": 46.41,
+   "payout": "",
+   "buyback_yield": 1.0
+  },
+  {
+   "period": "2022",
+   "period_end": "2022-12-31",
+   "revenue": 116609,
+   "gross_profit": 92855,
+   "operating_income": 33555,
+   "net_income": 23200,
+   "eps": 8.59,
+   "fcf": 19289,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 79.63,
+   "op_margin": 28.78,
+   "net_margin": 19.9,
+   "fcf_margin": 16.54,
+   "pe": 13.6,
+   "ps": 2.71,
+   "ev_ebitda": 7.11,
+   "fcf_yield": 6.11,
+   "div_yield": "",
+   "debt_equity": 0.21,
+   "debt_ebitda": 0.6,
+   "current_ratio": 2.2,
+   "quick_ratio": 2.01,
+   "roe": 18.52,
+   "roic": 26.7,
+   "payout": "",
+   "buyback_yield": 5.49
+  },
+  {
+   "period": "2023",
+   "period_end": "2023-12-31",
+   "revenue": 134902,
+   "gross_profit": 108943,
+   "operating_income": 46751,
+   "net_income": 39098,
+   "eps": 14.87,
+   "fcf": 44068,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 80.76,
+   "op_margin": 34.66,
+   "net_margin": 28.98,
+   "fcf_margin": 32.67,
+   "pe": 23.28,
+   "ps": 6.75,
+   "ev_ebitda": 15.29,
+   "fcf_yield": 4.84,
+   "div_yield": "",
+   "debt_equity": 0.24,
+   "debt_ebitda": 0.61,
+   "current_ratio": 2.67,
+   "quick_ratio": 2.55,
+   "roe": 28.04,
+   "roic": 32.58,
+   "payout": "",
+   "buyback_yield": 2.7
+  },
+  {
+   "period": "2024",
+   "period_end": "2024-12-31",
+   "revenue": 164501,
+   "gross_profit": 134340,
+   "operating_income": 69380,
+   "net_income": 62360,
+   "eps": 23.86,
+   "fcf": 54072,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 81.67,
+   "op_margin": 42.18,
+   "net_margin": 37.91,
+   "fcf_margin": 32.87,
+   "pe": 23.7,
+   "ps": 8.99,
+   "ev_ebitda": 17.17,
+   "fcf_yield": 3.66,
+   "div_yield": 0.34,
+   "debt_equity": 0.27,
+   "debt_ebitda": 0.56,
+   "current_ratio": 2.98,
+   "quick_ratio": 2.82,
+   "roe": 37.14,
+   "roic": 43.91,
+   "payout": 8.13,
+   "buyback_yield": 0.57
+  },
+  {
+   "period": "2025",
+   "period_end": "2025-12-31",
+   "revenue": 200966,
+   "gross_profit": 164791,
+   "operating_income": 83276,
+   "net_income": 60458,
+   "eps": 23.49,
+   "fcf": 46109,
+   "ocf": "",
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": "",
+   "lt_debt": "",
+   "equity": "",
+   "gross_margin": 82.0,
+   "op_margin": 41.44,
+   "net_margin": 30.08,
+   "fcf_margin": 22.94,
+   "pe": 27.52,
+   "ps": 8.28,
+   "ev_ebitda": 16.39,
+   "fcf_yield": 2.77,
+   "div_yield": 0.32,
+   "debt_equity": 0.39,
+   "debt_ebitda": 0.8,
+   "current_ratio": 2.6,
+   "quick_ratio": 2.42,
+   "roe": 30.24,
+   "roic": 31.28,
+   "payout": 8.81,
+   "buyback_yield": 1.53
+  },
+  {
+   "period": "12 mois",
+   "period_end": "2026-09-30",
+   "revenue": 241605,
+   "gross_profit": 195782,
+   "operating_income": 91270,
+   "net_income": 75249,
+   "eps": 29.33,
+   "fcf": 28649,
+   "ocf": 133090,
+   "dividends_paid": "",
+   "buybacks": "",
+   "cash": 82450,
+   "lt_debt": "",
+   "equity": 272390,
+   "gross_margin": 81.03,
+   "op_margin": 37.78,
+   "net_margin": 31.15,
+   "fcf_margin": 11.86,
+   "pe": 21.88,
+   "ps": 6.79,
+   "ev_ebitda": 14.4,
+   "fcf_yield": 1.74,
+   "div_yield": 0.33,
+   "debt_equity": 0.42,
+   "debt_ebitda": 0.95,
+   "current_ratio": 1.9,
+   "quick_ratio": 1.67,
+   "roe": 32.26,
+   "roic": 29.62,
+   "payout": 7.16,
+   "buyback_yield": 0.76
+  }
+ ],
+ "quarter": [
+  {
+   "metric": "Chiffre d'affaires",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 64601,
+   "prev_label": "Consensus",
+   "prev": 63380,
+   "yoy_label": "T3 2025",
+   "yoy": 51242,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat d'exploitation (comptable)",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 12988,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 20535,
+   "good_when": "up"
+  },
+  {
+   "metric": "Résultat d'exploitation hors accord judiciaire",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 22880,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 20535,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action dilué (comptable)",
+   "unit": "$",
+   "q_label": "T3 2026",
+   "q": 3.83,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "T3 2025",
+   "yoy": 1.05,
+   "good_when": "up"
+  },
+  {
+   "metric": "Bénéfice par action hors accord judiciaire",
+   "unit": "$",
+   "q_label": "T3 2026",
+   "q": 7.4,
+   "prev_label": "Consensus",
+   "prev": 6.52,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Investissements",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": 34910,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "down"
+  },
+  {
+   "metric": "Cash-flow libre",
+   "unit": "M$",
+   "q_label": "T3 2026",
+   "q": -2120,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Utilisateurs actifs quotidiens (toutes applications)",
+   "unit": "Md",
+   "q_label": "T3 2026",
+   "q": 3.64,
+   "prev_label": "",
+   "prev": "",
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  },
+  {
+   "metric": "Objectif de chiffre d'affaires du T4 (milieu)",
+   "unit": "M$",
+   "q_label": "Objectif",
+   "q": 74500,
+   "prev_label": "Consensus",
+   "prev": 73700,
+   "yoy_label": "",
+   "yoy": "",
+   "good_when": "up"
+  }
+ ],
+ "peers": [
+  {
+   "company": "Microsoft",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 27.36,
+   "fwd_pe": 25.24,
+   "ps": 11.23,
+   "ev_sales": 11.43,
+   "ev_ebitda": 19.25,
+   "p_fcf": 64.89,
+   "fcf_yield": 1.54,
+   "div_yield": 0.75,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER recalculé au cours sur le bénéfice publié des 12 derniers mois)"
+  },
+  {
+   "company": "Alphabet",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 15.44,
+   "fwd_pe": 21.45,
+   "ps": 7.72,
+   "ev_sales": 7.47,
+   "ev_ebitda": 18.98,
+   "p_fcf": 184.14,
+   "fcf_yield": 0.54,
+   "div_yield": 0.3,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER recalculé au cours sur le bénéfice publié des 12 derniers mois)"
+  },
+  {
+   "company": "Amazon",
+   "is_self": 0,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 21.56,
+   "fwd_pe": 26.97,
+   "ps": 3.62,
+   "ev_sales": 3.85,
+   "ev_ebitda": 16.73,
+   "p_fcf": "",
+   "fcf_yield": -1.63,
+   "div_yield": 0,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER recalculé au cours sur le bénéfice publié des 12 derniers mois)"
+  },
+  {
+   "company": "Meta",
+   "is_self": 1,
+   "basis": "12 derniers mois",
+   "as_of": "2026-11-13",
+   "pe": 21.88,
+   "fwd_pe": 19.48,
+   "ps": 6.79,
+   "ev_sales": 6.92,
+   "ev_ebitda": 14.4,
+   "p_fcf": 57.26,
+   "fcf_yield": 1.74,
+   "div_yield": 0.33,
+   "source": "stockanalysis.com, statistiques au 13 nov. 2026 (PER recalculé au cours sur le bénéfice publié des 12 derniers mois)"
+  }
+ ],
+ "dcf": [
+  {
+   "scenario": "bear",
+   "label": "Pessimiste",
+   "revenue0_m": 241605,
+   "rev_growth": 8.0,
+   "op_margin": 34.0,
+   "tax_rate": 17.0,
+   "da_pct": 14.0,
+   "capex_pct": 32.0,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 9.5,
+   "terminal_g": 2.5,
+   "rationale": "La publicité ralentit et les investissements restent très élevés : croissance de 8 % par an, marge de 34 % et investissements à 32 % du chiffre d'affaires."
+  },
+  {
+   "scenario": "base",
+   "label": "Central",
+   "revenue0_m": 241605,
+   "rev_growth": 14.0,
+   "op_margin": 40.0,
+   "tax_rate": 17.0,
+   "da_pct": 15.0,
+   "capex_pct": 28.0,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 9.0,
+   "terminal_g": 3.0,
+   "rationale": "Croissance de 14 % par an, marge de 40 % (proche du niveau hors accord judiciaire) ; investissements ramenés de 43 % à environ 28 % du chiffre d'affaires en moyenne."
+  },
+  {
+   "scenario": "bull",
+   "label": "Optimiste",
+   "revenue0_m": 241605,
+   "rev_growth": 19.0,
+   "op_margin": 44.0,
+   "tax_rate": 17.0,
+   "da_pct": 15.0,
+   "capex_pct": 24.0,
+   "nwc_pct": 0.0,
+   "other_pct": 0.0,
+   "wacc": 8.5,
+   "terminal_g": 3.5,
+   "rationale": "L'IA améliore encore le ciblage publicitaire et Muse devient une nouvelle source de revenus : croissance de 19 % par an et marge de 44 %."
+  }
+ ],
+ "moat": [
+  {
+   "dimension": "Marque",
+   "score": 4,
+   "peer1": "Alphabet",
+   "peer1_score": 5,
+   "peer2": "TikTok",
+   "peer2_score": 4,
+   "comment": "Facebook, Instagram et WhatsApp sont universels ; l'image de Meta reste abîmée par les scandales sur la vie privée et les adolescents."
+  },
+  {
+   "dimension": "Coûts de changement",
+   "score": 3,
+   "peer1": "Alphabet",
+   "peer1_score": 3,
+   "peer2": "TikTok",
+   "peer2_score": 3,
+   "comment": "Les contacts et l'historique retiennent les utilisateurs, mais l'attention peut migrer vers d'autres applications."
+  },
+  {
+   "dimension": "Effets de réseau",
+   "score": 5,
+   "peer1": "Alphabet",
+   "peer1_score": 5,
+   "peer2": "TikTok",
+   "peer2_score": 4,
+   "comment": "3,64 milliards d'utilisateurs quotidiens : chaque utilisateur rend le réseau plus utile pour les autres et pour les annonceurs."
+  },
+  {
+   "dimension": "Pouvoir de fixation des prix",
+   "score": 4,
+   "peer1": "Alphabet",
+   "peer1_score": 4,
+   "peer2": "TikTok",
+   "peer2_score": 3,
+   "comment": "Prix moyen par publicité en hausse de 14 % sur un an, grâce à un meilleur ciblage par l'IA."
+  },
+  {
+   "dimension": "Distribution",
+   "score": 5,
+   "peer1": "Alphabet",
+   "peer1_score": 5,
+   "peer2": "TikTok",
+   "peer2_score": 4,
+   "comment": "Présence sur presque tous les smartphones, mais dépendance aux systèmes d'Apple et de Google."
+  },
+  {
+   "dimension": "Propriété intellectuelle",
+   "score": 4,
+   "peer1": "Alphabet",
+   "peer1_score": 5,
+   "peer2": "TikTok",
+   "peer2_score": 4,
+   "comment": "Modèles d'IA (Muse), algorithmes de recommandation et de ciblage."
+  },
+  {
+   "dimension": "Avantage de coûts",
+   "score": 4,
+   "peer1": "Alphabet",
+   "peer1_score": 5,
+   "peer2": "TikTok",
+   "peer2_score": 3,
+   "comment": "L'échelle amortit les investissements ; les effectifs ont baissé de 15 % en un an."
+  }
+ ],
+ "analysis": [
+  {
+   "section": "thesis",
+   "kind": "thesis",
+   "title": "Une machine publicitaire en pleine forme, qui réinvestit presque tout dans l'IA",
+   "text": "Meta a augmenté son chiffre d'affaires de 26 % au troisième trimestre, avec un prix moyen par publicité en hausse de 14 %. Hors charge judiciaire, sa marge d'exploitation reste proche de 35 %. Mais les investissements (135 à 145 Md$ en 2026, plus en 2027) ont rendu le cash-flow libre légèrement négatif sur le trimestre. À 641,69 $, le titre vaut moins de 20 fois le bénéfice attendu, soit le multiple le plus bas des quatre géants : le marché doute du retour sur ces dépenses.",
+   "status": "Opinion de l'analyse",
+   "source": ""
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Une croissance très forte",
+   "text": "Chiffre d'affaires de 64,6 Md$ (+26 %), au-dessus des 63,4 Md$ attendus ; bénéfice hors charge judiciaire de 7,40 $ par action contre 6,52 $ attendus.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (21 oct. 2026), communiqué de Meta ; Earnings Whispers, AP, MarketBeat"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "L'IA améliore la publicité",
+   "text": "Prix moyen par publicité +14 % et 3,64 milliards d'utilisateurs quotidiens (+3 %).",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (21 oct. 2026), communiqué de Meta ; Earnings Whispers, AP, MarketBeat"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Des coûts mieux maîtrisés",
+   "text": "Effectifs en baisse de 15 % sur un an, à 66 775 personnes.",
+   "status": "Fait confirmé",
+   "source": "Finviz, communiqué (oct. 2026)"
+  },
+  {
+   "section": "bull",
+   "kind": "bull",
+   "title": "Un objectif supérieur aux attentes",
+   "text": "73 à 76 Md$ de chiffre d'affaires attendus au quatrième trimestre, contre 73,7 Md$ de consensus.",
+   "status": "Annonce de la direction",
+   "source": "Earnings Whispers (oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un cash-flow libre négatif au troisième trimestre",
+   "text": "−2,1 Md$ : 32,8 Md$ de cash-flow d'exploitation pour 34,9 Md$ d'investissements.",
+   "status": "Fait confirmé",
+   "source": "Finviz, communiqué (oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Pas de cap pour 2027",
+   "text": "La direction ne donne ni objectif de chiffre d'affaires ni budget d'investissements pour 2027, mais annonce des investissements « agressifs ».",
+   "status": "Fait confirmé",
+   "source": "AP (21 oct. 2026)"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Un coût judiciaire important",
+   "text": "Accord d'août 2026 avec 52 procureurs généraux sur la santé mentale des adolescents, pour des paiements pouvant atteindre 18,59 Md$ ; charge de 9,89 Md$ au troisième trimestre.",
+   "status": "Fait confirmé",
+   "source": "Résultats du T3 2026 (21 oct. 2026), communiqué de Meta ; Earnings Whispers, AP, MarketBeat"
+  },
+  {
+   "section": "bear",
+   "kind": "bear",
+   "title": "Des dépenses en hausse de 68 %",
+   "text": "Les charges totales ont atteint 51,6 Md$, charge judiciaire comprise.",
+   "status": "Fait confirmé",
+   "source": "MarketBeat (oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Rentabilité des investissements dans l'IA",
+   "text": "Contrairement à Microsoft, Amazon et Alphabet, Meta ne loue pas de cloud : le retour doit venir de la publicité et de nouveaux produits.",
+   "status": "Risque significatif",
+   "source": ""
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Régulation et procès",
+   "text": "Protection des mineurs, vie privée, concurrence (Instagram, WhatsApp) et lois européennes sur le numérique.",
+   "status": "Risque significatif",
+   "source": "Résultats du T3 2026 (21 oct. 2026), communiqué de Meta ; Earnings Whispers, AP, MarketBeat"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Dépendance à la publicité",
+   "text": "Plus de 97 % du chiffre d'affaires vient de la publicité, sensible à la conjoncture.",
+   "status": "Risque modéré",
+   "source": "MarketBeat (oct. 2026)"
+  },
+  {
+   "section": "risks",
+   "kind": "risk",
+   "title": "Concurrence pour l'attention",
+   "text": "TikTok, YouTube et les assistants d'IA se disputent le temps des utilisateurs.",
+   "status": "Risque modéré",
+   "source": ""
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un chiffre d'affaires doublé depuis 2021",
+   "text": "118 Md$ en 2021, 201 Md$ en 2025 et 242 Md$ sur 12 mois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Une marge élevée mais irrégulière",
+   "text": "40 % en 2021, 29 % en 2022, 35 % en 2023, 42 % en 2024, 41 % en 2025 et 38 % sur 12 mois (charge judiciaire comprise).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un cash-flow libre en baisse",
+   "text": "54 Md$ en 2024, 46 Md$ en 2025 et 29 Md$ sur 12 mois, avec 104 Md$ d'investissements.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "fund_obs",
+   "kind": "obs",
+   "title": "Un nombre d'actions en baisse",
+   "text": "2,86 milliards d'actions diluées en 2021, 2,57 milliards aujourd'hui (−10 %).",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La monétisation de Muse",
+   "text": "10 millions de comptes en Amérique du Nord et 25 % d'usage quotidien : comment ce produit sera-t-il rentabilisé ?",
+   "status": "À creuser",
+   "source": "AP (21 oct. 2026)"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "La nouvelle classe d'actions C",
+   "text": "Meta a annoncé la création d'actions de classe C : quel usage (rémunérations, acquisitions, contrôle) ?",
+   "status": "À creuser",
+   "source": "Communiqué du T3 2026"
+  },
+  {
+   "section": "investigate",
+   "kind": "dig",
+   "title": "Le budget 2027",
+   "text": "Montant des investissements et des charges attendu avec les résultats annuels.",
+   "status": "À creuser",
+   "source": "Conférence du T3 2026 (21 oct. 2026) ; MarketBeat, AP"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Charges exceptionnelles répétées",
+   "text": "Charge fiscale d'environ 16 Md$ en 2025, charge judiciaire de 9,89 Md$ en 2026.",
+   "status": "Fait confirmé",
+   "source": "AP (21 oct. 2026)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Dette en forte hausse",
+   "text": "Dette de 115 Md$ (0,95 fois l'EBITDA), contre 0,25 fois en 2021.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "redflags",
+   "kind": "flag",
+   "title": "Taux d'impôt très bas sur 12 mois",
+   "text": "Environ 4,6 % sur 12 mois selon stockanalysis.com, à cause d'éléments fiscaux ponctuels.",
+   "status": "Point de vigilance",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "verdict",
+   "title": "La moins chère des quatre géants sur le bénéfice",
+   "text": "À 641,69 $, Meta vaut environ 22 fois le bénéfice publié, 19,5 fois le bénéfice attendu et 14,4 fois l'EBITDA, des niveaux proches de sa moyenne de 2021 à 2025. Le rendement de cash-flow libre (1,7 %) est faible. Le cours se situe entre les scénarios central et optimiste du modèle d'actualisation.",
+   "status": "Opinion de l'analyse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Pairs",
+   "text": "Alphabet cote environ 21 fois le bénéfice attendu, Microsoft 25 fois et Amazon 27 fois.",
+   "status": "Fait confirmé",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "valuation",
+   "kind": "note",
+   "title": "Objectifs des analystes",
+   "text": "Objectif moyen d'environ 850 $ ; ce sont des opinions, pas des prévisions fiables.",
+   "status": "Donnée à relativiser",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Résultats annuels, fin janvier 2027",
+   "text": "Ils devraient donner les budgets d'investissements et de charges pour 2027.",
+   "status": "Prochaine échéance",
+   "source": "Conférence du T3 2026 (21 oct. 2026) ; MarketBeat, AP"
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Monétisation de l'IA",
+   "text": "Publicités dans WhatsApp, Muse et outils pour annonceurs.",
+   "status": "Non intégré",
+   "source": ""
+  },
+  {
+   "section": "catalysts",
+   "kind": "cat",
+   "title": "Ce qui invaliderait le scénario",
+   "text": "Un budget 2027 très supérieur aux attentes sans accélération des revenus, ou un ralentissement de la publicité.",
+   "status": "Invalidation",
+   "source": ""
+  },
+  {
+   "section": "call",
+   "kind": "emph",
+   "title": "Ce que la direction a mis en avant",
+   "text": "« Nos investissements portent leurs fruits » : lancement de Muse, premier modèle d'IA de pointe du groupe, et forte demande publicitaire.",
+   "status": "",
+   "source": "Résultats du T3 2026 (21 oct. 2026), communiqué de Meta ; Earnings Whispers, AP, MarketBeat"
+  },
+  {
+   "section": "call",
+   "kind": "guid",
+   "title": "Prévisions",
+   "text": "73 à 76 Md$ de chiffre d'affaires au quatrième trimestre ; investissements 2026 de 135 à 145 Md$ ; aucune indication chiffrée pour 2027.",
+   "status": "",
+   "source": "Conférence du T3 2026 (21 oct. 2026) ; MarketBeat, AP"
+  },
+  {
+   "section": "call",
+   "kind": "grow",
+   "title": "Moteurs de croissance",
+   "text": "Ciblage publicitaire par l'IA, Reels, WhatsApp, Muse.",
+   "status": "",
+   "source": "Conférence du T3 2026 (21 oct. 2026) ; MarketBeat, AP"
+  },
+  {
+   "section": "call",
+   "kind": "conc",
+   "title": "Inquiétudes reconnues",
+   "text": "Charge judiciaire et hausse des dépenses d'infrastructure.",
+   "status": "",
+   "source": "MarketBeat (oct. 2026)"
+  },
+  {
+   "section": "call",
+   "kind": "tone",
+   "title": "Ton",
+   "text": "Très confiant ; lecture à partir de résumés.",
+   "status": "",
+   "source": "Conférence du T3 2026 (21 oct. 2026) ; MarketBeat, AP"
+  },
+  {
+   "section": "call",
+   "kind": "next",
+   "title": "À surveiller ensuite",
+   "text": "Résultats annuels fin janvier 2027.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "unknown",
+   "title": "Transactions d'initiés",
+   "text": "Les ventes de Mark Zuckerberg et des dirigeants n'ont pas été vérifiées pour cette fiche.",
+   "status": "Non vérifié",
+   "source": ""
+  },
+  {
+   "section": "insiders",
+   "kind": "signal",
+   "title": "Contrôle du fondateur",
+   "text": "Mark Zuckerberg contrôle la majorité des droits de vote grâce aux actions de classe B ; une nouvelle classe C vient d'être créée.",
+   "status": "Fait confirmé",
+   "source": "Communiqué du T3 2026"
+  },
+  {
+   "section": "scenarios",
+   "kind": "bull",
+   "title": "Scénario optimiste",
+   "text": "La croissance reste au-dessus de 20 %, l'IA crée de nouvelles sources de revenus et les investissements se stabilisent en 2028.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "base",
+   "title": "Scénario central",
+   "text": "Croissance de 12 à 15 % par an, marge autour de 40 % et cash-flow libre qui remonte progressivement.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "scenarios",
+   "kind": "bear",
+   "title": "Scénario pessimiste",
+   "text": "La publicité ralentit, les investissements restent au-dessus de 30 % du chiffre d'affaires et la régulation se durcit.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Croissance du chiffre d'affaires",
+   "text": "+26 % au troisième trimestre ; 73 à 76 Md$ visés au quatrième.",
+   "status": "",
+   "source": "Résultats du T3 2026 (21 oct. 2026), communiqué de Meta ; Earnings Whispers, AP, MarketBeat"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Investissements",
+   "text": "135 à 145 Md$ en 2026 ; budget 2027 attendu fin janvier.",
+   "status": "",
+   "source": "Conférence du T3 2026 (21 oct. 2026) ; MarketBeat, AP"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Cash-flow libre",
+   "text": "−2,1 Md$ au troisième trimestre.",
+   "status": "",
+   "source": "Résultats du T3 2026 (21 oct. 2026), communiqué de Meta ; Earnings Whispers, AP, MarketBeat"
+  },
+  {
+   "section": "monitor",
+   "kind": "m",
+   "title": "Paiements judiciaires",
+   "text": "Jusqu'à 18,59 Md$ au titre de l'accord avec les États.",
+   "status": "",
+   "source": "Résultats du T3 2026 (21 oct. 2026), communiqué de Meta ; Earnings Whispers, AP, MarketBeat"
+  },
+  {
+   "section": "invalidation",
+   "kind": "up",
+   "title": "La thèse serait trop prudente si…",
+   "text": "la croissance reste supérieure à 20 % en 2027 avec un cash-flow libre de nouveau en hausse.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "invalidation",
+   "kind": "down",
+   "title": "La thèse serait trop optimiste si…",
+   "text": "le budget 2027 fait encore baisser le cash-flow libre sans accélération des revenus.",
+   "status": "",
+   "source": ""
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "verdict",
+   "title": "Un effet de réseau inégalé, une image fragile",
+   "text": "3,6 milliards d'utilisateurs quotidiens et des outils publicitaires de premier plan donnent à Meta un avantage très solide. Les coûts de changement restent toutefois modérés, et la régulation est le principal risque.",
+   "status": "Opinion de l'analyse",
+   "source": "Résultats du T3 2026 (21 oct. 2026), communiqué de Meta ; Earnings Whispers, AP, MarketBeat"
+  },
+  {
+   "section": "moat_verdict",
+   "kind": "note",
+   "title": "Lecture du tableau",
+   "text": "Les notes de 1 à 5 sont des appréciations qualitatives de cette analyse, pas des mesures publiées.",
+   "status": "Hypothèse",
+   "source": ""
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Investissements normalisés",
+   "text": "Les investissements représentent 43 % du chiffre d'affaires sur 12 mois ; le modèle suppose qu'ils reculent à 24-32 % en moyenne. C'est l'hypothèse la plus déterminante.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Dette nette retenue",
+   "text": "Environ 32 Md$ (115 Md$ de dette moins 82 Md$ de trésorerie et placements) ; les paiements restant dus au titre de l'accord judiciaire ne sont pas déduits.",
+   "status": "Hypothèse",
+   "source": "stockanalysis.com (statistiques au 13 nov. 2026, états financiers et ratios)"
+  },
+  {
+   "section": "dcf_notes",
+   "kind": "note",
+   "title": "Lecture",
+   "text": "Le modèle donne environ 165 $, 506 $ et 1 013 $ par action : le cours actuel est entre les scénarios central et optimiste. Ce sont des ordres de grandeur, pas des objectifs de cours.",
+   "status": "Hypothèse",
+   "source": ""
+  }
+ ]
+}

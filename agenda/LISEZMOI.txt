@@ -1,0 +1,4 @@
+# Dates ajoutées à la main, une valeur par fichier : agenda/<CODE>.txt (ex. agenda/ALO.txt).
+# Une ligne par date : AAAA-MM-JJ | événement | source (facultative)
+# Exemple :
+# 2027-07-08 | Assemblée générale | alstom.com, agenda financier
